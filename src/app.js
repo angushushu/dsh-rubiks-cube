@@ -15,8 +15,8 @@ const TAB_DEFS = [
 function PanelIcon(props) {
   const size = props.size || 22;
   const active = !!props.active;
-  // Roux bridge mark: the bottom two layers (the two blocks) are solid while
-  // the top layer is open for the last-layer corners. Matches the 3D icon.svg.
+  // Roux bridge mark: only the two bottom blocks are solid; the top layer and
+  // front/back centres are left open. Matches the red/blue/white 3D icon.svg.
   return React.createElement('svg', {
     width: size,
     height: size,
