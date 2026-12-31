@@ -6,7 +6,7 @@
   <a href="https://github.com/angushushu/dsh-rubiks-cube/actions/workflows/ci.yml"><img src="https://github.com/angushushu/dsh-rubiks-cube/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/angushushu/dsh-rubiks-cube/releases/latest"><img src="https://img.shields.io/github/v/release/angushushu/dsh-rubiks-cube?style=flat-square&label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/DSH-%5E0.4.0--rc.2-4c8dff?style=flat-square" alt="DeepSeek Harness compatibility">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/angushushu/dsh-rubiks-cube?style=flat-square" alt="MIT License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/angushushu/dsh-rubiks-cube?style=flat-square" alt="GPL-3.0 License"></a>
   <img src="https://img.shields.io/badge/dependencies-0-2ea44f?style=flat-square" alt="zero dependencies">
   <img src="https://img.shields.io/badge/data-local--first-6b7a90?style=flat-square" alt="local-first">
 </p>
@@ -208,15 +208,19 @@ A：在设置或训练筛选里关闭自定义集合的启用开关即可排除�
 
 ## 📌 项目状态与兼容性
 
-- **当前版本**：`1.1.2`（[Releases](https://github.com/angushushu/dsh-rubiks-cube/releases)）
+- **当前版本**：`1.1.3`（[Releases](https://github.com/angushushu/dsh-rubiks-cube/releases)）
 - **包名 / 插件 id**：`dsh-rubiks-cube`（Loader id、面板 id、客户端模块 id 同名）
 - **兼容性**：DSH `^0.4.0-rc.2`（`package.json` → `engines.dsh`；在 DSH Desktop 0.4.0-rc.2 实测）
 - **存储键**：`dsh.rubiks-cube.v1`、`dsh.rubiks-cube.active.v1`（旧 `dsh.cmll-trainer.*` 自动迁移）
-- **许可证**：[MIT](./LICENSE)
+- **许可证**：[GPL-3.0-only](./LICENSE)
 
 ## 🤝 反馈与贡献
 
 - 遇到 bug、想请求新公式集格式或训练模式？请开 [GitHub Issue](https://github.com/angushushu/dsh-rubiks-cube/issues)。
 - 欢迎 PR 改进公式解析、导入格式或界面；提交前请运行 `npm test` 与 `npm run check`。
+
+## 📄 许可证
+
+本项目以 **GNU General Public License v3.0（GPL-3.0-only）** 发布。你可以使用、修改和分发本插件，但分发本插件或其衍生作品时，必须以同一许可证开放完整对应源码并保留版权与许可声明。完整条款见 [LICENSE](./LICENSE)。
 
 <p align="center"><sub>Built with ❤️ for Roux · <a href="https://github.com/angushushu/dsh-rubiks-cube">github.com/angushushu/dsh-rubiks-cube</a></sub></p>

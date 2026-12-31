@@ -1,9 +1,9 @@
 {
   "name": "dsh-rubiks-cube",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "type": "module",
   "description": "Adaptive 3D speedcubing algorithm trainer for DeepSeek Harness — Roux CMLL built in, custom OLL/PLL/COLL/LSE/ZBLL alg-list import, spaced repetition, local-first.",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "author": "angushushu",
   "keywords": [
     "dsh",

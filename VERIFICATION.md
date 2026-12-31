@@ -21,6 +21,8 @@
 
 v1.1.1 在 v1.1.0 基础上把界面显示名也统一；v1.1.2 进一步把中文界面标题与侧边栏改为「魔方训练营」（英文界面保持「Rubik's Cube Trainer」/「Rubik's Cube」）。README 截图已按新文案重新生成，测试与构建全部复跑通过。
 
+v1.1.3 将许可证从 MIT 切换为 GNU General Public License v3.0（`GPL-3.0-only`）：`LICENSE` 替换为官方 GPLv3 全文，`package.json`、README 徽章与许可证说明同步更新；不涉及运行时代码，bundle 与测试结果不变。
+
 ## 2. 仓库独立化说明
 
 - 将生成/测试所需的两份只读数据快照随仓库带上：`sources/algset/roux-algset.json`、`sources/validation/signatures.json`，脚本路径改为相对仓库根目录解析，不再依赖外部 Roux 工作区。
