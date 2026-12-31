@@ -45,7 +45,7 @@
 - **自定义公式列表导入** — JSON / TXT / CSV / TSV 或直接粘贴，不限于 CMLL；逐条语法与回环校验，错误定位到行；同名覆盖保留进度。
 - **完整 3D 状态渲染** — 自定义公式由内置 54 贴纸 3×3 模拟器生成 case，完整 3D 魔方与六面展开图，支持 `R/L/U/D/F/B`、宽层、`M/E/S`、`x/y/z`。
 - **统一包名与插件 id** — 包名、Loader id、面板 id、客户端模块 id 全部统一为 `dsh-rubiks-cube`。
-- **界面显示名统一** — 标题改为「Rubik's Cube 训练场」，侧边栏改为「Rubik's Cube」（英文界面：Rubik's Cube Trainer / Rubik's Cube）。
+- **界面显示名统一** — 中文界面标题与侧边栏统一为「魔方训练营」；英文界面为 Rubik's Cube Trainer / Rubik's Cube。
 - **数据自动迁移** — 旧 `dsh.cmll-trainer.v1` / `.active.v1` 自动迁移到 `dsh.rubiks-cube.v1` / `.active.v1`；旧备份仍可导入。
 - **Roux 优先** — 内置 42 个 CMLL，带随机 AUF、随机 `U/M` 棱块场景、轻量 FSRS、错题池与掌握度热力图。
 
@@ -54,7 +54,7 @@
 **环境要求**：DeepSeek Harness `^0.4.0-rc.2`（已在 DSH Desktop 0.4.0-rc.2 上验证）；Node.js 20+ 仅本地构建 / 测试需要。插件运行时无第三方依赖。
 
 1. 在 DSH 的插件管理器中安装本仓库（可选本地目录，或从 [Releases](https://github.com/angushushu/dsh-rubiks-cube/releases) 下载 `.tgz` 包安装）。
-2. 按提示重启 DSH（如需要），左侧边栏会出现 **「Rubik's Cube」**。
+2. 按提示重启 DSH（如需要），左侧边栏会出现 **「魔方训练营」**。
 3. 打开侧边栏即可开始；自定义公式在 **设置 → 自定义公式集** 导入。
 
 > 从旧版 `@local/dsh-cmll-trainer` 升级：把本目录重新安装为 bundle（新包名 `dsh-rubiks-cube`）并重启一次，旧训练数据会自动迁移，不需要重新导入。
@@ -136,7 +136,7 @@ npm test                           # case 数据 / 纯逻辑 / bundle 装配测�
 
 **作为 DSH 插件安装 / 开发**
 
-- 在 DSH 插件管理器中用本地目录安装本仓库（或 `pnpm pack` 得到 tgz 再安装）；安装后左侧边栏出现「Rubik's Cube」。
+- 在 DSH 插件管理器中用本地目录安装本仓库（或 `pnpm pack` 得到 tgz 再安装）；安装后左侧边栏出现「魔方训练营」。
 - 开发时也可以在 profile 的 `cordis.patch.yml` 里插入指向本目录 `index.js` 的绝对路径（见 `cordis.patch.yml`，Loader id 为 `dsh-rubiks-cube`）。改 `client.js` 后，DSH 的 Client HMR 会轮询其 mtime 并热替换，无需刷新页面。
 
 <details>
@@ -208,7 +208,7 @@ A：在设置或训练筛选里关闭自定义集合的启用开关即可排除�
 
 ## 📌 项目状态与兼容性
 
-- **当前版本**：`1.1.1`（[Releases](https://github.com/angushushu/dsh-rubiks-cube/releases)）
+- **当前版本**：`1.1.2`（[Releases](https://github.com/angushushu/dsh-rubiks-cube/releases)）
 - **包名 / 插件 id**：`dsh-rubiks-cube`（Loader id、面板 id、客户端模块 id 同名）
 - **兼容性**：DSH `^0.4.0-rc.2`（`package.json` → `engines.dsh`；在 DSH Desktop 0.4.0-rc.2 实测）
 - **存储键**：`dsh.rubiks-cube.v1`、`dsh.rubiks-cube.active.v1`（旧 `dsh.cmll-trainer.*` 自动迁移）

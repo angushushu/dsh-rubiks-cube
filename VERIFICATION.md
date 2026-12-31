@@ -9,7 +9,7 @@
 | case 数据生成 + 26 项自检 | `node tools/gen-cases.mjs --check` | PASS：26 checks；42 cases；`ALG_SET_VERSION=2a5b5a8b5d14-2026-11-10` |
 | case 数据独立测试 | `node tools/test-cases.mjs` | PASS：15/15 checks，1967 assertions |
 | 纯逻辑（计划/会话/调度/统计/持久化/渲染数据 + 自定义公式集 + 存储键迁移） | `node tools/test-core.mjs` | PASS：31/31 checks，10127 assertions |
-| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：384548 bytes，42 cases，zh/en 各 592 条字符串 |
+| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：384544 bytes，42 cases，zh/en 各 592 条字符串 |
 | bundle 装配（ModuleLoader 契约 / slots / locale / 内嵌数据） | `node tools/test-client.mjs` | PASS：4/4 checks |
 | bundle 静态 no-undef（可选） | `node tools/lint-bundle.mjs` | PASS：8713 references / 1002 declarations；需要 `acorn`（设 `DSH_PROFILE_DIR` 或本地安装） |
 
@@ -19,7 +19,7 @@
 
 包名 / id 迁移测试覆盖：旧 `dsh.cmll-trainer.v1` 中的统计、设置、自定义公式集与旧活动会话 `dsh.cmll-trainer.active.v1` 自动迁移到 `dsh.rubiks-cube.v1` / `dsh.rubiks-cube.active.v1`，新键写入成功后删除旧键，新键损坏时回退旧键并修复，旧 `app: dsh-cmll-trainer` 备份仍可导入；bundle / slot 测试确认包名、模块 id、Loader id、面板 id 与 locale 命名空间全部切换为 `dsh-rubiks-cube` / `rubiksCube`。
 
-v1.1.1 在 v1.1.0 基础上把界面显示名也统一：中文标题为「Rubik's Cube 训练场」、侧边栏为「Rubik's Cube」；英文为「Rubik's Cube Trainer」/「Rubik's Cube」。README 截图已按新文案重新生成，测试与构建全部复跑通过。
+v1.1.1 在 v1.1.0 基础上把界面显示名也统一；v1.1.2 进一步把中文界面标题与侧边栏改为「魔方训练营」（英文界面保持「Rubik's Cube Trainer」/「Rubik's Cube」）。README 截图已按新文案重新生成，测试与构建全部复跑通过。
 
 ## 2. 仓库独立化说明
 

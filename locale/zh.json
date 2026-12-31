@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Rubik's Cube 训练场",
+    "title": "魔方训练营",
     "description": "Roux 优先的 3D 魔方公式训练器：内置 42 个 CMLL，支持导入自定义 OLL / PLL / COLL / LSE / ZBLL 等公式列表；自适应间隔复习、随机 AUF、错题回炉与完整 3D case。"
   },
-  "appTitle": "Rubik's Cube 训练场",
+  "appTitle": "魔方训练营",
   "tagline": "Roux 优先的 3D 魔方公式训练 · 观察即复原",
-  "panel": "Rubik's Cube",
+  "panel": "魔方训练营",
   "tab.today": "今日训练",
   "tab.train": "自由训练",
   "tab.plan": "14 天计划",
