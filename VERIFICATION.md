@@ -8,12 +8,14 @@
 |---|---|---|
 | case 数据生成 + 26 项自检 | `node tools/gen-cases.mjs --check` | PASS：26 checks；42 cases；`ALG_SET_VERSION=2a5b5a8b5d14-2026-11-10` |
 | case 数据独立测试 | `node tools/test-cases.mjs` | PASS：15/15 checks，1967 assertions |
-| 纯逻辑（计划/会话/调度/统计/持久化/渲染数据） | `node tools/test-core.mjs` | PASS：27/27 checks，9938 assertions |
-| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：313482 bytes，42 cases，zh/en 各 519 条字符串 |
+| 纯逻辑（计划/会话/调度/统计/持久化/渲染数据 + 自定义公式集） | `node tools/test-core.mjs` | PASS：30/30 checks，10108 assertions |
+| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：383389 bytes，42 cases，zh/en 各 592 条字符串 |
 | bundle 装配（ModuleLoader 契约 / slots / locale / 内嵌数据） | `node tools/test-client.mjs` | PASS：4/4 checks |
-| bundle 静态 no-undef（可选） | `node tools/lint-bundle.mjs` | PASS：6844 references / 844 declarations；需要 `acorn`（设 `DSH_PROFILE_DIR` 或本地安装） |
+| bundle 静态 no-undef（可选） | `node tools/lint-bundle.mjs` | PASS：8679 references / 997 declarations；需要 `acorn`（设 `DSH_PROFILE_DIR` 或本地安装） |
 
 数据自检覆盖：case 与 `sources/algset/roux-algset.json` 的逐条一致性、与 `sources/validation/signatures.json` 的 `caseState` 一致性、正向施加公式后角块复原、Roux 固定块 + 中心保持、42 个等价类全覆盖且不重复、确定性生成与新鲜度。完整断言由 `node tools/test-cases.mjs` 复跑。
+
+自定义公式集测试覆盖：完整 54 贴纸面模拟器（标准面转、宽层、`M/E/S` 切片、整体转动、逆操作回环与群阶）、严格转动解析、文本 / JSON 两种导入格式与别名、逐行错误与重复名称 / 公式警告、导入 / 覆盖（保留统计） / 删除、导出 / 备份往返、旧备份迁移、启用开关与调度优先级、自定义 case 禁用随机 AUF 与随机棱块场景、完整 3D 与六面展开图布局。UI 另在本地无头 React harness 中验证了设置列表、导入预览（正常与报错）、自定义 case 的 3D 训练 / 揭示页以及统计页自定义集合卡片。
 
 ## 2. 仓库独立化说明
 

@@ -26,9 +26,9 @@ function TrainTopBar(props) {
     onAction, actionLabel, actionIcon, actionPrimary,
   } = props;
   const settings = store.settings;
+  const customSets = store.customSets || [];
   const toggleGroup = (key) => {
     const has = settings.groups.indexOf(key) >= 0;
-    if (has && settings.groups.length <= 1) return;
     const next = has
       ? settings.groups.filter((g) => g !== key)
       : settings.groups.concat(key);
@@ -52,7 +52,7 @@ function TrainTopBar(props) {
       : (summary.total > 0 ? Chip({ icon: 'check', children: t('train.allUnlocked') }) : null),
   ] : [];
 
-  const hasCustomFilter = settings.groups.length < CMLLCore.GROUPS.length || settings.auf || mode !== 'exec';
+  const hasCustomFilter = settings.groups.length < CMLLCore.GROUPS.length || customSets.length > 0 || settings.auf || mode !== 'exec';
 
   return h('section', { className: 'cmll-card flat cmll-train-bar' },
     h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
@@ -95,6 +95,18 @@ function TrainTopBar(props) {
             onClick: onToggleAuf,
           }, `AUF ${settings.auf ? 'ON' : 'OFF'}`),
           h('span', { className: 'cmll-small cmll-muted' }, schemeLabel(settings, t))),
+        customSets.length
+          ? h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
+            h('span', { className: 'cmll-kicker' }, t('train.customSets')),
+            h('div', { className: 'cmll-group-grid' },
+              customSets.map((set) => h('button', {
+                key: set.id,
+                type: 'button',
+                className: 'cmll-group-toggle' + (set.enabled !== false ? ' on' : ''),
+                title: set.description || set.name,
+                onClick: () => setStore((prev) => CMLLCore.setCustomSetEnabled(prev, set.id, set.enabled === false)),
+              }, `${set.name} · ${set.cases.length}`))))
+          : null,
         h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
           h('span', { className: 'cmll-kicker' }, t('train.modeLabel')),
           h(Seg, {
@@ -124,9 +136,10 @@ function TrainStage(props) {
   const { store, casesById, question, t, mode, palette, view, onAnswer, onReveal, onNext, onGrade, recogMs } = props;
   const q = question;
   const caseObj = q ? casesById[q.caseId] : null;
+  const isCustom = !!(caseObj && caseObj.custom);
   const shade = React.useMemo(
-    () => (q ? CMLLCore.aufCorner(cornerOf(caseObj), q.auf || 0) : null),
-    [caseObj, q ? q.auf : 0],
+    () => (q && caseObj && !isCustom ? CMLLCore.aufCorner(cornerOf(caseObj), q.auf || 0) : null),
+    [caseObj, isCustom, q ? q.auf : 0],
   );
 
   if (!q || !caseObj) {
@@ -141,7 +154,14 @@ function TrainStage(props) {
   const badge = reasonBadgeInfo(q.reason, t);
   const caseBox = h('div', { className: 'cmll-case-box' + (q.revealed ? ' reveal' : '') },
     comboBadge,
-    h(CaseSvg, { corner: shade, view, palette, auf: q.auf, label: 'case' }));
+    h(CaseSvg, {
+      corner: shade,
+      facelets: isCustom ? caseObj.facelets : undefined,
+      view,
+      palette,
+      auf: isCustom ? 0 : q.auf,
+      label: isCustom ? caseObj.name : 'case',
+    }));
   const viewHint = view === '3d'
     ? h('div', { className: 'cmll-tiny cmll-muted cmll-center' }, t('view.dragHint'))
     : null;
@@ -186,10 +206,10 @@ function TrainStage(props) {
     const head = h('div', { className: 'cmll-answer-head' },
       Icon({ name: q.graded && !q.graded.correct ? 'close' : 'check', size: 18 }),
       h('span', { className: 'cmll-answer-name' }, caseObj.name),
-      h('span', { className: 'cmll-badge-soft' }, caseObj.group),
+      h('span', { className: 'cmll-badge-soft' }, caseGroupLabel(caseObj)),
       q.auf
         ? h('span', { className: 'cmll-answer-auf' }, `AUF ${CMLLCore.aufLabel(q.auf)}`)
-        : h('span', { className: 'cmll-badge-soft good' }, t('auf.none')),
+        : (isCustom ? null : h('span', { className: 'cmll-badge-soft good' }, t('auf.none'))),
       h('span', { className: 'cmll-grow' }),
       q.graded && q.graded.slow ? h('span', { className: 'cmll-badge-soft warn' }, t('q.slowBadge')) : null,
       q.graded
@@ -222,10 +242,10 @@ function TrainStage(props) {
       h(AlgMoves, { alg: caseObj.alg, auf: q.auf }),
       h(ScrambleHint, {
         scramble: q.scramble || CMLLCore.scrambleFor(caseObj, q.auf || 0),
-        label: t('scramble.title') + (store.settings.randomEdges ? ` · ${t('scramble.randomTag')}` : ''),
+        label: t('scramble.title') + (!isCustom && store.settings.randomEdges ? ` · ${t('scramble.randomTag')}` : ''),
         copyLabel: t('scramble.copy'),
       }),
-      store.settings.randomEdges
+      !isCustom && store.settings.randomEdges
         ? h('div', { className: 'cmll-tiny cmll-muted' }, t('scramble.scenarioHint'))
         : null,
       selfGradeRow,
@@ -263,15 +283,23 @@ function ExecTrainStage(props) {
   const view = store.settings.view === '3d' ? '3d' : 'net';
   const palette = paletteOf(store);
   const stage = exec.stage;
+  const isCustom = !!(caseObj && caseObj.custom);
   const badge = reasonBadgeInfo(exec.reason, t);
   const nowTs = Date.now();
   const previews = stage === 'reveal' ? CMLLCore.previewGrades(store, exec.caseId, nowTs) : null;
-  const shade = exec.auf ? CMLLCore.aufCorner(cornerOf(caseObj), exec.auf) : cornerOf(caseObj);
+  const shade = isCustom ? null : (exec.auf ? CMLLCore.aufCorner(cornerOf(caseObj), exec.auf) : cornerOf(caseObj));
   const showHints = store.settings.showHints !== false;
 
   const visual = h('div', { className: 'cmll-case-box' + (stage === 'reveal' ? ' reveal' : '') },
     combo >= 2 ? h('div', { className: 'cmll-combo' }, Icon({ name: 'flame', size: 14 }), `x${combo}`) : null,
-    h(CaseSvg, { corner: shade, view, palette, auf: exec.auf, label: 'case' }));
+    h(CaseSvg, {
+      corner: shade,
+      facelets: isCustom ? caseObj.facelets : undefined,
+      view,
+      palette,
+      auf: isCustom ? 0 : exec.auf,
+      label: isCustom ? caseObj.name : 'case',
+    }));
 
   const visualCol = h('div', null,
     visual,
@@ -338,7 +366,7 @@ function ExecTrainStage(props) {
           : null),
       h('div', { className: 'cmll-answer-head' },
         h('span', { className: 'cmll-answer-name' }, caseObj.name),
-        h(GroupBadge, { group: caseObj.group }))),
+        h(GroupBadge, { group: caseGroupLabel(caseObj) }))),
     h('div', { className: 'cmll-action-slot is-solve' },
       h('div', { className: 'cmll-scramble-head' },
         h('span', { className: 'cmll-slot-tag solve' }, t('train.solveSlotLabel')),
@@ -414,9 +442,8 @@ function FreeTrainTab(props) {
   );
 
   const allPool = React.useMemo(() => {
-    const enabled = store.settings.groups || CMLLCore.GROUP_ORDER;
-    return cases.filter((c) => enabled.indexOf(c.group) >= 0);
-  }, [cases, store.settings.groups]);
+    return cases.filter((c) => CMLLCore.isCaseEnabled(store, c));
+  }, [cases, store.settings.groups, store.customSets]);
 
   const learnedPool = React.useMemo(() => allPool.filter((c) => {
     const status = store.stats[c.id];
@@ -427,8 +454,7 @@ function FreeTrainTab(props) {
 
   const selectCaseFor = React.useCallback((targetStore, targetPoolMode, targetPickMode) => {
     const s = targetStore || latestStoreRef.current;
-    const enabled = s.settings.groups || CMLLCore.GROUP_ORDER;
-    const enabledAll = cases.filter((c) => enabled.indexOf(c.group) >= 0);
+    const enabledAll = cases.filter((c) => CMLLCore.isCaseEnabled(s, c));
     if (!enabledAll.length) return { caseId: null, reason: 'empty' };
 
     if (targetPoolMode === 'auto') {
@@ -476,7 +502,7 @@ function FreeTrainTab(props) {
     if (!caseObj) return null;
     lastGroupRef.current = caseObj.group;
     const isNew = reason === 'new';
-    const auf = !isNew && s.settings.auf ? CMLLCore.randInt(4) : 0;
+    const auf = !isNew && s.settings.auf && !caseObj.custom ? CMLLCore.randInt(4) : 0;
     recentRef.current = [caseId].concat(recentRef.current.filter((id) => id !== caseId)).slice(0, 4);
     return {
       caseId,
@@ -566,15 +592,14 @@ function FreeTrainTab(props) {
     }
     if ((exec.stage === 'front' || exec.stage === 'new') && exec.reason !== 'manual') {
       const c = casesById[exec.caseId];
-      const allowedGroups = store.settings.groups || CMLLCore.GROUP_ORDER;
-      const inGroup = c && allowedGroups.indexOf(c.group) >= 0;
+      const enabledNow = c && CMLLCore.isCaseEnabled(store, c);
       const st = store.stats[exec.caseId];
       const inLearned = !!(st && st.bucket !== 'unseen');
-      if (!inGroup || (poolMode === 'learned' && !inLearned)) {
+      if (!enabledNow || (poolMode === 'learned' && !inLearned)) {
         nextExec(latestStoreRef.current);
       }
     }
-  }, [mode, pool.length, poolMode, store.settings.groups, exec, queuedCase, casesById, nextExec]);
+  }, [mode, pool.length, poolMode, store.settings.groups, store.customSets, exec, queuedCase, casesById, nextExec]);
 
   const start = React.useCallback(() => {
     setStats({ asked: 0, correct: 0, recogSum: 0, bestCombo: 0 });

@@ -13,8 +13,8 @@ window.__ModuleLoader__.load({
     const ALG_SET_VERSION = "2a5b5a8b5d14-2026-11-10";
     const CASES = [{"id":"CMLL-O3","name":"O3","group":"O","alg":"R U R' F' R U R' U' R' F R2 U' R'","auf":null,"fullAlg":"R U R' F' R U R' U' R' F R2 U' R'","steps":13,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[0,0,0,0],"signature":"twist=<0,0,0,0>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-O6","name":"O6","group":"O","alg":"F R U' R' U' R U R' F' R U R' U' R' F R F'","auf":null,"fullAlg":"F R U' R' U' R U R' F' R U R' U' R' F R F'","steps":17,"cornerPerm":["ULB","UFL","URF","UBR"],"cornerTwist":[0,0,0,0],"signature":"twist=<0,0,0,0>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-T1","name":"T1","group":"T","alg":"R U2 R' U' R U' R2 U2 R U R' U R","auf":null,"fullAlg":"R U2 R' U' R U' R2 U2 R U R' U R","steps":13,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[0,0,1,2],"signature":"twist=<0,0,1,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-T2","name":"T2","group":"T","alg":"r' U r U2' R2' F R F' R","auf":null,"fullAlg":"r' U r U2' R2' F R F' R","steps":9,"cornerPerm":["ULB","UBR","UFL","URF"],"cornerTwist":[0,0,1,2],"signature":"twist=<0,0,1,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-T3","name":"T3","group":"T","alg":"L' U' L U L F' L' F","auf":"U","fullAlg":"(U) L' U' L U L F' L' F","steps":9,"cornerPerm":["ULB","UFL","UBR","URF"],"cornerTwist":[2,0,0,1],"signature":"twist=<0,0,1,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-T4","name":"T4","group":"T","alg":"r' D' r U r' D r U' r U r'","auf":null,"fullAlg":"r' D' r U r' D r U' r U r'","steps":11,"cornerPerm":["UBR","ULB","URF","UFL"],"cornerTwist":[0,0,1,2],"signature":"twist=<0,0,1,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-T5","name":"T5","group":"T","alg":"R U R' U' R' F R F'","auf":"U'","fullAlg":"(U') R U R' U' R' F R F'","steps":9,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[0,1,2,0],"signature":"twist=<0,0,1,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-T6","name":"T6","group":"T","alg":"r2 D' r U r' D r2 U' r' U' r","auf":"U2","fullAlg":"(U2) r2 D' r U r' D r2 U' r' U' r","steps":12,"cornerPerm":["URF","UBR","ULB","UFL"],"cornerTwist":[1,2,0,0],"signature":"twist=<0,0,1,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-U1","name":"U1","group":"U","alg":"R' U' R U' R' U2 R2 U R' U R U2 R'","auf":null,"fullAlg":"R' U' R U' R' U2 R2 U R' U R U2 R'","steps":13,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[0,0,2,1],"signature":"twist=<0,0,2,1>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-U2","name":"U2","group":"U","alg":"F R2 D R' U R D' R2' U' F'","auf":"U'","fullAlg":"(U') F R2 D R' U R D' R2' U' F'","steps":11,"cornerPerm":["UFL","UBR","ULB","URF"],"cornerTwist":[0,2,1,0],"signature":"twist=<0,0,2,1>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-U3","name":"U3","group":"U","alg":"R2 D R' U2 R D' R' U2 R'","auf":"U2","fullAlg":"(U2) R2 D R' U2 R D' R' U2 R'","steps":10,"cornerPerm":["UFL","UBR","ULB","URF"],"cornerTwist":[2,1,0,0],"signature":"twist=<0,0,2,1>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-U4","name":"U4","group":"U","alg":"r U' r' U r' D' r U' r' D r","auf":"U2","fullAlg":"(U2) r U' r' U r' D' r U' r' D r","steps":12,"cornerPerm":["ULB","UBR","UFL","URF"],"cornerTwist":[2,1,0,0],"signature":"twist=<0,0,2,1>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-U5","name":"U5","group":"U","alg":"R2' D' R U2 R' D R U2 R","auf":null,"fullAlg":"R2' D' R U2 R' D R U2 R","steps":9,"cornerPerm":["UBR","UFL","URF","ULB"],"cornerTwist":[0,0,2,1],"signature":"twist=<0,0,2,1>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-U6","name":"U6","group":"U","alg":"F R U R' U' F'","auf":"U'","fullAlg":"(U') F R U R' U' F'","steps":7,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[0,2,1,0],"signature":"twist=<0,0,2,1>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-L1","name":"L1","group":"L","alg":"R U R' U R U' R' U R U' R' U R U2 R'","auf":"U2","fullAlg":"(U2) R U R' U R U' R' U R U' R' U R U2 R'","steps":16,"cornerPerm":["ULB","UBR","URF","UFL"],"cornerTwist":[0,2,0,1],"signature":"twist=<0,1,0,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-L2","name":"L2","group":"L","alg":"R U2 R D R' U2 R D' R2","auf":null,"fullAlg":"R U2 R D R' U2 R D' R2","steps":9,"cornerPerm":["UBR","URF","ULB","UFL"],"cornerTwist":[0,1,0,2],"signature":"twist=<0,1,0,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-L3","name":"L3","group":"L","alg":"F R' F' r U R U' r'","auf":null,"fullAlg":"F R' F' r U R U' r'","steps":8,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[0,1,0,2],"signature":"twist=<0,1,0,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-L4","name":"L4","group":"L","alg":"F' r U R' U' r' F R","auf":"U","fullAlg":"(U) F' r U R' U' r' F R","steps":9,"cornerPerm":["UBR","UFL","URF","ULB"],"cornerTwist":[2,0,1,0],"signature":"twist=<0,1,0,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-L5","name":"L5","group":"L","alg":"R' U2 R' D' R U2 R' D R2","auf":"U'","fullAlg":"(U') R' U2 R' D' R U2 R' D R2","steps":10,"cornerPerm":["ULB","UFL","UBR","URF"],"cornerTwist":[1,0,2,0],"signature":"twist=<0,1,0,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-L6","name":"L6","group":"L","alg":"r U2 R2 F R F' R U2 r'","auf":null,"fullAlg":"r U2 R2 F R F' R U2 r'","steps":9,"cornerPerm":["UBR","ULB","UFL","URF"],"cornerTwist":[0,1,0,2],"signature":"twist=<0,1,0,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-S1","name":"S1","group":"S","alg":"R U R' U R U2 R'","auf":"U","fullAlg":"(U) R U R' U R U2 R'","steps":8,"cornerPerm":["ULB","UBR","URF","UFL"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-S2","name":"S2","group":"S","alg":"r' F2 r U2 r U' r' F","auf":"U","fullAlg":"(U) r' F2 r U2 r U' r' F","steps":9,"cornerPerm":["UBR","URF","ULB","UFL"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-S3","name":"S3","group":"S","alg":"F R' F' R U2 R U2 R'","auf":"U","fullAlg":"(U) F R' F' R U2 R U2 R'","steps":9,"cornerPerm":["ULB","URF","UFL","UBR"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-S4","name":"S4","group":"S","alg":"R U R' U' R' F R F' R U R' U R U2 R'","auf":"U","fullAlg":"(U) R U R' U' R' F R F' R U R' U R U2 R'","steps":16,"cornerPerm":["ULB","UFL","UBR","URF"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-S5","name":"S5","group":"S","alg":"R U' L' U R' U' L","auf":"U","fullAlg":"(U) R U' L' U R' U' L","steps":8,"cornerPerm":["ULB","URF","UBR","UFL"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-S6","name":"S6","group":"S","alg":"R U R' U R' F R F' R U2 R'","auf":"U'","fullAlg":"(U') R U R' U R' F R F' R U2 R'","steps":12,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[2,2,2,0],"signature":"twist=<0,2,2,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-aS1","name":"aS1","group":"aS","alg":"R U2 R' U' R U' R'","auf":"U2","fullAlg":"(U2) R U2 R' U' R U' R'","steps":8,"cornerPerm":["ULB","UBR","URF","UFL"],"cornerTwist":[1,1,1,0],"signature":"twist=<0,1,1,1>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-aS2","name":"aS2","group":"aS","alg":"R U2 R' U2 R' F R F'","auf":"U'","fullAlg":"(U') R U2 R' U2 R' F R F'","steps":9,"cornerPerm":["UFL","ULB","URF","UBR"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-aS3","name":"aS3","group":"aS","alg":"L' U R U' L U R'","auf":"U'","fullAlg":"(U') L' U R U' L U R'","steps":8,"cornerPerm":["UFL","UBR","URF","ULB"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-aS4","name":"aS4","group":"aS","alg":"R2 D R' U R D' R' U R' U' R U' R'","auf":"U'","fullAlg":"(U') R2 D R' U R D' R' U R' U' R U' R'","steps":14,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-aS5","name":"aS5","group":"aS","alg":"F' L F L' U2 L' U2 L","auf":"U'","fullAlg":"(U') F' L F L' U2 L' U2 L","steps":9,"cornerPerm":["UFL","UBR","ULB","URF"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-aS6","name":"aS6","group":"aS","alg":"R U R' F' R U2 R' U' R U' R' F R U' R'","auf":"U","fullAlg":"(U) R U R' F' R U2 R' U' R U' R' F R U' R'","steps":16,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[1,1,0,1],"signature":"twist=<0,1,1,1>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-H1","name":"H1","group":"H","alg":"R U2 R' U' R U R' U' R U' R'","auf":null,"fullAlg":"R U2 R' U' R U R' U' R U' R'","steps":11,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[2,1,2,1],"signature":"twist=<1,2,1,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-H2","name":"H2","group":"H","alg":"r U' r' F U2' r2' F r U' r","auf":null,"fullAlg":"r U' r' F U2' r2' F r U' r","steps":10,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[2,1,2,1],"signature":"twist=<1,2,1,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-H3","name":"H3","group":"H","alg":"F R U R' U' F' R U R' U' R' F R F'","auf":"U","fullAlg":"(U) F R U R' U' F' R U R' U' R' F R F'","steps":15,"cornerPerm":["UBR","URF","ULB","UFL"],"cornerTwist":[1,2,1,2],"signature":"twist=<1,2,1,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-H6","name":"H6","group":"H","alg":"F R U R' U' R U R' U' R U R' U' F'","auf":null,"fullAlg":"F R U R' U' R U R' U' R U R' U' F'","steps":14,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[2,1,2,1],"signature":"twist=<1,2,1,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-Pi1","name":"Pi1","group":"Pi","alg":"F R U R' U' R U R' U' F'","auf":null,"fullAlg":"F R U R' U' R U R' U' F'","steps":10,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[2,2,1,1],"signature":"twist=<1,1,2,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-Pi2","name":"Pi2","group":"Pi","alg":"F R' F' R U2 R U' R' U R U2' R'","auf":"U","fullAlg":"(U) F R' F' R U2 R U' R' U R U2' R'","steps":13,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[1,2,2,1],"signature":"twist=<1,1,2,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-Pi3","name":"Pi3","group":"Pi","alg":"R' F R U F U' R U R' U' F'","auf":"U'","fullAlg":"(U') R' F R U F U' R U R' U' F'","steps":12,"cornerPerm":["URF","UFL","UBR","ULB"],"cornerTwist":[2,1,1,2],"signature":"twist=<1,1,2,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-Pi4","name":"Pi4","group":"Pi","alg":"R U2 R' U' R U R' U2' R' F R F'","auf":null,"fullAlg":"R U2 R' U' R U R' U2' R' F R F'","steps":12,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[2,2,1,1],"signature":"twist=<1,1,2,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-Pi5","name":"Pi5","group":"Pi","alg":"R' U R U' R2' F R2 U R' U' F' R","auf":"U2","fullAlg":"(U2) R' U R U' R2' F R2 U R' U' F' R","steps":13,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[1,1,2,2],"signature":"twist=<1,1,2,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-Pi6","name":"Pi6","group":"Pi","alg":"R' U' R' F R F' R U' R' U2 R","auf":"U'","fullAlg":"(U') R' U' R' F R F' R U' R' U2 R","steps":12,"cornerPerm":["UBR","ULB","UFL","URF"],"cornerTwist":[2,1,1,2],"signature":"twist=<1,1,2,2>|perm=<UBR,ULB,UFL,URF>"}];
     const CASE_BY_ID = Object.fromEntries(CASES.map((c) => [c.id, c]));
-    const DICT_ZH = {"appTitle":"CMLL 训练场","tagline":"Roux CMLL 自适应练习 · 观察即复原","panel":"CMLL 训练","tab.today":"今日训练","tab.train":"自由训练","tab.plan":"14 天计划","tab.stats":"数据统计","tab.settings":"设置","greet.night":"夜深了，来一组轻量识别","greet.morning":"早上好，开始今天的手感","greet.afternoon":"下午好，练一组识别吧","greet.evening":"晚上好，收下今天的进度","head.streakUnit":"天连胜","head.streakTitle":"连续训练天数","head.live":"训练进行中","head.paused":"训练已暂停","head.resume":"继续训练","bucket.unseen":"未学","bucket.learning":"学习中","bucket.mastered":"已掌握","auf.none":"无 AUF","common.cancel":"取消","common.close":"关闭","hero.day":"第 {n} 天","hero.start":"开始今日训练","hero.quick":"15 分钟快速版","hero.freeTrain":"自由训练","hero.daysDone":"计划完成","hero.streakDays":"连续天数","hero.minutesToday":"今日分钟","hero.todayGoal":"今日目标","today.planKicker":"今日安排","today.planTitle":"30 分钟怎么练","today.newCases":"今日新公式：","today.noNewCases":"今天没有新公式，专注复习与完整复原。","today.tip":"小提示：看到模式就直接做动作，不用命名；决策目标 ≤2 秒。","today.behindTitle":"计划已落后 {n} 天","today.behindBody":"没关系，按自己的节奏来：今天从当前进度继续，未学完的公式会自动顺延到下一次训练。","block.warmup":"热身识别","block.warmup.desc":"用已学公式快速热身，找回识别手感。","block.learn":"学新公式","block.learn.desc":"看图、看公式，在真实魔方上盲做几遍；三项检查通过才算学会。","block.recognize":"识别 drill","block.recognize.desc":"随机 AUF 出题，只练「这是哪个 case」。","block.test":"阶段测验","block.test.desc":"限时识别测试，检验这一阶段的成果。","block.solve":"完整复原","block.solve.desc":"用真实魔方完整复原，记录总时间与 CMLL 段。","block.wrap":"收尾结算","block.wrap.desc":"汇总今日进度，领取 XP 与连击奖励。","block.questions":"{n} 题","block.cards":"{n} 个公式","block.solves":"{n} 次复原","block.blockStats":"完成 {n} 题 · 用时 {s}s","block.testResult":"答对 {c}/{n}","block.doneTitle":"完成","block.next":"下一环节","block.finish":"结束训练","block.nextKicker":"接下来","block.start":"开始本环节","block.skip":"跳过本环节","session.pause":"暂停","session.end":"结束训练","session.left":"剩余","session.day":"第","session.quick":"快速版","session.total":"已训练","q.kicker":"识别","q.prompt":"这是哪个 case？先说出组名和编号。","q.hint":"按 1–4 选择，或直接点击选项。","q.recognition":"识别用时","q.correct":"答对了","q.wrong":"答错了","q.next":"下一题","q.answerAlg":"正确答案与公式","q.yourRecog":"识别用时","q.autoNext":"答对，正在进入下一题…","q.wrongTip":"把 AUF 和公式一起记：先摆正 U 层，再执行。","q.keyboard":"1–4 选择 · Space 继续","quiz.kicker":"阶段测验","quiz.prompt":"限时识别：说出 case 后选择答案。","learn.subtitle":"先看图和公式，再在真实魔方上做几遍。","learn.aufNote":"公式本身不含前导 AUF；实战中先做 AUF 再执行。","learn.sourceAuf":"卡片原 AUF：","learn.groupHint":"组别提示：{g} 组。回忆这个组的朝向特征，再确认编号。","learn.learned":"学会了，下一个","learn.skip":"先跳过","solve.kicker":"完整复原","solve.title":"第 {i}/{n} 次复原","solve.start":"开始复原","solve.stop":"停表","solve.hint":"慢一点：两个桥 → CMLL → LSE，先把流程走顺，再提速。","solve.recorded":"本次记录","solve.none":"还没有记录","solve.ao5":"本次 ao5","solve.endBlock":"完成本环节","solveEntry.kicker":"本次复原","solveEntry.total":"总用时","solveEntry.cmllLabel":"CMLL 段（秒，可留空）","solveEntry.stuckLabel":"最卡的 case（可留空）","solveEntry.none":"无","solveEntry.save":"保存记录","wrap.kicker":"今日训练","wrap.title":"训练完成！","wrap.body":"收下今天的进度，明天继续保持。","wrap.partialTitle":"进度已保存","wrap.partialBody":"训练时长不足 55%，本次不计入计划完成；状态已保存，明天接着来。","wrap.time":"训练时长","wrap.accuracy":"动作正确","wrap.learned":"新学会","wrap.solves":"完整复原","wrap.claim":"领取奖励 · 完成今日训练","done.kicker":"恭喜","done.title":"今日训练完成！","done.partialTitle":"本次训练已保存","done.day":"第","done.time":"用时","done.testScore":"阶段测验","done.levelUp":"升级","done.accuracy":"动作正确率","done.learned":"新公式","done.solves":"复原次数","done.viewPlan":"查看 14 天计划","done.freeTrain":"自由训练","done.backHome":"回到今日","pause.title":"训练已暂停","pause.body":"总时长还剩 {t}。离开面板会自动暂停，数据会保留。","pause.resume":"继续训练","pause.settle":"结束并结算","pause.discard":"放弃本次","pause.endTitle":"结束本次训练？","pause.endBody":"将按当前进度结算：进度 ≥ 55% 记为今日完成，否则只保存进度。","pause.discardTitle":"放弃本次训练？","pause.discardBody":"本次训练的题目、新公式与复原记录都会丢失。","pause.restored":"已恢复上次未完成的训练。","train.kicker":"自适应自由训练","train.title":"观察与复原训练","train.modeChoice":"选择题","train.modeSelf":"自评","train.start":"开始","train.restart":"重新开始","train.pool":"可练 pool","train.cases":"个 case","train.wrongPool":"错题池","train.groups":"练习组：","train.aufHint":"随机 AUF 会让同一个公式以不同方向出现，避免背图。","train.emptyTitle":"先点开始","train.emptyBody":"出题会根据你的练习进度自动安排复习与新学 case。","train.choiceKicker":"识别选择题","train.choicePrompt":"看图，选 case（可先用 2 秒想组名）。","train.selfKicker":"自评模式","train.selfPrompt":"先自己想出动作或 case，再按空格揭示答案。","train.selfHint":"Space 揭示答案，然后 1/2/3 自评。","train.reveal":"揭示答案","train.gradePrompt":"这次识别与动作怎么样？","train.selfAfterReveal":"对照公式自评，然后进入下一题。","train.combo":"连击","train.noLearnedTitle":"当前没有已学 case","train.noLearnedBody":"你还没有已学公式；切到「自动学练」会自动从 2-look 基础公式开始安排学习与复习。","train.goToday":"去今日训练","train.switchAuto":"切到自动学练","train.sessionAsked":"本次题数","train.sessionAccuracy":"正确率","train.sessionAvg":"平均识别","train.wrongHint":"Space 翻看答案 / 新公式完成 · 1 错 / 2 卡 / 3 对 并下一题","plan.kicker":"两周冲刺","plan.title":"第 {n} 天 · 今天练什么","plan.days":"完成天数","plan.calendar":"日历第","plan.finish":"计划截止","plan.behind":"落后 {n} 天","plan.learned":"已学","plan.mastered":"已掌握","plan.continueSession":"继续今日训练","plan.startToday":"开始今日训练","plan.budgetNote":"每天约 {n} 分钟 · 训练中可随时暂停","plan.roadmapKicker":"完整路线","plan.roadmapTitle":"14 天节奏表","plan.legend":"颜色 = case 掌握度","plan.todayBadge":"今天","plan.testBadge":"测验 {n} 题","plan.statusDone":"已完成","plan.statusActive":"训练中","plan.statusCurrent":"当前","plan.statusPartial":"部分完成","plan.statusPending":"待开始","plan.rulesTitle":"落后 / 时间不够怎么办","plan.rule1":"某天没完成：第二天不堆新公式，未学完的会自动顺延到下一次训练。","plan.rule2":"时间不够：用「15 分钟快速版」，保留学新公式与执行 drill，缩短复原环节。","plan.rule3":"执行正确率低于 85%：先不加新公式，只做错题 drill + 完整复原。","plan.rule4":"T / U / L 三组必须练到条件反射；H / Pi 出现频率低，可以顺延。","plan.footer":"计划只是节奏建议，case 掌握度才是真实进度","plan.started":"开始日期","plan.d1.title":"重启手感 · 2-look 兜底","plan.d1.focus":"把 9 个兜底公式过熟（S1/aS1/H1/Pi1/T5/L4/U3/O3/O6），慢速完整复原 3 次，确认能从头走到尾。","plan.d2.title":"T 组（一）","plan.d2.focus":"学 T1–T3；识别重点：U 面亮 2 盏且相邻，就是 T 形。","plan.d3.title":"T 组收尾 + U 起步","plan.d3.focus":"学 T4、T6、U1；T 组随机 AUF 执行，直到 2 秒内开始做动作。","plan.d4.title":"U 组（二）","plan.d4.focus":"学 U2、U4、U5；T 组复习 + U 组认图，注意 T/U 的侧面差异。","plan.d5.title":"U 收尾 + L 起步","plan.d5.focus":"学 U6、L1、L2；T/U 混合抽测，错的进错题池。","plan.d6.title":"L 组（二）","plan.d6.focus":"学 L3、L5、L6；L 组识别 + U 组复习，先把高频三组打牢。","plan.d7.title":"周测 · 半程检查","plan.d7.focus":"T/U/L 识别测试 20 题，目标 ≥85%；完整复原 2 次并记录 CMLL 段。","plan.d8.title":"S 组","plan.d8.focus":"学 S4–S6；S 组识别（U 面亮 1 盏的 Sune 形）。","plan.d9.title":"aS 组（一）","plan.d9.focus":"学 aS2、aS3；T/U/L/S 混合识别，开始区分 S 与 aS。","plan.d10.title":"aS 组（二）","plan.d10.focus":"学 aS4–aS6；S/aS 对比识别，1 盏亮灯的左右方向要一眼分清。","plan.d11.title":"H 组","plan.d11.focus":"学 H2、H3；0 盏亮灯的 H 形识别（两对对称）。","plan.d12.title":"H 收尾 + Pi 起步","plan.d12.focus":"学 H6、Pi2；高频组 T/U/L 错题重练，把弱 case 清掉。","plan.d13.title":"Pi 组","plan.d13.focus":"学 Pi3–Pi5；H/Pi 区分 + 高频抽测，识别慢的 case 进错题池。","plan.d14.title":"终测 · 全 42 例","plan.d14.focus":"学 Pi6；42 case 识别测试 30 题，目标 ≥90%；完整复原并记录分段。","stats.accuracy":"正确率（自评）","stats.avgRecog":"平均决策","stats.ema":"指数平均","stats.today":"今日题数","stats.total":"总题数","stats.minutes":"分钟","stats.questions":"题","stats.learned":"已学公式","stats.mastered":"已掌握","stats.streak":"连续天数","stats.best":"最佳","stats.wrongPool":"错题池","stats.wrongHint":"错题优先","stats.groupsKicker":"分组掌握","stats.groupsTitle":"8 个组的学习进度","stats.groupsHint":"已学 / 该组总数 · 正确率","stats.heatKicker":"42 个 case","stats.heatTitle":"逐 case 掌握热力图","stats.inWrongPool":"错题池","stats.activityKicker":"近 14 天","stats.activityTitle":"训练活跃度","stats.activityHint":"柱子高度 = 当天题数","stats.todayShort":"今天","stats.wrongTitle":"错题回炉","stats.attempts":"尝试次数","stats.case":"case","stats.group":"组","stats.missCount":"错误次数","stats.actions":"操作","stats.view":"查看","stats.noWrong":"错题池是空的，保持住","stats.practiceWrong":"去自由训练练错题","stats.solvesTitle":"完整复原记录","stats.solveTime":"总时间","stats.cmll":"CMLL","stats.stuck":"卡住的 case","stats.noSolves":"还没有复原记录，去今日训练完成一次","stats.recentTitle":"最近尝试","stats.time":"时间","stats.result":"结果","stats.recog":"识别","stats.noRecent":"开始训练后这里会有记录","stats.caseDetail":"case 详情","settings.groupsKicker":"训练范围","settings.groupsTitle":"启用哪些组","settings.groupsHint":"关闭某个组后，自动学练和所有训练模式都不会抽到它（至少保留 1 组）。","settings.drillTitle":"训练行为","settings.learnPace":"新公式学习节奏（同时在学上限）","settings.learnPaceDesc":"未巩固的新公式与错题达到上限或有待复习时，自动暂停解锁新 case，优先安排复习巩固。","settings.pacePause":"暂停新学","settings.paceSteady":"稳健 (2)","settings.paceNormal":"标准 (4)","settings.paceFast":"快速 (6)","settings.auf":"随机 AUF","settings.aufDesc":"每次出题随机旋转 U 层，避免只背固定图。","settings.sound":"提示音","settings.soundDesc":"答对/答错/连击/升级的音效。","settings.hints":"组别提示","settings.hintsDesc":"出现新公式或展开提示时显示该组的朝向识别特征。","settings.wrongFirst":"错题优先","settings.wrongFirstDesc":"在「仅复习 / 全部 42」智能抽题中优先抽错题池与慢题。","settings.reduceMotion":"减少动画","settings.reduceMotionDesc":"关闭浮动、彩带等较重的动画（低配设备友好）。","settings.lookTitle":"外观","settings.palette":"配色方案","settings.paletteDesc":"case 图使用哪套贴纸颜色。","settings.paletteAnki":"黄顶（你的卡）","settings.paletteStandard":"白顶（标准）","settings.paletteNote":"黄顶预设与你 Anki 卡片一致：U 黄、D 白、F 蓝、B 绿、R 红、L 橙；也可以自定义顶色/前面色匹配你手里魔方的配色。","settings.previewCase":"预览","settings.budget":"每日时长","settings.budgetDesc":"目标训练时长。","settings.dataTitle":"数据","settings.export":"导出训练数据","settings.exportDesc":"下载 JSON 备份，换机器/清缓存前记得导出。","settings.exportBtn":"导出 JSON","settings.import":"导入训练数据","settings.importDesc":"从备份恢复全部统计、学习记录与 XP。","settings.importBtn":"选择文件","settings.reset":"重置训练进度","settings.resetDesc":"清空统计、错题池与学习记录（保留配色偏好）。","settings.resetBtn":"重置","settings.resetConfirmTitle":"确定重置？","settings.resetConfirmBody":"所有统计、错题、记忆曲线与 XP 会被清空，且无法撤销。建议先导出备份。","settings.resetConfirm":"确认重置","settings.storage":"本地数据","settings.algset":"公式库","settings.localOnly":"所有数据只存在本机浏览器 localStorage 中，不上传任何服务器。","settings.keysTitle":"键盘快捷键","settings.keySpace":"翻看公式 / 确认新学","settings.keyDigits":"选择题选项","settings.keyGrade":"1 错 / 2 卡住 / 3 做对 并下一题","settings.keyAlg":"展开/隐藏公式","settings.keyPause":"关闭弹窗","settings.keyEnter":"确认","settings.about":"公式来自你的 Anki「娱乐」deck，42 条 CMLL 已通过独立校验（42/42）。自由训练采用类 Anki 流程与轻量 FSRS 调度：打乱后观察复原，Space 翻看公式，按 1 错 / 2 卡住 / 3 做对 自评并直接进入下一题。有到期复习或错题时优先巩固；空闲且未巩固公式少于上限时，按「2-look 基础 9 例 → T → U → L → S → aS → H → Pi」自动引入新公式。掌握条件：不看公式连续 3 次顺利复原（选择题/自评模式下需 ≤2 秒），且成功分布在至少 2 个不同日期。","toast.exported":"已导出 JSON 备份","toast.exportFailed":"导出失败，请重试","toast.imported":"训练数据已恢复","toast.importFailed":"导入失败：文件格式不对","toast.reset":"训练进度已重置","levelUp.kicker":"升级！","levelUp.body":"继续练，下一级就在眼前","group.O.hint":"U 面 4 盏全亮：只判断换位（O3 / O6）。","group.T.hint":"U 面亮 2 盏且相邻：T 形。","group.U.hint":"U 面亮 2 盏：U 形，注意与 T / L 的侧面差异。","group.L.hint":"U 面亮 2 盏：L 形，与 T / U 靠侧面朝向区分。","group.S.hint":"U 面亮 1 盏：Sune 形（S 组）。","group.aS.hint":"U 面亮 1 盏：反 Sune 形（aS 组）。","group.H.hint":"U 面 0 盏亮：H 形，两对对称。","group.Pi.hint":"U 面 0 盏亮：Pi 形，与 H 的对称方式不同。","view.net":"展开图","view.cube3d":"3D 视图","view.dragHint":"拖动旋转视角 · 双击复位","scramble.title":"打乱成这个状态","scramble.setup":"从复原魔方打乱","scramble.setupHint":"照着这个顺序打乱复原的魔方，就能得到和图里完全一致的状态，再练习公式。","scramble.copy":"复制","learn.practiceHint":"Enter 下一个","settings.view":"默认视图","settings.viewDesc":"训练、学新公式时使用哪种 case 图。","settings.paletteCustom":"自定义","settings.topColor":"顶面 U 颜色","settings.frontColor":"正面 F 颜色","settings.customHint":"选好顶色和前面色，其余四面色会按标准配色自动推导；3D 预览可以拖动检查视角。","stats.timeTrained":"累计训练","stats.allTime":"全部时间","color.white":"白","color.yellow":"黄","color.red":"红","color.orange":"橙","color.green":"绿","color.blue":"蓝","face.U":"U","face.F":"F","face.R":"R","face.B":"B","face.L":"L","face.D":"D","learn.goalTitle":"过关检查","learn.goalText":"不用背符号：遮住公式后，在真实魔方上连续盲做 3 次（慢一点没关系），就算学会。","learn.gate1":"遮住公式，在真实魔方上完成第 1 次","learn.gate2":"不看书，连续做第 2 次","learn.gate3":"不看书，连续做第 3 次","learn.checkStart":"开始自测","learn.checkReady":"完成三项检查后，「学会了」才会激活","learn.notYet":"还不熟，下次再学","learn.revealAgain":"再看一遍公式","learn.formulaHidden":"公式已隐藏 —— 直接在真实魔方上做，不用背符号","q.slowBadge":"超时（>2s）","q.slowTip":"答对但超过 2 秒：不计入掌握连对，建议再练快一点。","stats.successDays":"达标天数","learn.checkKeys":"Space / Enter：开始自测 → 逐项勾选 → 再按确认学会 · 1–3 可单独勾选","settings.randomEdges":"随机棱块场景","settings.randomEdgesDesc":"在选择题 / 自评 / 详情页打乱时同时随机化 6 条 LSE 棱；「观察复原」模式使用纯逆公式，执行正确后魔方回到复原以便连续刷题。","scramble.randomTag":"随机棱块","scramble.scenarioHint":"LSE 棱块已随机化：打乱只保证角块图案与图一致；执行 AUF + 公式后角块复原、棱块仍乱。","block.drill":"执行 drill","block.drill.desc":"看视觉模式，在真实魔方上直接执行；记录决策/执行时间并自评，不要求命名字母。","block.items":"执行 {n} 题","drill.noNaming":"不用说出 case 名，直接做动作","drill.target":"目标","drill.targetHint":"决策 ≤ 2s","drill.setupTitle":"打乱并独立复原","drill.setupHint":"从复原状态照下方打乱魔方，在手里观察并完成复原；无需计时，做完（或想不起来）按 Space 翻看公式并自评。","drill.setupNote":"打乱完成后按 Space 开始看模式。","drill.setupDone":"已摆好，开始","drill.readyTitle":"看模式，准备执行","drill.readyHint":"看到 case 后，准备好就按 Space 开始；不用命名它。","drill.runTitle":"观察并复原","drill.runHint":"在真实魔方上完成 AUF + 公式复原；完成后按 Space 停表。","drill.decision":"决策","drill.exec":"执行","drill.startExec":"开始复原","drill.finishExec":"复原完成","drill.aufNote":"本题先用 AUF：","drill.aufValue":"U×{n}","drill.aufNone":"无 AUF","drill.gradeHint":"只需核对或复原 1 次；无需原地反复刷，直接按 1 / 2 / 3 评分并下一题。","drill.correct":"做对了","drill.stuck":"卡住","drill.wrong":"做错了","drill.wrongNote":"做错/卡住：先把魔方复原，再继续下一题。","stats.avgExec":"平均执行","train.modeExec":"观察复原","train.poolAuto":"自动学练","train.poolLearned":"仅复习","train.poolAll":"全部 42","train.execKicker":"观察复原","train.showAnswer":"不会，看答案","train.notRecorded":"本次只看答案，未记录时间","drill.setupBadge":"打乱","train.pickSmart":"智能优先","train.pickRandom":"随机","train.autoHint":"自动根据练习情况安排复习、错题巩固与新公式解锁：到期复习与错题优先，稳定后自动解锁下一个新 case。","train.smartHint":"按遗忘曲线 + 错题/慢题加权抽题：久未练、错过的、慢的优先；仍保持组筛选和交错。","train.randomHint":"纯随机抽题，不做优先级调度。","train.showAlg":"不会，看公式","train.hideAlg":"隐藏公式","train.algHint":"想不起来时按 A 原地展开公式，不用切页。","train.algOnPage":"打乱、视图、公式都在这一页","train.skipCase":"换一题","train.queueLearned":"已学","train.queueDue":"待复习","train.nextLearn":"下一新学","train.allUnlocked":"全部已解锁","train.reasonNew":"新学公式","train.reasonRelearn":"错题回炉","train.reasonDue":"到期复习","train.reasonConsolidate":"巩固强化","train.reasonManual":"指定练习","train.reasonPractice":"自由练习","train.newSetupTitle":"首次学习","train.newSetupHint":"照下方打乱摆好后按分块顺 2~3 遍，约 3 分钟后会隐藏公式盲抽；不要只靠死记字母。","train.newDoneNext":"练好了，稍后抽查","train.frontNoPeekHint":"观察色块特征并凭记忆复原；想不起或做完后按 Space 核对公式。","train.flipReveal":"显示公式与答案","train.lastCard":"上一题","train.newAlgHint":"首次学习默认展开公式。","train.alreadyKnown":"本来就会，明天再复习","train.markedKnownToast":"已将 {name} 设为已学，安排明天复习","train.peekedWarning":"已展开公式：本次将计为需巩固，稍后会自动再次抽查盲做。","train.peekedBadge":"已看公式","train.peekedResult":"已看公式需巩固","train.newGradeHint":"首次试做完成！按 1 记住动作 · 2 有点卡 · 3 没记住","train.peekedGradeHint":"因为看过了公式，按 1 会安排短时后再测一次盲做；按 3 记入错题。","train.nextReview":"下次复习","train.newGraduatedHint":"稍后会自动隐藏公式抽查一次","due.now":"已到期","due.sec":"{n} 秒后","due.min":"{n} 分钟后","due.hour":"{n} 小时后","due.day":"{n} 天后","stats.dueReviews":"待复习","stats.dueBadge":"待复习","stats.attemptsAccuracy":"尝试 · 正确率","stats.stability":"稳定度","stats.retention":"记忆度","stats.daysUnit":"天","stats.shortConsolidate":"短时巩固","stats.practiceThis":"立即练习此题","stats.markKnown":"设为已学","stats.resetCase":"重置为未学","stats.caseResetToast":"已重置 {name} 为未学状态","stats.queueKicker":"自适应学习路线","stats.queueTitle":"解锁与复习顺序","stats.queueHint":"颜色表示掌握度，橙框为待复习，虚线框为下一个待解锁 case；点击任意格子可查看或单独练习。","stats.stageBase":"基础 9 例","train.filterToggle":"筛选 / 模式","train.modeLabel":"模式","train.setupSlotLabel":"打乱魔方（从复原态）","train.solveSlotLabel":"复原公式","train.onceBadge":"核对或还原 1 次即可，无需原地连刷","train.newSlotTip":"按分块慢做 2~3 遍顺手感","train.cueLabel":"识别看点","train.setupRefLabel":"本次打乱：","cue.O3":"4 顶黄；仅 1 条同色短边（左侧），邻角换位（类似 T-Perm）。","cue.O6":"4 顶黄；四侧全为对色、无任何同色短边（对角互换）。","cue.T1":"前 2 顶黄；前侧同色、后侧对色（且后顶两角同色）。","cue.T2":"前 2 顶黄；前后两侧都同色（双同色条、后顶两角对色）。","cue.T3":"左 2 顶黄 + 右侧黄贴外翻（左手 L-Sexy + L-Sledge）。","cue.T4":"前 2 顶黄；前后两侧都对色（后顶两角同色）。","cue.T5":"右 2 顶黄 + 左侧黄贴外翻（右手 Sexy + Sledge）。","cue.T6":"后 2 顶黄；前侧同色条 + 前顶两角对色（双宽转公式）。","cue.U1":"后头灯（前 2 顶黄）；前侧同色条，后顶两角对色。","cue.U2":"左头灯（右 2 顶黄）；右侧同色条，前后两侧都对色。","cue.U3":"前头灯（后 2 顶黄）；右后左三面均邻色（无同色无对色）。","cue.U4":"前头灯（后 2 顶黄）；右后左三面外贴全对色。","cue.U5":"后头灯（前 2 顶黄）；前侧邻色，后顶两角也是邻色。","cue.U6":"左头灯（右 2 顶黄）；右侧对色，前后两侧邻色（F Sexy F'）。","cue.L1":"主斜顶黄（左后+右前）；前右两侧邻色，另两顶角也是邻色。","cue.L2":"主斜顶黄（左后+右前）；顶面另两角同色（左侧对色）。","cue.L3":"主斜顶黄（左后+右前）；顶面另两角对色（后侧对色）。","cue.L4":"副斜顶黄（右后+左前）；顶面另两角对色（L3 镜像）。","cue.L5":"副斜顶黄（右后+左前）；顶面另两角同色（L2 镜像）。","cue.L6":"主斜顶黄（左后+右前）；前右黄贴外翻，后左两侧与顶余两角皆邻色。","cue.S1":"左前 1 角顶黄；顶面斜对角对色，前左外色与右前外色同色（纯 Sune）。","cue.S2":"左前 1 角顶黄；右顶对色，顶左后色与右前外贴对色。","cue.S3":"左前 1 角顶黄；后顶对色，顶左后色与右前外贴对色。","cue.S4":"左前 1 角顶黄；右顶对色，但顶左后色与右前外贴同色（T5 + Sune）。","cue.S5":"左前 1 角顶黄；后顶对色，但顶左后色与右前外贴同色（右手 Niklas）。","cue.S6":"右后 1 角独立顶黄（S 组里唯一顶黄落在右后角的形态）。","cue.aS1":"右后 1 角顶黄；左前顶色与后左外贴同色（纯反 Sune）。","cue.aS2":"右前 1 角顶黄；右侧外两贴对色，顶左后色与右前外贴同色。","cue.aS3":"右前 1 角顶黄；右侧外两贴邻色，顶左后色与右前外贴同色（左手 Niklas）。","cue.aS4":"右前 1 角顶黄；右侧外两贴对色，但顶左后色与右前外贴对色。","cue.aS5":"右前 1 角顶黄；右侧外两贴邻色，但顶左后色与右前外贴对色。","cue.aS6":"左后 1 角独立顶黄（aS 组里唯一顶黄落在左后角的形态）。","cue.H1":"前后双头灯；顶面左列与右列皆同色、横行对色。","cue.H2":"前后双头灯；顶面前横同色、后横对色。","cue.H3":"左右双头灯；顶面前横同色、后横对色（U6 + T5）。","cue.H6":"前后双头灯；顶面前横与后横皆同色（F 3×Sexy F'）。","cue.Pi1":"左头灯；右侧外两贴对色，顶面右列同色（F 2×Sexy F'）。","cue.Pi2":"后头灯；顶面右后-左前斜对角同色，另一条斜对角对色。","cue.Pi3":"前头灯；后侧同色条，顶面两条斜对角皆同色。","cue.Pi4":"左头灯；右侧外两贴邻色，顶面右后-左前斜对角同色。","cue.Pi5":"右头灯；顶面左列与右列皆同色、前横后横皆对色。","cue.Pi6":"前头灯；后侧同色条，顶面前横同色、后横对色。"};
-    const DICT_EN = {"appTitle":"CMLL Trainer","tagline":"Adaptive Roux CMLL · observe & solve","panel":"CMLL trainer","tab.today":"Today","tab.train":"Free drill","tab.plan":"14-day plan","tab.stats":"Stats","tab.settings":"Settings","greet.night":"Late night — how about a light recognition set?","greet.morning":"Good morning. Let's warm up.","greet.afternoon":"Good afternoon. A quick recognition set?","greet.evening":"Good evening. Bank today's progress.","head.streakUnit":"day streak","head.streakTitle":"Consecutive training days","head.live":"Session running","head.paused":"Session paused","head.resume":"Resume","bucket.unseen":"Unseen","bucket.learning":"Learning","bucket.mastered":"Mastered","auf.none":"No AUF","common.cancel":"Cancel","common.close":"Close","hero.day":"Day {n}","hero.start":"Start today's session","hero.quick":"15-minute quick mode","hero.freeTrain":"Free drill","hero.daysDone":"Plan done","hero.streakDays":"Day streak","hero.minutesToday":"Minutes today","hero.todayGoal":"Today's goal","today.planKicker":"Today's plan","today.planTitle":"How the 30 minutes run","today.newCases":"New cases today:","today.noNewCases":"No new formulas today — focus on review and full solves.","today.tip":"Tip: act directly on the pattern — no naming needed; aim for a ≤2s decision.","today.behindTitle":"You are {n} day(s) behind","today.behindBody":"No problem — keep your own pace. Today continues from your current progress, and unfinished cases carry over automatically.","block.warmup":"Warm-up recognition","block.warmup.desc":"Fast recognition questions on cases you have already learned.","block.learn":"Learn new formulas","block.learn.desc":"Read the diagram and formula, then blind-execute a few times on the real cube; three checks make it learned.","block.recognize":"Recognition drill","block.recognize.desc":"Random-AUF questions: which case is it?","block.test":"Stage test","block.test.desc":"A timed recognition test to check this stage.","block.solve":"Full solves","block.solve.desc":"Solve on a real cube and record total + CMLL split.","block.wrap":"Wrap-up","block.wrap.desc":"Collect today's progress, XP and combo rewards.","block.questions":"{n} questions","block.cards":"{n} formulas","block.solves":"{n} solves","block.blockStats":"{n} questions · {s}s","block.testResult":"Correct {c}/{n}","block.doneTitle":"completed","block.next":"Next block","block.finish":"Finish session","block.nextKicker":"Next up","block.start":"Start this block","block.skip":"Skip this block","session.pause":"Pause","session.end":"End session","session.left":"left","session.day":"Day","session.quick":"quick","session.total":"Trained","q.kicker":"Recognition","q.prompt":"Which case is this? Name the group and case first.","q.hint":"Press 1–4 or click an option.","q.recognition":"Recognition time","q.correct":"Correct","q.wrong":"Wrong","q.next":"Next","q.answerAlg":"Answer and algorithm","q.yourRecog":"Recognition","q.autoNext":"Correct — moving on…","q.wrongTip":"Learn AUF + algorithm together: align the U layer first, then execute.","q.keyboard":"1–4 to answer · Space to continue","quiz.kicker":"Stage test","quiz.prompt":"Timed recognition: name the case, then pick the answer.","learn.subtitle":"Study the diagram and formula, then drill it on a real cube.","learn.aufNote":"The algorithm has no leading AUF; in a real solve you align U first, then execute.","learn.sourceAuf":"Source-card AUF:","learn.groupHint":"Group hint: {g}. Recall this group's orientation pattern, then confirm the case.","learn.learned":"Got it — next","learn.skip":"Skip for now","solve.kicker":"Full solve","solve.title":"Solve {i}/{n}","solve.start":"Start solve","solve.stop":"Stop","solve.hint":"Go slow: two blocks → CMLL → LSE. Get the flow first, speed later.","solve.recorded":"Recorded","solve.none":"Nothing recorded yet","solve.ao5":"Session ao5","solve.endBlock":"Finish this block","solveEntry.kicker":"This solve","solveEntry.total":"Total time","solveEntry.cmllLabel":"CMLL split (seconds, optional)","solveEntry.stuckLabel":"Stuck case (optional)","solveEntry.none":"None","solveEntry.save":"Save solve","wrap.kicker":"Today's session","wrap.title":"Session done!","wrap.body":"Take today's progress and keep going tomorrow.","wrap.partialTitle":"Progress saved","wrap.partialBody":"Under 55% of the budget, so this does not count as the day's completion — your progress is saved for next time.","wrap.time":"Time","wrap.accuracy":"Execution","wrap.learned":"New cases","wrap.solves":"Solves","wrap.claim":"Claim rewards · finish today","done.kicker":"Nice work","done.title":"Today's session complete!","done.partialTitle":"Session saved","done.day":"Day","done.time":"Time","done.testScore":"Stage test","done.levelUp":"level up","done.accuracy":"Execution accuracy","done.learned":"New formulas","done.solves":"Solves","done.viewPlan":"View the 14-day plan","done.freeTrain":"Free drill","done.backHome":"Back to today","pause.title":"Session paused","pause.body":"{t} left. Leaving the panel pauses automatically and keeps your data.","pause.resume":"Resume","pause.settle":"End and settle","pause.discard":"Discard","pause.endTitle":"End this session?","pause.endBody":"Progress is settled now: ≥55% of the budget counts as today's completion, otherwise progress is only saved.","pause.discardTitle":"Discard this session?","pause.discardBody":"Questions, newly learned cases and solve records from this session will be lost.","pause.restored":"Restored an unfinished session.","train.kicker":"Adaptive free drill","train.title":"Observe & solve drill","train.modeChoice":"Multiple choice","train.modeSelf":"Self-graded","train.start":"Start","train.restart":"Restart","train.pool":"Pool","train.cases":"cases","train.wrongPool":"Wrong pool","train.groups":"Groups:","train.aufHint":"Random AUF shows the same case from different angles so you cannot memorize one picture.","train.emptyTitle":"Press start","train.emptyBody":"Questions automatically schedule new cases and spaced reviews based on your practice.","train.choiceKicker":"Recognition choice","train.choicePrompt":"Look, then pick the case (name the group in your head first).","train.selfKicker":"Self-graded","train.selfPrompt":"Recall the move or case, then press Space to reveal the answer.","train.selfHint":"Space reveals the answer; press 1/2/3 to self-grade.","train.reveal":"Reveal answer","train.gradePrompt":"How did it go?","train.selfAfterReveal":"Compare with the formula, then grade yourself.","train.combo":"Combo","train.noLearnedTitle":"No learned cases yet","train.noLearnedBody":"You have no learned formulas yet — switch to Auto learn & review to unlock base cases and schedule reviews automatically.","train.goToday":"Go to today","train.switchAuto":"Switch to Auto learn","train.sessionAsked":"Questions","train.sessionAccuracy":"Accuracy","train.sessionAvg":"Avg recognition","train.wrongHint":"Space flip / finish new · 1 wrong / 2 stuck / 3 correct","plan.kicker":"Two-week sprint","plan.title":"Day {n} · what to train today","plan.days":"Days done","plan.calendar":"Calendar day","plan.finish":"Plan ends","plan.behind":"{n} day(s) behind","plan.learned":"Learned","plan.mastered":"Mastered","plan.continueSession":"Resume today's session","plan.startToday":"Start today's session","plan.budgetNote":"About {n} minutes a day · pause any time","plan.roadmapKicker":"Full roadmap","plan.roadmapTitle":"The 14-day schedule","plan.legend":"Colour = case mastery","plan.todayBadge":"today","plan.testBadge":"test {n}","plan.statusDone":"Done","plan.statusActive":"In session","plan.statusCurrent":"Current","plan.statusPartial":"Partial","plan.statusPending":"Upcoming","plan.rulesTitle":"Behind or short on time?","plan.rule1":"Missed a day: do not pile new formulas. Unfinished cases carry into the next session.","plan.rule2":"Short on time: use the 15-minute quick mode — it keeps new formulas and the execution drill, and trims solves.","plan.rule3":"Execution accuracy below 85%: pause new formulas and run wrong-case drills plus full solves.","plan.rule4":"T / U / L must become reflex; H / Pi are rare and can be postponed.","plan.footer":"The plan is a pace guide — case mastery is the real progress","plan.started":"Started","plan.d1.title":"Rebuild feel · 2-look base","plan.d1.focus":"Drill the 9 fallback formulas (S1/aS1/H1/Pi1/T5/L4/U3/O3/O6), then do 3 slow full solves to confirm the whole flow.","plan.d2.title":"T group (1)","plan.d2.focus":"Learn T1–T3. Recognition cue: two U-stickers up and adjacent = T shape.","plan.d3.title":"T wrap-up + U start","plan.d3.focus":"Learn T4, T6, U1. Random-AUF T execution until the move starts within 2 seconds.","plan.d4.title":"U group (2)","plan.d4.focus":"Learn U2, U4, U5. Review T plus U diagrams; compare T and U side stickers.","plan.d5.title":"U wrap-up + L start","plan.d5.focus":"Learn U6, L1, L2. Mixed T/U quiz; misses go to the wrong pool.","plan.d6.title":"L group (2)","plan.d6.focus":"Learn L3, L5, L6. L recognition plus U review; lock in the three high-frequency groups.","plan.d7.title":"Weekly test · halfway check","plan.d7.focus":"20-question T/U/L recognition test, target ≥85%; 2 full solves with a CMLL split recorded.","plan.d8.title":"S group","plan.d8.focus":"Learn S4–S6; S recognition (one U sticker up, Sune shape).","plan.d9.title":"aS group (1)","plan.d9.focus":"Learn aS2, aS3. Mixed T/U/L/S recognition; start telling S and aS apart.","plan.d10.title":"aS group (2)","plan.d10.focus":"Learn aS4–aS6. S/aS comparison drills; the one-up-sticker direction must be instant.","plan.d11.title":"H group","plan.d11.focus":"Learn H2, H3; H recognition with zero U stickers up (two symmetric pairs).","plan.d12.title":"H wrap-up + Pi start","plan.d12.focus":"Learn H6, Pi2. Re-drill weak cases from the high-frequency groups T/U/L.","plan.d13.title":"Pi group","plan.d13.focus":"Learn Pi3–Pi5; H/Pi discrimination plus mixed high-frequency quiz.","plan.d14.title":"Final test · all 42","plan.d14.focus":"Learn Pi6; 30-question all-case recognition test, target ≥90%; full solves with splits recorded.","stats.accuracy":"Accuracy (self-graded)","stats.avgRecog":"Avg decision","stats.ema":"exponential avg","stats.today":"Questions today","stats.total":"Total questions","stats.minutes":"min","stats.questions":"questions","stats.learned":"Formulas learned","stats.mastered":"Mastered","stats.streak":"Day streak","stats.best":"best","stats.wrongPool":"Wrong pool","stats.wrongHint":"priority drills","stats.groupsKicker":"Group mastery","stats.groupsTitle":"Progress across the 8 groups","stats.groupsHint":"learned / total · accuracy","stats.heatKicker":"42 cases","stats.heatTitle":"Per-case mastery heatmap","stats.inWrongPool":"Wrong pool","stats.activityKicker":"Last 14 days","stats.activityTitle":"Training activity","stats.activityHint":"bar height = questions that day","stats.todayShort":"today","stats.wrongTitle":"Wrong-case reviews","stats.attempts":"Attempts","stats.case":"case","stats.group":"group","stats.missCount":"Misses","stats.actions":"Actions","stats.view":"View","stats.noWrong":"Wrong pool is empty — keep it that way","stats.practiceWrong":"Drill wrong cases","stats.solvesTitle":"Full-solve log","stats.solveTime":"Total","stats.cmll":"CMLL","stats.stuck":"Stuck case","stats.noSolves":"No solves yet — do one in today's session","stats.recentTitle":"Recent attempts","stats.time":"Time","stats.result":"Result","stats.recog":"Recognition","stats.noRecent":"Attempts will appear here once you train","stats.caseDetail":"case detail","settings.groupsKicker":"Training scope","settings.groupsTitle":"Enabled groups","settings.groupsHint":"Disabled groups are excluded from adaptive learning and all drills (at least 1 group stays enabled).","settings.drillTitle":"Drill behaviour","settings.learnPace":"Learning pace (active new-case cap)","settings.learnPaceDesc":"When due reviews exist or un-consolidated / wrong cases reach this cap, new formulas pause so reviews come first.","settings.pacePause":"Pause new","settings.paceSteady":"Steady (2)","settings.paceNormal":"Standard (4)","settings.paceFast":"Fast (6)","settings.auf":"Random AUF","settings.aufDesc":"Rotate the U layer randomly for each question so you cannot memorise a single picture.","settings.sound":"Sounds","settings.soundDesc":"Correct / wrong / combo / level-up bleeps.","settings.hints":"Group hints","settings.hintsDesc":"Show the orientation hint for the group when learning a new formula.","settings.wrongFirst":"Wrong cases first","settings.wrongFirstDesc":"In Learned / All 42 smart mode, prioritise the wrong pool and slow or overdue cases.","settings.reduceMotion":"Reduce motion","settings.reduceMotionDesc":"Turn off floating, confetti and other heavy animations (low-end friendly).","settings.lookTitle":"Appearance","settings.palette":"Colour scheme","settings.paletteDesc":"Which sticker palette the case diagrams use.","settings.paletteAnki":"Yellow top (your deck)","settings.paletteStandard":"White top (standard)","settings.paletteNote":"The yellow-top preset matches your Anki cards (U yellow, D white, F blue, B green, R red, L orange); choose Custom to match your own cube.","settings.previewCase":"Preview","settings.budget":"Daily budget","settings.budgetDesc":"Target session length.","settings.dataTitle":"Data","settings.export":"Export training data","settings.exportDesc":"Download a JSON backup — do this before switching machines or clearing storage.","settings.exportBtn":"Export JSON","settings.import":"Import training data","settings.importDesc":"Restore all stats, memory schedule and XP from a backup.","settings.importBtn":"Choose file","settings.reset":"Reset training progress","settings.resetDesc":"Clear stats, wrong pool and learning history (colour preference is kept).","settings.resetBtn":"Reset","settings.resetConfirmTitle":"Reset everything?","settings.resetConfirmBody":"All stats, wrong cases, memory states and XP will be cleared and cannot be recovered. Export a backup first.","settings.resetConfirm":"Yes, reset","settings.storage":"Local data","settings.algset":"Algset","settings.localOnly":"Everything is stored in this browser's localStorage only; nothing is uploaded.","settings.keysTitle":"Keyboard shortcuts","settings.keySpace":"flip answer / finish new card","settings.keyDigits":"pick an option","settings.keyGrade":"1 wrong / 2 stuck / 3 correct & next","settings.keyAlg":"show / hide formula","settings.keyPause":"close dialog","settings.keyEnter":"confirm","settings.about":"Formulas come from your Anki “娱乐” deck; all 42 CMLL algorithms passed an independent validation (42/42). Free drill uses an Anki-style flow with lightweight FSRS scheduling: scramble, observe & solve on your cube, press Space to reveal the formula, and press 1 wrong / 2 stuck / 3 correct to grade and move straight to the next card. Due reviews and mistakes take priority; when caught up and active un-consolidated cases are below your cap, the next unseen formula unlocks automatically (2-look base 9 → T → U → L → S → aS → H → Pi). Mastery requires 3 clean unaided passes (≤2s for timed choice/self) across at least 2 distinct days.","toast.exported":"JSON backup exported","toast.exportFailed":"Export failed, please retry","toast.imported":"Training data restored","toast.importFailed":"Import failed: unrecognised file","toast.reset":"Training progress reset","levelUp.kicker":"Level up!","levelUp.body":"Keep drilling — the next level is close","group.O.hint":"All 4 U stickers up: only permutation to judge (O3 / O6).","group.T.hint":"2 U stickers up and adjacent: the T shape.","group.U.hint":"2 U stickers up: the U shape — compare side stickers with T / L.","group.L.hint":"2 U stickers up: the L shape — tell it from T / U by the sides.","group.S.hint":"1 U sticker up: Sune shape (S group).","group.aS.hint":"1 U sticker up: anti-Sune shape (aS group).","group.H.hint":"0 U stickers up: H shape, two symmetric pairs.","group.Pi.hint":"0 U stickers up: Pi shape, symmetries differ from H.","view.net":"Flat","view.cube3d":"3D","view.dragHint":"Drag to rotate · double-click to reset","scramble.title":"Scramble into this state","scramble.setup":"Scramble from solved","scramble.setupHint":"Apply this sequence to a solved cube to set up exactly the state in the diagram, then practise the algorithm.","scramble.copy":"Copy","learn.practiceHint":"Enter = next","settings.view":"Default view","settings.viewDesc":"Which case diagram training and learning use.","settings.paletteCustom":"Custom","settings.topColor":"Top (U) colour","settings.frontColor":"Front (F) colour","settings.customHint":"Pick the top and front colours; the other four faces follow automatically. Drag the 3D preview to check angles.","stats.timeTrained":"Total training","stats.allTime":"all time","color.white":"White","color.yellow":"Yellow","color.red":"Red","color.orange":"Orange","color.green":"Green","color.blue":"Blue","face.U":"U","face.F":"F","face.R":"R","face.B":"B","face.L":"L","face.D":"D","learn.goalTitle":"Before marking learned","learn.goalText":"No notation to memorise: cover the formula, then execute it blind three times in a row on the real cube (slow is fine).","learn.gate1":"Cover the formula and execute it once on the cube","learn.gate2":"Second blind execution, back to back","learn.gate3":"Third blind execution, back to back","learn.checkStart":"Start self-check","learn.checkReady":"“Learned” unlocks after all three checks","learn.notYet":"Not yet — review next time","learn.revealAgain":"Show the formula again","learn.formulaHidden":"Formula hidden — just execute on the cube, no recitation needed","q.slowBadge":"Slow (>2s)","q.slowTip":"Correct but over 2s: it does not extend the mastery streak — try to get faster.","stats.successDays":"Success days","learn.checkKeys":"Space / Enter: start the check → tick each step → confirm when ready · 1–3 toggles one step","settings.randomEdges":"Random LSE edges","settings.randomEdgesDesc":"Randomises the 6 LSE edges in choice, self-graded and detail scrambles. Observe & solve keeps clean inverse setups so the cube returns to solved after each rep.","scramble.randomTag":"random LSE","scramble.scenarioHint":"LSE edges are randomised: the setup only guarantees the corner pattern; after AUF + alg the corners are solved and the edges stay scrambled.","block.drill":"Execution drill","block.drill.desc":"See the pattern, execute directly on the real cube, record decision/execution times and self-grade. No naming step.","block.items":"{n} executions","drill.noNaming":"No case name needed — just execute","drill.target":"Target","drill.targetHint":"decision ≤ 2s","drill.setupTitle":"Scramble & solve from memory","drill.setupHint":"Apply this setup to a solved cube, then observe and solve it directly in your hands — no timer needed. Press Space when done (or if stuck) to reveal the formula and grade.","drill.setupNote":"Press Space when the setup is done.","drill.setupDone":"Set up, start","drill.readyTitle":"Read the pattern","drill.readyHint":"When you know the move, press Space to start the timer. No naming.","drill.runTitle":"Observe & solve","drill.runHint":"Execute AUF + algorithm on your real cube; press Space when solved.","drill.decision":"Decision","drill.exec":"Execution","drill.startExec":"Start solving","drill.finishExec":"Solved, stop","drill.aufNote":"Apply AUF first:","drill.aufValue":"U x {n}","drill.aufNone":"no AUF","drill.gradeHint":"Verify or execute once to recover — avoid grinding in place. Rate 1 / 2 / 3 for the next card.","drill.correct":"Correct","drill.stuck":"Stuck","drill.wrong":"Wrong","drill.wrongNote":"If wrong or stuck, solve the cube before the next item.","stats.avgExec":"Avg execution","train.modeExec":"Observe & solve","train.poolAuto":"Auto learn","train.poolLearned":"Review only","train.poolAll":"All 42","train.execKicker":"Observe & solve","train.showAnswer":"Not sure — show answer","train.notRecorded":"Answer-only round, not recorded","drill.setupBadge":"Scramble","train.pickSmart":"Smart order","train.pickRandom":"Random","train.autoHint":"Automatically schedules reviews, mistake repair and new cases based on your usage: due reviews and mistakes first, unlocking new cases once steady.","train.smartHint":"Priority sampling from a forgetting curve + error/slow weighting: overdue, wrong and slow cases first; group filters and interleaving still apply.","train.randomHint":"Pure random sampling, no priority scheduling.","train.showAlg":"Show formula","train.hideAlg":"Hide formula","train.algHint":"Press A to expand the formula in place if stuck — no page switch.","train.algOnPage":"Scramble, view and formula all on this page","train.skipCase":"Skip case","train.queueLearned":"Learned","train.queueDue":"Due","train.nextLearn":"Next new","train.allUnlocked":"All unlocked","train.reasonNew":"New formula","train.reasonRelearn":"Mistake repair","train.reasonDue":"Review due","train.reasonConsolidate":"Consolidate","train.reasonManual":"Targeted drill","train.reasonPractice":"Free practice","train.newSetupTitle":"New Case","train.newSetupHint":"Set up with the scramble below and run 2–3 smooth chunked reps; a hidden check returns in ~3 min.","train.newDoneNext":"Practised — quiz me soon","train.frontNoPeekHint":"Recognise the visual pattern and solve from memory; press Space to check.","train.flipReveal":"Show formula & answer","train.lastCard":"Last","train.newAlgHint":"Formula is shown automatically for brand-new cases.","train.alreadyKnown":"Already know it — review tomorrow","train.markedKnownToast":"Marked {name} as learned — scheduled for tomorrow","train.peekedWarning":"Formula expanded: this round counts as needing review and will return soon.","train.peekedBadge":"Peeked","train.peekedResult":"Peeked (needs review)","train.newGradeHint":"First pass done! 1 got the moves · 2 hesitant · 3 forgot","train.peekedGradeHint":"Since you checked the formula, 1 schedules a quick blind re-check; 3 adds to wrong pool.","train.nextReview":"Next review","train.newGraduatedHint":"will return shortly with formula hidden","due.now":"Due now","due.sec":"in {n}s","due.min":"in {n}m","due.hour":"in {n}h","due.day":"in {n}d","stats.dueReviews":"Due reviews","stats.dueBadge":"Due","stats.attemptsAccuracy":"Attempts · accuracy","stats.stability":"Stability","stats.retention":"Retention","stats.daysUnit":"d","stats.shortConsolidate":"Short-term","stats.practiceThis":"Practice now","stats.markKnown":"Mark learned","stats.resetCase":"Reset to unseen","stats.caseResetToast":"Reset {name} back to unseen","stats.queueKicker":"Adaptive learning queue","stats.queueTitle":"Unlock & review order","stats.queueHint":"Colour = mastery, amber border = due for review, dashed = next case to unlock. Click any tile to inspect or drill it.","stats.stageBase":"2-look base (9)","train.filterToggle":"Filters / Mode","train.modeLabel":"Mode","train.setupSlotLabel":"Setup scramble (from solved)","train.solveSlotLabel":"Solve algorithm","train.onceBadge":"Verify or recover once — skip grinding","train.newSlotTip":"2–3 slow chunked reps for muscle flow","train.cueLabel":"Recognition cue","train.setupRefLabel":"Setup:","cue.O3":"All 4 U corners solved orientation; only 1 side bar (left), adjacent T-perm style swap.","cue.O6":"All 4 U corners solved orientation; opposite colors on all 4 sides, diagonal swap.","cue.T1":"Front 2 U top; front bar, back opposite (and back U pair matches).","cue.T2":"Front 2 U top; bars on both front & back (back U pair opposite).","cue.T3":"Left 2 U top with right pair facing out (left-hand L-Sexy + L-Sledge).","cue.T4":"Front 2 U top; front & back both opposite (back U pair matches).","cue.T5":"Right 2 U top with left pair facing out (right-hand Sexy + Sledge).","cue.T6":"Back 2 U top; front bar with front U pair opposite (wide-r commutator).","cue.U1":"Back headlights (front 2 U top); front bar and back U pair opposite.","cue.U2":"Left headlights (right 2 U top); right bar with front & back both opposite.","cue.U3":"Front headlights (back 2 U top); right, back and left sides are all adjacent.","cue.U4":"Front headlights (back 2 U top); right, back and left pairs are all opposite.","cue.U5":"Back headlights (front 2 U top); front adjacent and back U pair adjacent.","cue.U6":"Left headlights (right 2 U top); right opposite, front & back adjacent (F Sexy F').","cue.L1":"Main diagonal U top (ULB+URF); front & right sides adjacent and non-U diagonal adjacent.","cue.L2":"Main diagonal U top (ULB+URF); the other two U stickers match (left opposite).","cue.L3":"Main diagonal U top (ULB+URF); the other two U stickers are opposite (back opposite).","cue.L4":"Anti-diagonal U top (UBR+UFL); the other two U stickers are opposite (mirror of L3).","cue.L5":"Anti-diagonal U top (UBR+UFL); the other two U stickers match (mirror of L2).","cue.L6":"Main diagonal U top (ULB+URF); back, left and non-U diagonal are all adjacent.","cue.S1":"UFL U top; U main diagonal opposite & F-left matches R-front (pure Sune).","cue.S2":"UFL U top; right U col opposite & ULB-top opposite to R-front side.","cue.S3":"UFL U top; back U row opposite & ULB-top opposite to R-front side.","cue.S4":"UFL U top; right U col opposite & ULB-top matches R-front side (T5 + Sune).","cue.S5":"UFL U top; back U row opposite & ULB-top matches R-front side (right Niklas).","cue.S6":"Only UBR on top — unique Sune orientation among S1–S6.","cue.aS1":"UBR U top; UFL-top matches ULB-back (pure Anti-Sune).","cue.aS2":"URF U top; right outer pair opposite & ULB-top matches R-front side.","cue.aS3":"URF U top; right outer pair adjacent & ULB-top matches R-front side (left Niklas).","cue.aS4":"URF U top; right outer pair opposite & ULB-top opposite to R-front side.","cue.aS5":"URF U top; right outer pair adjacent & ULB-top opposite to R-front side.","cue.aS6":"Only ULB on top — unique orientation among aS1–aS6.","cue.H1":"Front & back headlights; both left & right U columns match, U rows opposite.","cue.H2":"Front & back headlights; front U row matches, back U row opposite.","cue.H3":"Left & right headlights; front U row matches, back U row opposite (U6 + T5).","cue.H6":"Front & back headlights; both front & back U rows match (F 3xSexy F').","cue.Pi1":"Left headlights; right outers opposite and right U column matches (F 2xSexy F').","cue.Pi2":"Back headlights; UBR-UFL diagonal matches, ULB-URF diagonal opposite.","cue.Pi3":"Front headlights; back bar and both U diagonals match (X pattern).","cue.Pi4":"Left headlights; right outers adjacent and UBR-UFL diagonal matches.","cue.Pi5":"Right headlights; both left & right U columns match, U rows opposite.","cue.Pi6":"Front headlights; back bar, front U row matches and back U row opposite."};
+    const DICT_ZH = {"appTitle":"CMLL 训练场","tagline":"Roux CMLL 自适应练习 · 观察即复原","panel":"CMLL 训练","tab.today":"今日训练","tab.train":"自由训练","tab.plan":"14 天计划","tab.stats":"数据统计","tab.settings":"设置","greet.night":"夜深了，来一组轻量识别","greet.morning":"早上好，开始今天的手感","greet.afternoon":"下午好，练一组识别吧","greet.evening":"晚上好，收下今天的进度","head.streakUnit":"天连胜","head.streakTitle":"连续训练天数","head.live":"训练进行中","head.paused":"训练已暂停","head.resume":"继续训练","bucket.unseen":"未学","bucket.learning":"学习中","bucket.mastered":"已掌握","auf.none":"无 AUF","common.cancel":"取消","common.close":"关闭","hero.day":"第 {n} 天","hero.start":"开始今日训练","hero.quick":"15 分钟快速版","hero.freeTrain":"自由训练","hero.daysDone":"计划完成","hero.streakDays":"连续天数","hero.minutesToday":"今日分钟","hero.todayGoal":"今日目标","today.planKicker":"今日安排","today.planTitle":"30 分钟怎么练","today.newCases":"今日新公式：","today.noNewCases":"今天没有新公式，专注复习与完整复原。","today.tip":"小提示：看到模式就直接做动作，不用命名；决策目标 ≤2 秒。","today.behindTitle":"计划已落后 {n} 天","today.behindBody":"没关系，按自己的节奏来：今天从当前进度继续，未学完的公式会自动顺延到下一次训练。","block.warmup":"热身识别","block.warmup.desc":"用已学公式快速热身，找回识别手感。","block.learn":"学新公式","block.learn.desc":"看图、看公式，在真实魔方上盲做几遍；三项检查通过才算学会。","block.recognize":"识别 drill","block.recognize.desc":"随机 AUF 出题，只练「这是哪个 case」。","block.test":"阶段测验","block.test.desc":"限时识别测试，检验这一阶段的成果。","block.solve":"完整复原","block.solve.desc":"用真实魔方完整复原，记录总时间与 CMLL 段。","block.wrap":"收尾结算","block.wrap.desc":"汇总今日进度，领取 XP 与连击奖励。","block.questions":"{n} 题","block.cards":"{n} 个公式","block.solves":"{n} 次复原","block.blockStats":"完成 {n} 题 · 用时 {s}s","block.testResult":"答对 {c}/{n}","block.doneTitle":"完成","block.next":"下一环节","block.finish":"结束训练","block.nextKicker":"接下来","block.start":"开始本环节","block.skip":"跳过本环节","session.pause":"暂停","session.end":"结束训练","session.left":"剩余","session.day":"第","session.quick":"快速版","session.total":"已训练","q.kicker":"识别","q.prompt":"这是哪个 case？先说出组名和编号。","q.hint":"按 1–4 选择，或直接点击选项。","q.recognition":"识别用时","q.correct":"答对了","q.wrong":"答错了","q.next":"下一题","q.answerAlg":"正确答案与公式","q.yourRecog":"识别用时","q.autoNext":"答对，正在进入下一题…","q.wrongTip":"把 AUF 和公式一起记：先摆正 U 层，再执行。","q.keyboard":"1–4 选择 · Space 继续","quiz.kicker":"阶段测验","quiz.prompt":"限时识别：说出 case 后选择答案。","learn.subtitle":"先看图和公式，再在真实魔方上做几遍。","learn.aufNote":"公式本身不含前导 AUF；实战中先做 AUF 再执行。","learn.sourceAuf":"卡片原 AUF：","learn.groupHint":"组别提示：{g} 组。回忆这个组的朝向特征，再确认编号。","learn.learned":"学会了，下一个","learn.skip":"先跳过","solve.kicker":"完整复原","solve.title":"第 {i}/{n} 次复原","solve.start":"开始复原","solve.stop":"停表","solve.hint":"慢一点：两个桥 → CMLL → LSE，先把流程走顺，再提速。","solve.recorded":"本次记录","solve.none":"还没有记录","solve.ao5":"本次 ao5","solve.endBlock":"完成本环节","solveEntry.kicker":"本次复原","solveEntry.total":"总用时","solveEntry.cmllLabel":"CMLL 段（秒，可留空）","solveEntry.stuckLabel":"最卡的 case（可留空）","solveEntry.none":"无","solveEntry.save":"保存记录","wrap.kicker":"今日训练","wrap.title":"训练完成！","wrap.body":"收下今天的进度，明天继续保持。","wrap.partialTitle":"进度已保存","wrap.partialBody":"训练时长不足 55%，本次不计入计划完成；状态已保存，明天接着来。","wrap.time":"训练时长","wrap.accuracy":"动作正确","wrap.learned":"新学会","wrap.solves":"完整复原","wrap.claim":"领取奖励 · 完成今日训练","done.kicker":"恭喜","done.title":"今日训练完成！","done.partialTitle":"本次训练已保存","done.day":"第","done.time":"用时","done.testScore":"阶段测验","done.levelUp":"升级","done.accuracy":"动作正确率","done.learned":"新公式","done.solves":"复原次数","done.viewPlan":"查看 14 天计划","done.freeTrain":"自由训练","done.backHome":"回到今日","pause.title":"训练已暂停","pause.body":"总时长还剩 {t}。离开面板会自动暂停，数据会保留。","pause.resume":"继续训练","pause.settle":"结束并结算","pause.discard":"放弃本次","pause.endTitle":"结束本次训练？","pause.endBody":"将按当前进度结算：进度 ≥ 55% 记为今日完成，否则只保存进度。","pause.discardTitle":"放弃本次训练？","pause.discardBody":"本次训练的题目、新公式与复原记录都会丢失。","pause.restored":"已恢复上次未完成的训练。","train.kicker":"自适应自由训练","train.title":"观察与复原训练","train.modeChoice":"选择题","train.modeSelf":"自评","train.start":"开始","train.restart":"重新开始","train.pool":"可练 pool","train.cases":"个 case","train.wrongPool":"错题池","train.groups":"练习组：","train.aufHint":"随机 AUF 会让同一个公式以不同方向出现，避免背图。","train.emptyTitle":"先点开始","train.emptyBody":"出题会根据你的练习进度自动安排复习与新学 case。","train.choiceKicker":"识别选择题","train.choicePrompt":"看图，选 case（可先用 2 秒想组名）。","train.selfKicker":"自评模式","train.selfPrompt":"先自己想出动作或 case，再按空格揭示答案。","train.selfHint":"Space 揭示答案，然后 1/2/3 自评。","train.reveal":"揭示答案","train.gradePrompt":"这次识别与动作怎么样？","train.selfAfterReveal":"对照公式自评，然后进入下一题。","train.combo":"连击","train.noLearnedTitle":"当前没有已学 case","train.noLearnedBody":"你还没有已学公式；切到「自动学练」会自动从 2-look 基础公式开始安排学习与复习。","train.goToday":"去今日训练","train.switchAuto":"切到自动学练","train.sessionAsked":"本次题数","train.sessionAccuracy":"正确率","train.sessionAvg":"平均识别","train.wrongHint":"Space 翻看答案 / 新公式完成 · 1 错 / 2 卡 / 3 对 并下一题","plan.kicker":"两周冲刺","plan.title":"第 {n} 天 · 今天练什么","plan.days":"完成天数","plan.calendar":"日历第","plan.finish":"计划截止","plan.behind":"落后 {n} 天","plan.learned":"已学","plan.mastered":"已掌握","plan.continueSession":"继续今日训练","plan.startToday":"开始今日训练","plan.budgetNote":"每天约 {n} 分钟 · 训练中可随时暂停","plan.roadmapKicker":"完整路线","plan.roadmapTitle":"14 天节奏表","plan.legend":"颜色 = case 掌握度","plan.todayBadge":"今天","plan.testBadge":"测验 {n} 题","plan.statusDone":"已完成","plan.statusActive":"训练中","plan.statusCurrent":"当前","plan.statusPartial":"部分完成","plan.statusPending":"待开始","plan.rulesTitle":"落后 / 时间不够怎么办","plan.rule1":"某天没完成：第二天不堆新公式，未学完的会自动顺延到下一次训练。","plan.rule2":"时间不够：用「15 分钟快速版」，保留学新公式与执行 drill，缩短复原环节。","plan.rule3":"执行正确率低于 85%：先不加新公式，只做错题 drill + 完整复原。","plan.rule4":"T / U / L 三组必须练到条件反射；H / Pi 出现频率低，可以顺延。","plan.footer":"计划只是节奏建议，case 掌握度才是真实进度","plan.started":"开始日期","plan.d1.title":"重启手感 · 2-look 兜底","plan.d1.focus":"把 9 个兜底公式过熟（S1/aS1/H1/Pi1/T5/L4/U3/O3/O6），慢速完整复原 3 次，确认能从头走到尾。","plan.d2.title":"T 组（一）","plan.d2.focus":"学 T1–T3；识别重点：U 面亮 2 盏且相邻，就是 T 形。","plan.d3.title":"T 组收尾 + U 起步","plan.d3.focus":"学 T4、T6、U1；T 组随机 AUF 执行，直到 2 秒内开始做动作。","plan.d4.title":"U 组（二）","plan.d4.focus":"学 U2、U4、U5；T 组复习 + U 组认图，注意 T/U 的侧面差异。","plan.d5.title":"U 收尾 + L 起步","plan.d5.focus":"学 U6、L1、L2；T/U 混合抽测，错的进错题池。","plan.d6.title":"L 组（二）","plan.d6.focus":"学 L3、L5、L6；L 组识别 + U 组复习，先把高频三组打牢。","plan.d7.title":"周测 · 半程检查","plan.d7.focus":"T/U/L 识别测试 20 题，目标 ≥85%；完整复原 2 次并记录 CMLL 段。","plan.d8.title":"S 组","plan.d8.focus":"学 S4–S6；S 组识别（U 面亮 1 盏的 Sune 形）。","plan.d9.title":"aS 组（一）","plan.d9.focus":"学 aS2、aS3；T/U/L/S 混合识别，开始区分 S 与 aS。","plan.d10.title":"aS 组（二）","plan.d10.focus":"学 aS4–aS6；S/aS 对比识别，1 盏亮灯的左右方向要一眼分清。","plan.d11.title":"H 组","plan.d11.focus":"学 H2、H3；0 盏亮灯的 H 形识别（两对对称）。","plan.d12.title":"H 收尾 + Pi 起步","plan.d12.focus":"学 H6、Pi2；高频组 T/U/L 错题重练，把弱 case 清掉。","plan.d13.title":"Pi 组","plan.d13.focus":"学 Pi3–Pi5；H/Pi 区分 + 高频抽测，识别慢的 case 进错题池。","plan.d14.title":"终测 · 全 42 例","plan.d14.focus":"学 Pi6；42 case 识别测试 30 题，目标 ≥90%；完整复原并记录分段。","stats.accuracy":"正确率（自评）","stats.avgRecog":"平均决策","stats.ema":"指数平均","stats.today":"今日题数","stats.total":"总题数","stats.minutes":"分钟","stats.questions":"题","stats.learned":"已学公式","stats.mastered":"已掌握","stats.streak":"连续天数","stats.best":"最佳","stats.wrongPool":"错题池","stats.wrongHint":"错题优先","stats.groupsKicker":"分组掌握","stats.groupsTitle":"8 个组的学习进度","stats.groupsHint":"已学 / 该组总数 · 正确率","stats.heatKicker":"42 个 case","stats.heatTitle":"逐 case 掌握热力图","stats.inWrongPool":"错题池","stats.activityKicker":"近 14 天","stats.activityTitle":"训练活跃度","stats.activityHint":"柱子高度 = 当天题数","stats.todayShort":"今天","stats.wrongTitle":"错题回炉","stats.attempts":"尝试次数","stats.case":"case","stats.group":"组","stats.missCount":"错误次数","stats.actions":"操作","stats.view":"查看","stats.noWrong":"错题池是空的，保持住","stats.practiceWrong":"去自由训练练错题","stats.solvesTitle":"完整复原记录","stats.solveTime":"总时间","stats.cmll":"CMLL","stats.stuck":"卡住的 case","stats.noSolves":"还没有复原记录，去今日训练完成一次","stats.recentTitle":"最近尝试","stats.time":"时间","stats.result":"结果","stats.recog":"识别","stats.noRecent":"开始训练后这里会有记录","stats.caseDetail":"case 详情","settings.groupsKicker":"训练范围","settings.groupsTitle":"启用哪些组","settings.groupsHint":"关闭某个组后，自动学练和所有训练模式都不会抽到它；全部关闭也没问题，可以只练启用的自定义集合。","settings.drillTitle":"训练行为","settings.learnPace":"新公式学习节奏（同时在学上限）","settings.learnPaceDesc":"未巩固的新公式与错题达到上限或有待复习时，自动暂停解锁新 case，优先安排复习巩固。","settings.pacePause":"暂停新学","settings.paceSteady":"稳健 (2)","settings.paceNormal":"标准 (4)","settings.paceFast":"快速 (6)","settings.auf":"随机 AUF","settings.aufDesc":"每次出题随机旋转 U 层，避免只背固定图。","settings.sound":"提示音","settings.soundDesc":"答对/答错/连击/升级的音效。","settings.hints":"组别提示","settings.hintsDesc":"出现新公式或展开提示时显示该组的朝向识别特征。","settings.wrongFirst":"错题优先","settings.wrongFirstDesc":"在「仅复习 / 全部 42」智能抽题中优先抽错题池与慢题。","settings.reduceMotion":"减少动画","settings.reduceMotionDesc":"关闭浮动、彩带等较重的动画（低配设备友好）。","settings.lookTitle":"外观","settings.palette":"配色方案","settings.paletteDesc":"case 图使用哪套贴纸颜色。","settings.paletteAnki":"黄顶（你的卡）","settings.paletteStandard":"白顶（标准）","settings.paletteNote":"黄顶预设与你 Anki 卡片一致：U 黄、D 白、F 蓝、B 绿、R 红、L 橙；也可以自定义顶色/前面色匹配你手里魔方的配色。","settings.previewCase":"预览","settings.budget":"每日时长","settings.budgetDesc":"目标训练时长。","settings.dataTitle":"数据","settings.export":"导出训练数据","settings.exportDesc":"下载 JSON 备份，换机器/清缓存前记得导出。","settings.exportBtn":"导出 JSON","settings.import":"导入训练数据","settings.importDesc":"从备份恢复全部统计、学习记录与 XP。","settings.importBtn":"选择文件","settings.reset":"重置训练进度","settings.resetDesc":"清空统计、错题池与学习记录（保留配色偏好）。","settings.resetBtn":"重置","settings.resetConfirmTitle":"确定重置？","settings.resetConfirmBody":"所有统计、错题、记忆曲线与 XP 会被清空，且无法撤销（导入的自定义公式集会保留）。建议先导出备份。","settings.resetConfirm":"确认重置","settings.storage":"本地数据","settings.algset":"公式库","settings.localOnly":"所有数据只存在本机浏览器 localStorage 中，不上传任何服务器。","settings.keysTitle":"键盘快捷键","settings.keySpace":"翻看公式 / 确认新学","settings.keyDigits":"选择题选项","settings.keyGrade":"1 错 / 2 卡住 / 3 做对 并下一题","settings.keyAlg":"展开/隐藏公式","settings.keyPause":"关闭弹窗","settings.keyEnter":"确认","settings.about":"公式来自你的 Anki「娱乐」deck，42 条 CMLL 已通过独立校验（42/42）。自由训练采用类 Anki 流程与轻量 FSRS 调度：打乱后观察复原，Space 翻看公式，按 1 错 / 2 卡住 / 3 做对 自评并直接进入下一题。有到期复习或错题时优先巩固；空闲且未巩固公式少于上限时，按「2-look 基础 9 例 → T → U → L → S → aS → H → Pi」自动引入新公式。掌握条件：不看公式连续 3 次顺利复原（选择题/自评模式下需 ≤2 秒），且成功分布在至少 2 个不同日期。 还可以在「自定义公式集」里导入自己的公式列表（不限 CMLL），逐条校验并实时渲染 3D case。","toast.exported":"已导出 JSON 备份","toast.exportFailed":"导出失败，请重试","toast.imported":"训练数据已恢复","toast.importFailed":"导入失败：文件格式不对","toast.reset":"训练进度已重置","levelUp.kicker":"升级！","levelUp.body":"继续练，下一级就在眼前","group.O.hint":"U 面 4 盏全亮：只判断换位（O3 / O6）。","group.T.hint":"U 面亮 2 盏且相邻：T 形。","group.U.hint":"U 面亮 2 盏：U 形，注意与 T / L 的侧面差异。","group.L.hint":"U 面亮 2 盏：L 形，与 T / U 靠侧面朝向区分。","group.S.hint":"U 面亮 1 盏：Sune 形（S 组）。","group.aS.hint":"U 面亮 1 盏：反 Sune 形（aS 组）。","group.H.hint":"U 面 0 盏亮：H 形，两对对称。","group.Pi.hint":"U 面 0 盏亮：Pi 形，与 H 的对称方式不同。","view.net":"展开图","view.cube3d":"3D 视图","view.dragHint":"拖动旋转视角 · 双击复位","scramble.title":"打乱成这个状态","scramble.setup":"从复原魔方打乱","scramble.setupHint":"照着这个顺序打乱复原的魔方，就能得到和图里完全一致的状态，再练习公式。","scramble.copy":"复制","learn.practiceHint":"Enter 下一个","settings.view":"默认视图","settings.viewDesc":"训练、学新公式时使用哪种 case 图。","settings.paletteCustom":"自定义","settings.topColor":"顶面 U 颜色","settings.frontColor":"正面 F 颜色","settings.customHint":"选好顶色和前面色，其余四面色会按标准配色自动推导；3D 预览可以拖动检查视角。","stats.timeTrained":"累计训练","stats.allTime":"全部时间","color.white":"白","color.yellow":"黄","color.red":"红","color.orange":"橙","color.green":"绿","color.blue":"蓝","face.U":"U","face.F":"F","face.R":"R","face.B":"B","face.L":"L","face.D":"D","learn.goalTitle":"过关检查","learn.goalText":"不用背符号：遮住公式后，在真实魔方上连续盲做 3 次（慢一点没关系），就算学会。","learn.gate1":"遮住公式，在真实魔方上完成第 1 次","learn.gate2":"不看书，连续做第 2 次","learn.gate3":"不看书，连续做第 3 次","learn.checkStart":"开始自测","learn.checkReady":"完成三项检查后，「学会了」才会激活","learn.notYet":"还不熟，下次再学","learn.revealAgain":"再看一遍公式","learn.formulaHidden":"公式已隐藏 —— 直接在真实魔方上做，不用背符号","q.slowBadge":"超时（>2s）","q.slowTip":"答对但超过 2 秒：不计入掌握连对，建议再练快一点。","stats.successDays":"达标天数","learn.checkKeys":"Space / Enter：开始自测 → 逐项勾选 → 再按确认学会 · 1–3 可单独勾选","settings.randomEdges":"随机棱块场景","settings.randomEdgesDesc":"在选择题 / 自评 / 详情页打乱时同时随机化 6 条 LSE 棱；「观察复原」模式使用纯逆公式，执行正确后魔方回到复原以便连续刷题。","scramble.randomTag":"随机棱块","scramble.scenarioHint":"LSE 棱块已随机化：打乱只保证角块图案与图一致；执行 AUF + 公式后角块复原、棱块仍乱。","block.drill":"执行 drill","block.drill.desc":"看视觉模式，在真实魔方上直接执行；记录决策/执行时间并自评，不要求命名字母。","block.items":"执行 {n} 题","drill.noNaming":"不用说出 case 名，直接做动作","drill.target":"目标","drill.targetHint":"决策 ≤ 2s","drill.setupTitle":"打乱并独立复原","drill.setupHint":"从复原状态照下方打乱魔方，在手里观察并完成复原；无需计时，做完（或想不起来）按 Space 翻看公式并自评。","drill.setupNote":"打乱完成后按 Space 开始看模式。","drill.setupDone":"已摆好，开始","drill.readyTitle":"看模式，准备执行","drill.readyHint":"看到 case 后，准备好就按 Space 开始；不用命名它。","drill.runTitle":"观察并复原","drill.runHint":"在真实魔方上完成 AUF + 公式复原；完成后按 Space 停表。","drill.decision":"决策","drill.exec":"执行","drill.startExec":"开始复原","drill.finishExec":"复原完成","drill.aufNote":"本题先用 AUF：","drill.aufValue":"U×{n}","drill.aufNone":"无 AUF","drill.gradeHint":"只需核对或复原 1 次；无需原地反复刷，直接按 1 / 2 / 3 评分并下一题。","drill.correct":"做对了","drill.stuck":"卡住","drill.wrong":"做错了","drill.wrongNote":"做错/卡住：先把魔方复原，再继续下一题。","stats.avgExec":"平均执行","train.modeExec":"观察复原","train.poolAuto":"自动学练","train.poolLearned":"仅复习","train.poolAll":"全部 42","train.execKicker":"观察复原","train.showAnswer":"不会，看答案","train.notRecorded":"本次只看答案，未记录时间","drill.setupBadge":"打乱","train.pickSmart":"智能优先","train.pickRandom":"随机","train.autoHint":"自动根据练习情况安排复习、错题巩固与新公式解锁：到期复习与错题优先，稳定后自动解锁下一个新 case。","train.smartHint":"按遗忘曲线 + 错题/慢题加权抽题：久未练、错过的、慢的优先；仍保持组筛选和交错。","train.randomHint":"纯随机抽题，不做优先级调度。","train.showAlg":"不会，看公式","train.hideAlg":"隐藏公式","train.algHint":"想不起来时按 A 原地展开公式，不用切页。","train.algOnPage":"打乱、视图、公式都在这一页","train.skipCase":"换一题","train.queueLearned":"已学","train.queueDue":"待复习","train.nextLearn":"下一新学","train.allUnlocked":"全部已解锁","train.reasonNew":"新学公式","train.reasonRelearn":"错题回炉","train.reasonDue":"到期复习","train.reasonConsolidate":"巩固强化","train.reasonManual":"指定练习","train.reasonPractice":"自由练习","train.newSetupTitle":"首次学习","train.newSetupHint":"照下方打乱摆好后按分块顺 2~3 遍，约 3 分钟后会隐藏公式盲抽；不要只靠死记字母。","train.newDoneNext":"练好了，稍后抽查","train.frontNoPeekHint":"观察色块特征并凭记忆复原；想不起或做完后按 Space 核对公式。","train.flipReveal":"显示公式与答案","train.lastCard":"上一题","train.newAlgHint":"首次学习默认展开公式。","train.alreadyKnown":"本来就会，明天再复习","train.markedKnownToast":"已将 {name} 设为已学，安排明天复习","train.peekedWarning":"已展开公式：本次将计为需巩固，稍后会自动再次抽查盲做。","train.peekedBadge":"已看公式","train.peekedResult":"已看公式需巩固","train.newGradeHint":"首次试做完成！按 1 记住动作 · 2 有点卡 · 3 没记住","train.peekedGradeHint":"因为看过了公式，按 1 会安排短时后再测一次盲做；按 3 记入错题。","train.nextReview":"下次复习","train.newGraduatedHint":"稍后会自动隐藏公式抽查一次","due.now":"已到期","due.sec":"{n} 秒后","due.min":"{n} 分钟后","due.hour":"{n} 小时后","due.day":"{n} 天后","stats.dueReviews":"待复习","stats.dueBadge":"待复习","stats.attemptsAccuracy":"尝试 · 正确率","stats.stability":"稳定度","stats.retention":"记忆度","stats.daysUnit":"天","stats.shortConsolidate":"短时巩固","stats.practiceThis":"立即练习此题","stats.markKnown":"设为已学","stats.resetCase":"重置为未学","stats.caseResetToast":"已重置 {name} 为未学状态","stats.queueKicker":"自适应学习路线","stats.queueTitle":"解锁与复习顺序","stats.queueHint":"颜色表示掌握度，橙框为待复习，虚线框为下一个待解锁 case；点击任意格子可查看或单独练习。","stats.stageBase":"基础 9 例","train.filterToggle":"筛选 / 模式","train.modeLabel":"模式","train.setupSlotLabel":"打乱魔方（从复原态）","train.solveSlotLabel":"复原公式","train.onceBadge":"核对或还原 1 次即可，无需原地连刷","train.newSlotTip":"按分块慢做 2~3 遍顺手感","train.cueLabel":"识别看点","train.setupRefLabel":"本次打乱：","cue.O3":"4 顶黄；仅 1 条同色短边（左侧），邻角换位（类似 T-Perm）。","cue.O6":"4 顶黄；四侧全为对色、无任何同色短边（对角互换）。","cue.T1":"前 2 顶黄；前侧同色、后侧对色（且后顶两角同色）。","cue.T2":"前 2 顶黄；前后两侧都同色（双同色条、后顶两角对色）。","cue.T3":"左 2 顶黄 + 右侧黄贴外翻（左手 L-Sexy + L-Sledge）。","cue.T4":"前 2 顶黄；前后两侧都对色（后顶两角同色）。","cue.T5":"右 2 顶黄 + 左侧黄贴外翻（右手 Sexy + Sledge）。","cue.T6":"后 2 顶黄；前侧同色条 + 前顶两角对色（双宽转公式）。","cue.U1":"后头灯（前 2 顶黄）；前侧同色条，后顶两角对色。","cue.U2":"左头灯（右 2 顶黄）；右侧同色条，前后两侧都对色。","cue.U3":"前头灯（后 2 顶黄）；右后左三面均邻色（无同色无对色）。","cue.U4":"前头灯（后 2 顶黄）；右后左三面外贴全对色。","cue.U5":"后头灯（前 2 顶黄）；前侧邻色，后顶两角也是邻色。","cue.U6":"左头灯（右 2 顶黄）；右侧对色，前后两侧邻色（F Sexy F'）。","cue.L1":"主斜顶黄（左后+右前）；前右两侧邻色，另两顶角也是邻色。","cue.L2":"主斜顶黄（左后+右前）；顶面另两角同色（左侧对色）。","cue.L3":"主斜顶黄（左后+右前）；顶面另两角对色（后侧对色）。","cue.L4":"副斜顶黄（右后+左前）；顶面另两角对色（L3 镜像）。","cue.L5":"副斜顶黄（右后+左前）；顶面另两角同色（L2 镜像）。","cue.L6":"主斜顶黄（左后+右前）；前右黄贴外翻，后左两侧与顶余两角皆邻色。","cue.S1":"左前 1 角顶黄；顶面斜对角对色，前左外色与右前外色同色（纯 Sune）。","cue.S2":"左前 1 角顶黄；右顶对色，顶左后色与右前外贴对色。","cue.S3":"左前 1 角顶黄；后顶对色，顶左后色与右前外贴对色。","cue.S4":"左前 1 角顶黄；右顶对色，但顶左后色与右前外贴同色（T5 + Sune）。","cue.S5":"左前 1 角顶黄；后顶对色，但顶左后色与右前外贴同色（右手 Niklas）。","cue.S6":"右后 1 角独立顶黄（S 组里唯一顶黄落在右后角的形态）。","cue.aS1":"右后 1 角顶黄；左前顶色与后左外贴同色（纯反 Sune）。","cue.aS2":"右前 1 角顶黄；右侧外两贴对色，顶左后色与右前外贴同色。","cue.aS3":"右前 1 角顶黄；右侧外两贴邻色，顶左后色与右前外贴同色（左手 Niklas）。","cue.aS4":"右前 1 角顶黄；右侧外两贴对色，但顶左后色与右前外贴对色。","cue.aS5":"右前 1 角顶黄；右侧外两贴邻色，但顶左后色与右前外贴对色。","cue.aS6":"左后 1 角独立顶黄（aS 组里唯一顶黄落在左后角的形态）。","cue.H1":"前后双头灯；顶面左列与右列皆同色、横行对色。","cue.H2":"前后双头灯；顶面前横同色、后横对色。","cue.H3":"左右双头灯；顶面前横同色、后横对色（U6 + T5）。","cue.H6":"前后双头灯；顶面前横与后横皆同色（F 3×Sexy F'）。","cue.Pi1":"左头灯；右侧外两贴对色，顶面右列同色（F 2×Sexy F'）。","cue.Pi2":"后头灯；顶面右后-左前斜对角同色，另一条斜对角对色。","cue.Pi3":"前头灯；后侧同色条，顶面两条斜对角皆同色。","cue.Pi4":"左头灯；右侧外两贴邻色，顶面右后-左前斜对角同色。","cue.Pi5":"右头灯；顶面左列与右列皆同色、前横后横皆对色。","cue.Pi6":"前头灯；后侧同色条，顶面前横同色、后横对色。","train.customSets":"自定义集合：","stats.customKicker":"自定义公式集","stats.customTitle":"自定义集合进度","stats.customHint":"随训练数据保存在本机","custom.kicker":"自定义公式集","custom.title":"导入你自己的公式列表","custom.intro":"支持 JSON 与纯文本（名称 | 公式 | 分组），不限于 CMLL：CFOP OLL / PLL、COLL、LSE、ZBLL 都可以。导入的公式会随训练数据一起保存在本机。","custom.importOpen":"导入公式列表","custom.templateBtn":"下载模板","custom.templateDownloadedToast":"模板已下载","custom.templateFailed":"模板下载失败","custom.casesUnit":"条公式","custom.enabled":"已启用","custom.disabled":"已停用","custom.progress":"进度","custom.due":"到期","custom.exportBtn":"导出","custom.exportedToast":"已导出「{name}」","custom.deleteBtn":"删除","custom.emptyTitle":"还没有自定义公式集","custom.emptyDesc":"点「导入公式列表」，上传 JSON / TXT 或直接粘贴自己的公式。","custom.priorityHint":"启用的自定义集合会排在自动学练队列前面；自定义公式不做随机 AUF / 随机棱块场景，而是按逆公式精确打乱。","custom.modalKicker":"自定义公式集","custom.modalTitle":"导入公式列表","custom.modalDesc":"支持 JSON 与纯文本；导入前会逐条校验公式并预览。只保存在本机浏览器。","custom.nameLabel":"集合名称","custom.namePlaceholder":"例如：CFOP OLL / 我的 PLL 公式集","custom.fileLabel":"从文件导入","custom.chooseFile":"选择文件","custom.textLabel":"或粘贴公式列表","custom.placeholder":"# 每行：名称 | 公式 | 分组（分组可省略）\n# name: 我的公式集\nOLL 21 | R U2 R' U' R U R' U' R U' R' | OLL\nPLL 1 | R U R' F' R U R' U' R' F R2 U' R' | PLL","custom.previewReady":"解析通过 · {n} 条可导入","custom.previewBlocked":"存在需要修正的问题","custom.validUnit":"条有效","custom.willReplace":"将覆盖已有集合「{name}」","custom.moreIssues":"还有 {n} 条问题未显示","custom.moreCases":"还有 {n} 条公式未预览","custom.importBtn":"导入 {n} 条公式","custom.replaceBtn":"覆盖并导入 {n} 条","custom.keepLocalHint":"所有数据只保存在本机 localStorage；可用「导出训练数据」备份。","custom.emptyHint":"粘贴公式列表或选择文件后，会在这里显示校验结果与预览。","custom.linePrefix":"第 {n} 行","custom.itemPrefix":"第 {n} 条","custom.importedToast":"已导入「{name}」· {n} 条公式","custom.replacedToast":"已更新「{name}」· {n} 条公式","custom.importFailedToast":"导入失败：","custom.fileReadFailed":"读取文件失败","custom.deleteTitle":"删除这个公式集？","custom.deleteBody":"「{name}」及其训练统计会被删除，内置 CMLL 进度不受影响。此操作无法撤销。","custom.deleteConfirm":"删除集合","custom.deletedToast":"已删除「{name}」","custom.err.invalid-token":"无法识别的转动「{token}」","custom.err.empty-alg":"公式为空","custom.err.alg-too-long":"公式太长（上限 {max} 字符）","custom.err.trivial-alg":"公式等价于复原或整体转动，没有可练的 case","custom.err.missing-case-name":"缺少 case 名称","custom.err.case-name-too-long":"case 名称太长（上限 {max} 字符）","custom.err.missing-set-name":"请填写集合名称","custom.err.set-name-too-long":"集合名称太长（上限 {max} 字符）","custom.err.too-many-cases":"单个集合最多 {max} 条公式","custom.err.too-many-sets":"最多只能保存 {max} 个自定义集合","custom.err.no-valid-cases":"没有可导入的有效公式","custom.err.bad-json":"JSON 解析失败：{detail}","custom.err.missing-cases":"JSON 需要包含 cases 数组","custom.err.no-cases":"列表里没有有效公式","custom.err.bad-format":"无法识别的数据格式","custom.err.bad-line":"格式不对：每行应为「名称 | 公式 | 分组」","custom.err.too-many-columns":"列太多：最多「名称 | 公式 | 分组」三列","custom.err.bad-case":"不是有效的公式条目","custom.err.duplicate-name":"名称重复：{name}","custom.err.duplicate-alg":"公式与「{other}」重复","custom.err.empty-input":"请先粘贴公式列表或选择文件","custom.err.text-too-large":"文件太大（上限 {max} 字符）"};
+    const DICT_EN = {"appTitle":"CMLL Trainer","tagline":"Adaptive Roux CMLL · observe & solve","panel":"CMLL trainer","tab.today":"Today","tab.train":"Free drill","tab.plan":"14-day plan","tab.stats":"Stats","tab.settings":"Settings","greet.night":"Late night — how about a light recognition set?","greet.morning":"Good morning. Let's warm up.","greet.afternoon":"Good afternoon. A quick recognition set?","greet.evening":"Good evening. Bank today's progress.","head.streakUnit":"day streak","head.streakTitle":"Consecutive training days","head.live":"Session running","head.paused":"Session paused","head.resume":"Resume","bucket.unseen":"Unseen","bucket.learning":"Learning","bucket.mastered":"Mastered","auf.none":"No AUF","common.cancel":"Cancel","common.close":"Close","hero.day":"Day {n}","hero.start":"Start today's session","hero.quick":"15-minute quick mode","hero.freeTrain":"Free drill","hero.daysDone":"Plan done","hero.streakDays":"Day streak","hero.minutesToday":"Minutes today","hero.todayGoal":"Today's goal","today.planKicker":"Today's plan","today.planTitle":"How the 30 minutes run","today.newCases":"New cases today:","today.noNewCases":"No new formulas today — focus on review and full solves.","today.tip":"Tip: act directly on the pattern — no naming needed; aim for a ≤2s decision.","today.behindTitle":"You are {n} day(s) behind","today.behindBody":"No problem — keep your own pace. Today continues from your current progress, and unfinished cases carry over automatically.","block.warmup":"Warm-up recognition","block.warmup.desc":"Fast recognition questions on cases you have already learned.","block.learn":"Learn new formulas","block.learn.desc":"Read the diagram and formula, then blind-execute a few times on the real cube; three checks make it learned.","block.recognize":"Recognition drill","block.recognize.desc":"Random-AUF questions: which case is it?","block.test":"Stage test","block.test.desc":"A timed recognition test to check this stage.","block.solve":"Full solves","block.solve.desc":"Solve on a real cube and record total + CMLL split.","block.wrap":"Wrap-up","block.wrap.desc":"Collect today's progress, XP and combo rewards.","block.questions":"{n} questions","block.cards":"{n} formulas","block.solves":"{n} solves","block.blockStats":"{n} questions · {s}s","block.testResult":"Correct {c}/{n}","block.doneTitle":"completed","block.next":"Next block","block.finish":"Finish session","block.nextKicker":"Next up","block.start":"Start this block","block.skip":"Skip this block","session.pause":"Pause","session.end":"End session","session.left":"left","session.day":"Day","session.quick":"quick","session.total":"Trained","q.kicker":"Recognition","q.prompt":"Which case is this? Name the group and case first.","q.hint":"Press 1–4 or click an option.","q.recognition":"Recognition time","q.correct":"Correct","q.wrong":"Wrong","q.next":"Next","q.answerAlg":"Answer and algorithm","q.yourRecog":"Recognition","q.autoNext":"Correct — moving on…","q.wrongTip":"Learn AUF + algorithm together: align the U layer first, then execute.","q.keyboard":"1–4 to answer · Space to continue","quiz.kicker":"Stage test","quiz.prompt":"Timed recognition: name the case, then pick the answer.","learn.subtitle":"Study the diagram and formula, then drill it on a real cube.","learn.aufNote":"The algorithm has no leading AUF; in a real solve you align U first, then execute.","learn.sourceAuf":"Source-card AUF:","learn.groupHint":"Group hint: {g}. Recall this group's orientation pattern, then confirm the case.","learn.learned":"Got it — next","learn.skip":"Skip for now","solve.kicker":"Full solve","solve.title":"Solve {i}/{n}","solve.start":"Start solve","solve.stop":"Stop","solve.hint":"Go slow: two blocks → CMLL → LSE. Get the flow first, speed later.","solve.recorded":"Recorded","solve.none":"Nothing recorded yet","solve.ao5":"Session ao5","solve.endBlock":"Finish this block","solveEntry.kicker":"This solve","solveEntry.total":"Total time","solveEntry.cmllLabel":"CMLL split (seconds, optional)","solveEntry.stuckLabel":"Stuck case (optional)","solveEntry.none":"None","solveEntry.save":"Save solve","wrap.kicker":"Today's session","wrap.title":"Session done!","wrap.body":"Take today's progress and keep going tomorrow.","wrap.partialTitle":"Progress saved","wrap.partialBody":"Under 55% of the budget, so this does not count as the day's completion — your progress is saved for next time.","wrap.time":"Time","wrap.accuracy":"Execution","wrap.learned":"New cases","wrap.solves":"Solves","wrap.claim":"Claim rewards · finish today","done.kicker":"Nice work","done.title":"Today's session complete!","done.partialTitle":"Session saved","done.day":"Day","done.time":"Time","done.testScore":"Stage test","done.levelUp":"level up","done.accuracy":"Execution accuracy","done.learned":"New formulas","done.solves":"Solves","done.viewPlan":"View the 14-day plan","done.freeTrain":"Free drill","done.backHome":"Back to today","pause.title":"Session paused","pause.body":"{t} left. Leaving the panel pauses automatically and keeps your data.","pause.resume":"Resume","pause.settle":"End and settle","pause.discard":"Discard","pause.endTitle":"End this session?","pause.endBody":"Progress is settled now: ≥55% of the budget counts as today's completion, otherwise progress is only saved.","pause.discardTitle":"Discard this session?","pause.discardBody":"Questions, newly learned cases and solve records from this session will be lost.","pause.restored":"Restored an unfinished session.","train.kicker":"Adaptive free drill","train.title":"Observe & solve drill","train.modeChoice":"Multiple choice","train.modeSelf":"Self-graded","train.start":"Start","train.restart":"Restart","train.pool":"Pool","train.cases":"cases","train.wrongPool":"Wrong pool","train.groups":"Groups:","train.aufHint":"Random AUF shows the same case from different angles so you cannot memorize one picture.","train.emptyTitle":"Press start","train.emptyBody":"Questions automatically schedule new cases and spaced reviews based on your practice.","train.choiceKicker":"Recognition choice","train.choicePrompt":"Look, then pick the case (name the group in your head first).","train.selfKicker":"Self-graded","train.selfPrompt":"Recall the move or case, then press Space to reveal the answer.","train.selfHint":"Space reveals the answer; press 1/2/3 to self-grade.","train.reveal":"Reveal answer","train.gradePrompt":"How did it go?","train.selfAfterReveal":"Compare with the formula, then grade yourself.","train.combo":"Combo","train.noLearnedTitle":"No learned cases yet","train.noLearnedBody":"You have no learned formulas yet — switch to Auto learn & review to unlock base cases and schedule reviews automatically.","train.goToday":"Go to today","train.switchAuto":"Switch to Auto learn","train.sessionAsked":"Questions","train.sessionAccuracy":"Accuracy","train.sessionAvg":"Avg recognition","train.wrongHint":"Space flip / finish new · 1 wrong / 2 stuck / 3 correct","plan.kicker":"Two-week sprint","plan.title":"Day {n} · what to train today","plan.days":"Days done","plan.calendar":"Calendar day","plan.finish":"Plan ends","plan.behind":"{n} day(s) behind","plan.learned":"Learned","plan.mastered":"Mastered","plan.continueSession":"Resume today's session","plan.startToday":"Start today's session","plan.budgetNote":"About {n} minutes a day · pause any time","plan.roadmapKicker":"Full roadmap","plan.roadmapTitle":"The 14-day schedule","plan.legend":"Colour = case mastery","plan.todayBadge":"today","plan.testBadge":"test {n}","plan.statusDone":"Done","plan.statusActive":"In session","plan.statusCurrent":"Current","plan.statusPartial":"Partial","plan.statusPending":"Upcoming","plan.rulesTitle":"Behind or short on time?","plan.rule1":"Missed a day: do not pile new formulas. Unfinished cases carry into the next session.","plan.rule2":"Short on time: use the 15-minute quick mode — it keeps new formulas and the execution drill, and trims solves.","plan.rule3":"Execution accuracy below 85%: pause new formulas and run wrong-case drills plus full solves.","plan.rule4":"T / U / L must become reflex; H / Pi are rare and can be postponed.","plan.footer":"The plan is a pace guide — case mastery is the real progress","plan.started":"Started","plan.d1.title":"Rebuild feel · 2-look base","plan.d1.focus":"Drill the 9 fallback formulas (S1/aS1/H1/Pi1/T5/L4/U3/O3/O6), then do 3 slow full solves to confirm the whole flow.","plan.d2.title":"T group (1)","plan.d2.focus":"Learn T1–T3. Recognition cue: two U-stickers up and adjacent = T shape.","plan.d3.title":"T wrap-up + U start","plan.d3.focus":"Learn T4, T6, U1. Random-AUF T execution until the move starts within 2 seconds.","plan.d4.title":"U group (2)","plan.d4.focus":"Learn U2, U4, U5. Review T plus U diagrams; compare T and U side stickers.","plan.d5.title":"U wrap-up + L start","plan.d5.focus":"Learn U6, L1, L2. Mixed T/U quiz; misses go to the wrong pool.","plan.d6.title":"L group (2)","plan.d6.focus":"Learn L3, L5, L6. L recognition plus U review; lock in the three high-frequency groups.","plan.d7.title":"Weekly test · halfway check","plan.d7.focus":"20-question T/U/L recognition test, target ≥85%; 2 full solves with a CMLL split recorded.","plan.d8.title":"S group","plan.d8.focus":"Learn S4–S6; S recognition (one U sticker up, Sune shape).","plan.d9.title":"aS group (1)","plan.d9.focus":"Learn aS2, aS3. Mixed T/U/L/S recognition; start telling S and aS apart.","plan.d10.title":"aS group (2)","plan.d10.focus":"Learn aS4–aS6. S/aS comparison drills; the one-up-sticker direction must be instant.","plan.d11.title":"H group","plan.d11.focus":"Learn H2, H3; H recognition with zero U stickers up (two symmetric pairs).","plan.d12.title":"H wrap-up + Pi start","plan.d12.focus":"Learn H6, Pi2. Re-drill weak cases from the high-frequency groups T/U/L.","plan.d13.title":"Pi group","plan.d13.focus":"Learn Pi3–Pi5; H/Pi discrimination plus mixed high-frequency quiz.","plan.d14.title":"Final test · all 42","plan.d14.focus":"Learn Pi6; 30-question all-case recognition test, target ≥90%; full solves with splits recorded.","stats.accuracy":"Accuracy (self-graded)","stats.avgRecog":"Avg decision","stats.ema":"exponential avg","stats.today":"Questions today","stats.total":"Total questions","stats.minutes":"min","stats.questions":"questions","stats.learned":"Formulas learned","stats.mastered":"Mastered","stats.streak":"Day streak","stats.best":"best","stats.wrongPool":"Wrong pool","stats.wrongHint":"priority drills","stats.groupsKicker":"Group mastery","stats.groupsTitle":"Progress across the 8 groups","stats.groupsHint":"learned / total · accuracy","stats.heatKicker":"42 cases","stats.heatTitle":"Per-case mastery heatmap","stats.inWrongPool":"Wrong pool","stats.activityKicker":"Last 14 days","stats.activityTitle":"Training activity","stats.activityHint":"bar height = questions that day","stats.todayShort":"today","stats.wrongTitle":"Wrong-case reviews","stats.attempts":"Attempts","stats.case":"case","stats.group":"group","stats.missCount":"Misses","stats.actions":"Actions","stats.view":"View","stats.noWrong":"Wrong pool is empty — keep it that way","stats.practiceWrong":"Drill wrong cases","stats.solvesTitle":"Full-solve log","stats.solveTime":"Total","stats.cmll":"CMLL","stats.stuck":"Stuck case","stats.noSolves":"No solves yet — do one in today's session","stats.recentTitle":"Recent attempts","stats.time":"Time","stats.result":"Result","stats.recog":"Recognition","stats.noRecent":"Attempts will appear here once you train","stats.caseDetail":"case detail","settings.groupsKicker":"Training scope","settings.groupsTitle":"Enabled groups","settings.groupsHint":"Disabled groups are excluded from adaptive learning and all drills. You can turn all of them off to practise only your enabled custom sets.","settings.drillTitle":"Drill behaviour","settings.learnPace":"Learning pace (active new-case cap)","settings.learnPaceDesc":"When due reviews exist or un-consolidated / wrong cases reach this cap, new formulas pause so reviews come first.","settings.pacePause":"Pause new","settings.paceSteady":"Steady (2)","settings.paceNormal":"Standard (4)","settings.paceFast":"Fast (6)","settings.auf":"Random AUF","settings.aufDesc":"Rotate the U layer randomly for each question so you cannot memorise a single picture.","settings.sound":"Sounds","settings.soundDesc":"Correct / wrong / combo / level-up bleeps.","settings.hints":"Group hints","settings.hintsDesc":"Show the orientation hint for the group when learning a new formula.","settings.wrongFirst":"Wrong cases first","settings.wrongFirstDesc":"In Learned / All 42 smart mode, prioritise the wrong pool and slow or overdue cases.","settings.reduceMotion":"Reduce motion","settings.reduceMotionDesc":"Turn off floating, confetti and other heavy animations (low-end friendly).","settings.lookTitle":"Appearance","settings.palette":"Colour scheme","settings.paletteDesc":"Which sticker palette the case diagrams use.","settings.paletteAnki":"Yellow top (your deck)","settings.paletteStandard":"White top (standard)","settings.paletteNote":"The yellow-top preset matches your Anki cards (U yellow, D white, F blue, B green, R red, L orange); choose Custom to match your own cube.","settings.previewCase":"Preview","settings.budget":"Daily budget","settings.budgetDesc":"Target session length.","settings.dataTitle":"Data","settings.export":"Export training data","settings.exportDesc":"Download a JSON backup — do this before switching machines or clearing storage.","settings.exportBtn":"Export JSON","settings.import":"Import training data","settings.importDesc":"Restore all stats, memory schedule and XP from a backup.","settings.importBtn":"Choose file","settings.reset":"Reset training progress","settings.resetDesc":"Clear stats, wrong pool and learning history (colour preference is kept).","settings.resetBtn":"Reset","settings.resetConfirmTitle":"Reset everything?","settings.resetConfirmBody":"All stats, wrong cases, memory states and XP will be cleared and cannot be recovered (imported custom sets are kept). Export a backup first.","settings.resetConfirm":"Yes, reset","settings.storage":"Local data","settings.algset":"Algset","settings.localOnly":"Everything is stored in this browser's localStorage only; nothing is uploaded.","settings.keysTitle":"Keyboard shortcuts","settings.keySpace":"flip answer / finish new card","settings.keyDigits":"pick an option","settings.keyGrade":"1 wrong / 2 stuck / 3 correct & next","settings.keyAlg":"show / hide formula","settings.keyPause":"close dialog","settings.keyEnter":"confirm","settings.about":"Formulas come from your Anki “娱乐” deck; all 42 CMLL algorithms passed an independent validation (42/42). Free drill uses an Anki-style flow with lightweight FSRS scheduling: scramble, observe & solve on your cube, press Space to reveal the formula, and press 1 wrong / 2 stuck / 3 correct to grade and move straight to the next card. Due reviews and mistakes take priority; when caught up and active un-consolidated cases are below your cap, the next unseen formula unlocks automatically (2-look base 9 → T → U → L → S → aS → H → Pi). Mastery requires 3 clean unaided passes (≤2s for timed choice/self) across at least 2 distinct days. You can also import your own algorithm lists (not limited to CMLL) in Custom alg sets, with per-formula validation and live 3D cases.","toast.exported":"JSON backup exported","toast.exportFailed":"Export failed, please retry","toast.imported":"Training data restored","toast.importFailed":"Import failed: unrecognised file","toast.reset":"Training progress reset","levelUp.kicker":"Level up!","levelUp.body":"Keep drilling — the next level is close","group.O.hint":"All 4 U stickers up: only permutation to judge (O3 / O6).","group.T.hint":"2 U stickers up and adjacent: the T shape.","group.U.hint":"2 U stickers up: the U shape — compare side stickers with T / L.","group.L.hint":"2 U stickers up: the L shape — tell it from T / U by the sides.","group.S.hint":"1 U sticker up: Sune shape (S group).","group.aS.hint":"1 U sticker up: anti-Sune shape (aS group).","group.H.hint":"0 U stickers up: H shape, two symmetric pairs.","group.Pi.hint":"0 U stickers up: Pi shape, symmetries differ from H.","view.net":"Flat","view.cube3d":"3D","view.dragHint":"Drag to rotate · double-click to reset","scramble.title":"Scramble into this state","scramble.setup":"Scramble from solved","scramble.setupHint":"Apply this sequence to a solved cube to set up exactly the state in the diagram, then practise the algorithm.","scramble.copy":"Copy","learn.practiceHint":"Enter = next","settings.view":"Default view","settings.viewDesc":"Which case diagram training and learning use.","settings.paletteCustom":"Custom","settings.topColor":"Top (U) colour","settings.frontColor":"Front (F) colour","settings.customHint":"Pick the top and front colours; the other four faces follow automatically. Drag the 3D preview to check angles.","stats.timeTrained":"Total training","stats.allTime":"all time","color.white":"White","color.yellow":"Yellow","color.red":"Red","color.orange":"Orange","color.green":"Green","color.blue":"Blue","face.U":"U","face.F":"F","face.R":"R","face.B":"B","face.L":"L","face.D":"D","learn.goalTitle":"Before marking learned","learn.goalText":"No notation to memorise: cover the formula, then execute it blind three times in a row on the real cube (slow is fine).","learn.gate1":"Cover the formula and execute it once on the cube","learn.gate2":"Second blind execution, back to back","learn.gate3":"Third blind execution, back to back","learn.checkStart":"Start self-check","learn.checkReady":"“Learned” unlocks after all three checks","learn.notYet":"Not yet — review next time","learn.revealAgain":"Show the formula again","learn.formulaHidden":"Formula hidden — just execute on the cube, no recitation needed","q.slowBadge":"Slow (>2s)","q.slowTip":"Correct but over 2s: it does not extend the mastery streak — try to get faster.","stats.successDays":"Success days","learn.checkKeys":"Space / Enter: start the check → tick each step → confirm when ready · 1–3 toggles one step","settings.randomEdges":"Random LSE edges","settings.randomEdgesDesc":"Randomises the 6 LSE edges in choice, self-graded and detail scrambles. Observe & solve keeps clean inverse setups so the cube returns to solved after each rep.","scramble.randomTag":"random LSE","scramble.scenarioHint":"LSE edges are randomised: the setup only guarantees the corner pattern; after AUF + alg the corners are solved and the edges stay scrambled.","block.drill":"Execution drill","block.drill.desc":"See the pattern, execute directly on the real cube, record decision/execution times and self-grade. No naming step.","block.items":"{n} executions","drill.noNaming":"No case name needed — just execute","drill.target":"Target","drill.targetHint":"decision ≤ 2s","drill.setupTitle":"Scramble & solve from memory","drill.setupHint":"Apply this setup to a solved cube, then observe and solve it directly in your hands — no timer needed. Press Space when done (or if stuck) to reveal the formula and grade.","drill.setupNote":"Press Space when the setup is done.","drill.setupDone":"Set up, start","drill.readyTitle":"Read the pattern","drill.readyHint":"When you know the move, press Space to start the timer. No naming.","drill.runTitle":"Observe & solve","drill.runHint":"Execute AUF + algorithm on your real cube; press Space when solved.","drill.decision":"Decision","drill.exec":"Execution","drill.startExec":"Start solving","drill.finishExec":"Solved, stop","drill.aufNote":"Apply AUF first:","drill.aufValue":"U x {n}","drill.aufNone":"no AUF","drill.gradeHint":"Verify or execute once to recover — avoid grinding in place. Rate 1 / 2 / 3 for the next card.","drill.correct":"Correct","drill.stuck":"Stuck","drill.wrong":"Wrong","drill.wrongNote":"If wrong or stuck, solve the cube before the next item.","stats.avgExec":"Avg execution","train.modeExec":"Observe & solve","train.poolAuto":"Auto learn","train.poolLearned":"Review only","train.poolAll":"All 42","train.execKicker":"Observe & solve","train.showAnswer":"Not sure — show answer","train.notRecorded":"Answer-only round, not recorded","drill.setupBadge":"Scramble","train.pickSmart":"Smart order","train.pickRandom":"Random","train.autoHint":"Automatically schedules reviews, mistake repair and new cases based on your usage: due reviews and mistakes first, unlocking new cases once steady.","train.smartHint":"Priority sampling from a forgetting curve + error/slow weighting: overdue, wrong and slow cases first; group filters and interleaving still apply.","train.randomHint":"Pure random sampling, no priority scheduling.","train.showAlg":"Show formula","train.hideAlg":"Hide formula","train.algHint":"Press A to expand the formula in place if stuck — no page switch.","train.algOnPage":"Scramble, view and formula all on this page","train.skipCase":"Skip case","train.queueLearned":"Learned","train.queueDue":"Due","train.nextLearn":"Next new","train.allUnlocked":"All unlocked","train.reasonNew":"New formula","train.reasonRelearn":"Mistake repair","train.reasonDue":"Review due","train.reasonConsolidate":"Consolidate","train.reasonManual":"Targeted drill","train.reasonPractice":"Free practice","train.newSetupTitle":"New Case","train.newSetupHint":"Set up with the scramble below and run 2–3 smooth chunked reps; a hidden check returns in ~3 min.","train.newDoneNext":"Practised — quiz me soon","train.frontNoPeekHint":"Recognise the visual pattern and solve from memory; press Space to check.","train.flipReveal":"Show formula & answer","train.lastCard":"Last","train.newAlgHint":"Formula is shown automatically for brand-new cases.","train.alreadyKnown":"Already know it — review tomorrow","train.markedKnownToast":"Marked {name} as learned — scheduled for tomorrow","train.peekedWarning":"Formula expanded: this round counts as needing review and will return soon.","train.peekedBadge":"Peeked","train.peekedResult":"Peeked (needs review)","train.newGradeHint":"First pass done! 1 got the moves · 2 hesitant · 3 forgot","train.peekedGradeHint":"Since you checked the formula, 1 schedules a quick blind re-check; 3 adds to wrong pool.","train.nextReview":"Next review","train.newGraduatedHint":"will return shortly with formula hidden","due.now":"Due now","due.sec":"in {n}s","due.min":"in {n}m","due.hour":"in {n}h","due.day":"in {n}d","stats.dueReviews":"Due reviews","stats.dueBadge":"Due","stats.attemptsAccuracy":"Attempts · accuracy","stats.stability":"Stability","stats.retention":"Retention","stats.daysUnit":"d","stats.shortConsolidate":"Short-term","stats.practiceThis":"Practice now","stats.markKnown":"Mark learned","stats.resetCase":"Reset to unseen","stats.caseResetToast":"Reset {name} back to unseen","stats.queueKicker":"Adaptive learning queue","stats.queueTitle":"Unlock & review order","stats.queueHint":"Colour = mastery, amber border = due for review, dashed = next case to unlock. Click any tile to inspect or drill it.","stats.stageBase":"2-look base (9)","train.filterToggle":"Filters / Mode","train.modeLabel":"Mode","train.setupSlotLabel":"Setup scramble (from solved)","train.solveSlotLabel":"Solve algorithm","train.onceBadge":"Verify or recover once — skip grinding","train.newSlotTip":"2–3 slow chunked reps for muscle flow","train.cueLabel":"Recognition cue","train.setupRefLabel":"Setup:","cue.O3":"All 4 U corners solved orientation; only 1 side bar (left), adjacent T-perm style swap.","cue.O6":"All 4 U corners solved orientation; opposite colors on all 4 sides, diagonal swap.","cue.T1":"Front 2 U top; front bar, back opposite (and back U pair matches).","cue.T2":"Front 2 U top; bars on both front & back (back U pair opposite).","cue.T3":"Left 2 U top with right pair facing out (left-hand L-Sexy + L-Sledge).","cue.T4":"Front 2 U top; front & back both opposite (back U pair matches).","cue.T5":"Right 2 U top with left pair facing out (right-hand Sexy + Sledge).","cue.T6":"Back 2 U top; front bar with front U pair opposite (wide-r commutator).","cue.U1":"Back headlights (front 2 U top); front bar and back U pair opposite.","cue.U2":"Left headlights (right 2 U top); right bar with front & back both opposite.","cue.U3":"Front headlights (back 2 U top); right, back and left sides are all adjacent.","cue.U4":"Front headlights (back 2 U top); right, back and left pairs are all opposite.","cue.U5":"Back headlights (front 2 U top); front adjacent and back U pair adjacent.","cue.U6":"Left headlights (right 2 U top); right opposite, front & back adjacent (F Sexy F').","cue.L1":"Main diagonal U top (ULB+URF); front & right sides adjacent and non-U diagonal adjacent.","cue.L2":"Main diagonal U top (ULB+URF); the other two U stickers match (left opposite).","cue.L3":"Main diagonal U top (ULB+URF); the other two U stickers are opposite (back opposite).","cue.L4":"Anti-diagonal U top (UBR+UFL); the other two U stickers are opposite (mirror of L3).","cue.L5":"Anti-diagonal U top (UBR+UFL); the other two U stickers match (mirror of L2).","cue.L6":"Main diagonal U top (ULB+URF); back, left and non-U diagonal are all adjacent.","cue.S1":"UFL U top; U main diagonal opposite & F-left matches R-front (pure Sune).","cue.S2":"UFL U top; right U col opposite & ULB-top opposite to R-front side.","cue.S3":"UFL U top; back U row opposite & ULB-top opposite to R-front side.","cue.S4":"UFL U top; right U col opposite & ULB-top matches R-front side (T5 + Sune).","cue.S5":"UFL U top; back U row opposite & ULB-top matches R-front side (right Niklas).","cue.S6":"Only UBR on top — unique Sune orientation among S1–S6.","cue.aS1":"UBR U top; UFL-top matches ULB-back (pure Anti-Sune).","cue.aS2":"URF U top; right outer pair opposite & ULB-top matches R-front side.","cue.aS3":"URF U top; right outer pair adjacent & ULB-top matches R-front side (left Niklas).","cue.aS4":"URF U top; right outer pair opposite & ULB-top opposite to R-front side.","cue.aS5":"URF U top; right outer pair adjacent & ULB-top opposite to R-front side.","cue.aS6":"Only ULB on top — unique orientation among aS1–aS6.","cue.H1":"Front & back headlights; both left & right U columns match, U rows opposite.","cue.H2":"Front & back headlights; front U row matches, back U row opposite.","cue.H3":"Left & right headlights; front U row matches, back U row opposite (U6 + T5).","cue.H6":"Front & back headlights; both front & back U rows match (F 3xSexy F').","cue.Pi1":"Left headlights; right outers opposite and right U column matches (F 2xSexy F').","cue.Pi2":"Back headlights; UBR-UFL diagonal matches, ULB-URF diagonal opposite.","cue.Pi3":"Front headlights; back bar and both U diagonals match (X pattern).","cue.Pi4":"Left headlights; right outers adjacent and UBR-UFL diagonal matches.","cue.Pi5":"Right headlights; both left & right U columns match, U rows opposite.","cue.Pi6":"Front headlights; back bar, front U row matches and back U row opposite.","train.customSets":"Custom sets:","stats.customKicker":"Custom alg sets","stats.customTitle":"Custom set progress","stats.customHint":"Stored with your local training data","custom.kicker":"Custom alg sets","custom.title":"Import your own algorithm lists","custom.intro":"Accepts JSON or plain text (name | alg | group), not limited to CMLL: CFOP OLL / PLL, COLL, LSE, ZBLL and more. Imported sets are stored locally with your training data.","custom.importOpen":"Import alg list","custom.templateBtn":"Download template","custom.templateDownloadedToast":"Template downloaded","custom.templateFailed":"Template download failed","custom.casesUnit":"algs","custom.enabled":"Enabled","custom.disabled":"Paused","custom.progress":"Progress","custom.due":"Due","custom.exportBtn":"Export","custom.exportedToast":"Exported “{name}”","custom.deleteBtn":"Delete","custom.emptyTitle":"No custom sets yet","custom.emptyDesc":"Click “Import alg list” to upload a JSON / TXT file or paste your own formulas.","custom.priorityHint":"Enabled custom sets come first in the adaptive queue. Custom formulas use their exact inverse scramble and skip random AUF / random LSE scenarios.","custom.modalKicker":"Custom alg sets","custom.modalTitle":"Import an algorithm list","custom.modalDesc":"JSON or plain text; every formula is validated and previewed before import. Stored only in this browser.","custom.nameLabel":"Set name","custom.namePlaceholder":"e.g. CFOP OLL / My PLL algs","custom.fileLabel":"Import from file","custom.chooseFile":"Choose file","custom.textLabel":"Or paste a list","custom.placeholder":"# One per line: name | alg | group (group optional)\n# name: My alg set\nOLL 21 | R U2 R' U' R U R' U' R U' R' | OLL\nPLL 1 | R U R' F' R U R' U' R' F R2 U' R' | PLL","custom.previewReady":"Parsed · {n} ready to import","custom.previewBlocked":"Fix the issues below","custom.validUnit":"valid","custom.willReplace":"Will replace existing set “{name}”","custom.moreIssues":"{n} more issues not shown","custom.moreCases":"{n} more algs not previewed","custom.importBtn":"Import {n} algs","custom.replaceBtn":"Replace with {n} algs","custom.keepLocalHint":"Stored only in this browser’s localStorage; use “Export training data” for backups.","custom.emptyHint":"Paste a list or choose a file to see validation results and a preview here.","custom.linePrefix":"Line {n}","custom.itemPrefix":"Item {n}","custom.importedToast":"Imported “{name}” · {n} algs","custom.replacedToast":"Updated “{name}” · {n} algs","custom.importFailedToast":"Import failed:","custom.fileReadFailed":"Could not read the file","custom.deleteTitle":"Delete this alg set?","custom.deleteBody":"“{name}” and its training stats will be removed. Built-in CMLL progress is untouched. This cannot be undone.","custom.deleteConfirm":"Delete set","custom.deletedToast":"Deleted “{name}”","custom.err.invalid-token":"Unrecognized move “{token}”","custom.err.empty-alg":"The algorithm is empty","custom.err.alg-too-long":"The algorithm is too long (max {max} characters)","custom.err.trivial-alg":"This algorithm is a solved state or whole-cube rotation; there is no case to train","custom.err.missing-case-name":"Missing case name","custom.err.case-name-too-long":"Case name is too long (max {max} characters)","custom.err.missing-set-name":"Enter a set name","custom.err.set-name-too-long":"Set name is too long (max {max} characters)","custom.err.too-many-cases":"At most {max} algorithms per set","custom.err.too-many-sets":"At most {max} custom sets can be stored","custom.err.no-valid-cases":"No valid algorithms to import","custom.err.bad-json":"JSON parse error: {detail}","custom.err.missing-cases":"JSON must contain a cases array","custom.err.no-cases":"No algorithms found in the list","custom.err.bad-format":"Unrecognized data format","custom.err.bad-line":"Bad line: expected “name | alg | group”","custom.err.too-many-columns":"Too many columns: at most name | alg | group","custom.err.bad-case":"Not a valid algorithm entry","custom.err.duplicate-name":"Duplicate name: {name}","custom.err.duplicate-alg":"Same algorithm as “{other}”","custom.err.empty-input":"Paste an algorithm list or choose a file first","custom.err.text-too-large":"File is too large (max {max} characters)"};
 
     /* ---------- src/core.js ---------- */
     /**
@@ -497,6 +497,174 @@ window.__ModuleLoader__.load({
         return tokensToString(invertTokens(parseAlg(text)));
       }
 
+      // ---- full 3x3 facelet model: arbitrary imported algorithms ----------------
+      // The built-in CMLL renderer only needs U-layer corners + solved blocks.
+      // Imported algorithm sets can touch any layer, so these helpers simulate a
+      // complete 54-sticker cube (6 faces x 3x3) using the same geometric
+      // conventions as CUBE3D below. Sticker colours are face letters (U/R/F/D/L/B).
+
+      const FACELET_FACES = ['U', 'R', 'F', 'D', 'L', 'B'];
+      const FACELET_VECTORS = {
+        U: [0, 1, 0], R: [1, 0, 0], F: [0, 0, 1],
+        D: [0, -1, 0], L: [-1, 0, 0], B: [0, 0, -1],
+      };
+
+      /** Rotate an integer 3D vector around an axis by +90° (dir=1) or -90° (dir=-1). */
+      function rotateFaceletVector(v, axis, dir) {
+        if (axis === 'x') return dir === 1 ? [v[0], -v[2], v[1]] : [v[0], v[2], -v[1]];
+        if (axis === 'y') return dir === 1 ? [v[2], v[1], -v[0]] : [-v[2], v[1], v[0]];
+        return dir === 1 ? [-v[1], v[0], v[2]] : [v[1], -v[0], v[2]];
+      }
+
+      /** Cubie position + outward normal of one facelet (row/col 0..2, row 0 = top). */
+      function faceletCell(face, row, col) {
+        const r = row - 1;
+        const c = col - 1;
+        if (face === 'U') return { pos: [c, 1, r], normal: FACELET_VECTORS.U };
+        if (face === 'D') return { pos: [c, -1, -r], normal: FACELET_VECTORS.D };
+        if (face === 'F') return { pos: [c, -r, 1], normal: FACELET_VECTORS.F };
+        if (face === 'B') return { pos: [-c, -r, -1], normal: FACELET_VECTORS.B };
+        if (face === 'R') return { pos: [1, -r, -c], normal: FACELET_VECTORS.R };
+        return { pos: [-1, -r, c], normal: FACELET_VECTORS.L };
+      }
+
+      const FACELET_TABLE = (() => {
+        const coords = [];
+        const byKey = new Map();
+        FACELET_FACES.forEach((face) => {
+          for (let row = 0; row < 3; row += 1) {
+            for (let col = 0; col < 3; col += 1) {
+              const cell = faceletCell(face, row, col);
+              const index = coords.length;
+              coords.push({ face, normal: cell.normal, pos: cell.pos });
+              byKey.set(`${cell.normal.join(',')}|${cell.pos.join(',')}`, index);
+            }
+          }
+        });
+        return { coords, byKey, solved: coords.map((coord) => coord.face) };
+      })();
+
+      function solvedFacelets() {
+        return FACELET_TABLE.solved.join('');
+      }
+
+      /**
+       * Move specs use standard Singmaster directions (clockwise looking at that
+       * face from outside). Lower-case R/L/U/D/F/B are wide moves; M/E/S slices
+       * follow L/D/F; x/y/z are whole-cube rotations following R/U/F.
+       */
+      const FACE_MOVE_SPEC = {
+        R: { axis: 'x', dir: -1, layer: (p) => p[0] === 1 },
+        L: { axis: 'x', dir: 1, layer: (p) => p[0] === -1 },
+        U: { axis: 'y', dir: -1, layer: (p) => p[1] === 1 },
+        D: { axis: 'y', dir: 1, layer: (p) => p[1] === -1 },
+        F: { axis: 'z', dir: -1, layer: (p) => p[2] === 1 },
+        B: { axis: 'z', dir: 1, layer: (p) => p[2] === -1 },
+        r: { axis: 'x', dir: -1, layer: (p) => p[0] >= 0 },
+        l: { axis: 'x', dir: 1, layer: (p) => p[0] <= 0 },
+        u: { axis: 'y', dir: -1, layer: (p) => p[1] >= 0 },
+        d: { axis: 'y', dir: 1, layer: (p) => p[1] <= 0 },
+        f: { axis: 'z', dir: -1, layer: (p) => p[2] >= 0 },
+        b: { axis: 'z', dir: 1, layer: (p) => p[2] <= 0 },
+        M: { axis: 'x', dir: 1, layer: (p) => p[0] === 0 },
+        E: { axis: 'y', dir: 1, layer: (p) => p[1] === 0 },
+        S: { axis: 'z', dir: -1, layer: (p) => p[2] === 0 },
+        x: { axis: 'x', dir: -1, layer: () => true },
+        y: { axis: 'y', dir: -1, layer: () => true },
+        z: { axis: 'z', dir: -1, layer: () => true },
+      };
+
+      /** Apply one parsed move token to a 54-char facelet string (returns a new string). */
+      function applyFaceletMove(state, token) {
+        const spec = FACE_MOVE_SPEC[token.base];
+        if (!spec) return state;
+        let cur = String(state).split('');
+        if (cur.length !== 54) cur = FACELET_TABLE.solved.slice();
+        const amount = tokenAmount(token);
+        for (let step = 0; step < amount; step += 1) {
+          const next = cur.slice();
+          FACELET_TABLE.coords.forEach((coord, index) => {
+            if (!spec.layer(coord.pos)) return;
+            const pos = rotateFaceletVector(coord.pos, spec.axis, spec.dir);
+            const normal = rotateFaceletVector(coord.normal, spec.axis, spec.dir);
+            const target = FACELET_TABLE.byKey.get(`${normal.join(',')}|${pos.join(',')}`);
+            if (target != null) next[target] = cur[index];
+          });
+          cur = next;
+        }
+        return cur.join('');
+      }
+
+      /** Apply an alg (text or token list) to a facelet state. */
+      function applyAlgToFacelets(facelets, alg) {
+        let tokens;
+        if (typeof alg === 'string') {
+          const parsed = parseAlgStrict(alg);
+          if (!parsed.ok) return null;
+          tokens = parsed.tokens;
+        } else {
+          tokens = Array.isArray(alg) ? alg : [];
+        }
+        let state = typeof facelets === 'string' ? facelets : (facelets || []).join('');
+        tokens.forEach((token) => { state = applyFaceletMove(state, token); });
+        return state;
+      }
+
+      /** True when every face shows a single colour (solved or a whole-cube rotation). */
+      function isUniformFacelets(facelets) {
+        const state = String(facelets || '');
+        if (state.length !== 54) return true;
+        for (let face = 0; face < 6; face += 1) {
+          const start = face * 9;
+          for (let i = 1; i < 9; i += 1) {
+            if (state[start + i] !== state[start]) return false;
+          }
+        }
+        return true;
+      }
+
+      /**
+       * Strict tokenizer for imported algorithms. Accepts standard Singmaster
+       * faces, wide moves (r or Rw), slices (M/E/S), rotations (x/y/z), and
+       * prime / 2 / 2' suffixes. Grouping brackets are ignored; anything else is
+       * rejected with a positional error so the import UI can point at the token.
+       */
+      function parseAlgStrict(text) {
+        const raw = String(text == null ? '' : text);
+        if (raw.length > 400) return { ok: false, error: { code: 'alg-too-long', max: 400 } };
+        const cleaned = raw
+          .replace(/[\u2019\u2018\u0060]/g, "'")
+          .replace(/[()\[\]{}]/g, ' ')
+          .replace(/[,;]/g, ' ');
+        const parts = cleaned.trim().split(/\s+/).filter(Boolean);
+        if (!parts.length) return { ok: false, error: { code: 'empty-alg' } };
+        const tokens = [];
+        for (let i = 0; i < parts.length; i += 1) {
+          const rawTok = parts[i];
+          const match = /^([RLUDFBrludfbMESxyzXYZ])(w)?(.*)$/.exec(rawTok);
+          if (!match) return { ok: false, error: { code: 'invalid-token', token: rawTok, tokenIndex: i } };
+          let base = match[1];
+          const suffix = match[3];
+          if (match[2]) {
+            if ('RLUDFB'.indexOf(base) < 0) return { ok: false, error: { code: 'invalid-token', token: rawTok, tokenIndex: i } };
+            base = base.toLowerCase();
+          }
+          if ('XYZ'.indexOf(base) >= 0) base = base.toLowerCase();
+          if (suffix === '') tokens.push({ base, turns: 1, prime: false });
+          else if (suffix === "'") tokens.push({ base, turns: 1, prime: true });
+          else if (suffix === '2' || suffix === "2'") tokens.push({ base, turns: 2, prime: false });
+          else return { ok: false, error: { code: 'invalid-token', token: rawTok, tokenIndex: i } };
+        }
+        return { ok: true, tokens, alg: tokensToString(tokens) };
+      }
+
+      /** Facelets of the case solved by `alg`: inverse(alg) applied to a solved cube. */
+      function customFaceletsForAlg(alg) {
+        const parsed = parseAlgStrict(alg);
+        if (!parsed.ok) return null;
+        return applyAlgToFacelets(solvedFacelets(), invertTokens(parsed.tokens));
+      }
+
       // ---- scenario setup: randomise the free LSE edges, keep the corner case ----
 
       /** One random turn of one given LSE layer (U or M), amount 1 / 2 / prime. */
@@ -567,6 +735,12 @@ window.__ModuleLoader__.load({
       /** Setup scramble used by the UI: random LSE edges when enabled, otherwise the fixed representative. */
       function setupScramble(caseObj, auf, opts) {
         const o = opts || {};
+        if (caseObj && caseObj.custom) {
+          // Imported algorithms are self-contained: inverse(alg) from solved is the
+          // exact case. Random AUF / random LSE slices belong to the built-in CMLL
+          // model and would change (or break) arbitrary imported algorithms.
+          return { scramble: scrambleFor(caseObj, 0), auf: 0, randomEdges: false };
+        }
         if (o.randomEdges === false) {
           return { scramble: scrambleFor(caseObj, auf), auf: ((Number(auf) || 0) % 4 + 4) % 4, randomEdges: false };
         }
@@ -944,6 +1118,97 @@ window.__ModuleLoader__.load({
         return { viewBox: '0 0 320 320', baseFaces, stickers, yaw, pitch, kind: 'cube3d' };
       }
 
+      /** Render a full 54-sticker state through the same 3D camera as cube3dLayout. */
+      function facelet3dLayout(facelets, paletteInput, opts) {
+        const o = opts || {};
+        const yaw = typeof o.yaw === 'number' ? o.yaw : -0.55;
+        const pitch = typeof o.pitch === 'number' ? o.pitch : 0.5;
+        const palette = resolvePalette(paletteInput);
+        const colors = typeof facelets === 'string' ? facelets.split('') : (facelets || []).slice();
+        const baseFaces = [];
+        const stickers = [];
+        Object.keys(CUBE3D.grid).forEach((face) => {
+          const spec = CUBE3D.grid[face];
+          const rotatedNormal = orbitPoint(spec.normal, yaw, pitch);
+          if (rotatedNormal[2] <= 0.02) return;
+          const light = Math.max(0, rotatedNormal[0] * 0.32 + rotatedNormal[1] * 0.78 + rotatedNormal[2] * 0.54);
+          const factor = 0.8 + 0.2 * light;
+          const cornerQuad = [
+            add3(spec.normal, spec.u, spec.v),
+            add3(spec.normal, scale3(spec.u, -1), spec.v),
+            add3(spec.normal, scale3(spec.u, -1), scale3(spec.v, -1)),
+            add3(spec.normal, spec.u, scale3(spec.v, -1)),
+          ].map((point) => projectPoint(point, yaw, pitch).map((value) => Number(value.toFixed(1))).join(','));
+          baseFaces.push({ key: `base-${face}`, points: cornerQuad.join(' '), fill: shadeHex(CUBE_BASE_FILL, 1) });
+
+          const half = 1 / 3 - 0.045;
+          for (let row = 0; row < 3; row += 1) {
+            for (let col = 0; col < 3; col += 1) {
+              const center = add3(
+                spec.normal,
+                scale3(spec.u, (col - 1) * (2 / 3)),
+                scale3(spec.v, (row - 1) * (2 / 3)),
+              );
+              const pos = center.map((value) => Math.round(value));
+              const idx = FACELET_TABLE.byKey.get(`${spec.normal.join(',')}|${pos.join(',')}`);
+              const letter = idx == null ? '' : colors[idx];
+              const color = palette[letter] || UNKNOWN_FILL;
+              const quad = [
+                add3(center, scale3(spec.u, -half), scale3(spec.v, -half)),
+                add3(center, scale3(spec.u, half), scale3(spec.v, -half)),
+                add3(center, scale3(spec.u, half), scale3(spec.v, half)),
+                add3(center, scale3(spec.u, -half), scale3(spec.v, half)),
+              ];
+              const rotatedCenter = orbitPoint(center, yaw, pitch);
+              stickers.push({
+                key: `${face}-${row}-${col}`,
+                points: quad.map((point) => projectPoint(point, yaw, pitch).map((value) => Number(value.toFixed(1))).join(',')).join(' '),
+                fill: shadeHex(color, factor),
+                depth: rotatedCenter[2],
+                unknown: !palette[letter],
+              });
+            }
+          }
+        });
+        stickers.sort((left, right) => left.depth - right.depth);
+        return { viewBox: '0 0 320 320', baseFaces, stickers, yaw, pitch, kind: 'cube3d' };
+      }
+
+      /** Full six-face unfolded net for arbitrary algorithms (standard cross layout). */
+      function faceletNetLayout(facelets, paletteInput) {
+        const palette = resolvePalette(paletteInput);
+        const colors = typeof facelets === 'string' ? facelets.split('') : (facelets || []).slice();
+        const net = { U: [3, 0], L: [0, 3], F: [3, 3], R: [6, 3], B: [9, 3], D: [3, 6] };
+        const cell = 22;
+        const gap = 2.5;
+        const x0 = 14;
+        const y0 = 51;
+        const cells = [];
+        FACELET_FACES.forEach((face, faceIndex) => {
+          const [baseCol, baseRow] = net[face];
+          for (let row = 0; row < 3; row += 1) {
+            for (let col = 0; col < 3; col += 1) {
+              const color = palette[colors[faceIndex * 9 + row * 3 + col]] || UNKNOWN_FILL;
+              cells.push({
+                x: Number((x0 + (baseCol * 3 + col) * (cell + gap)).toFixed(2)),
+                y: Number((y0 + (baseRow * 3 + row) * (cell + gap)).toFixed(2)),
+                w: cell,
+                h: cell,
+                rx: 3.2,
+                fill: color,
+              });
+            }
+          }
+        });
+        return { viewBox: '0 0 320 320', cells, kind: 'facelet-net' };
+      }
+
+      /** View dispatcher for custom facelet cases (3d or full-net). */
+      function faceletCaseView(facelets, view, paletteInput, opts) {
+        if (view === 'net') return faceletNetLayout(facelets, paletteInput);
+        return facelet3dLayout(facelets, paletteInput, opts);
+      }
+
       function caseView(corner, view, paletteInput, opts) {
         if (view === 'net') return netCells(corner, paletteInput);
         if (view === '3d') return cube3dLayout(corner, paletteInput, opts);
@@ -1098,10 +1363,9 @@ window.__ModuleLoader__.load({
 
       function poolFor(store, cases, opts) {
         const extra = (opts && opts.extraIds) || [];
-        const enabled = new Set((store.settings && store.settings.groups) || GROUP_ORDER);
         const ids = [];
         cases.forEach((c) => {
-          if (enabled.has(c.group)) ids.push(c.id);
+          if (isCaseEnabled(store, c)) ids.push(c.id);
         });
         extra.forEach((id) => {
           if (ids.indexOf(id) < 0) ids.push(id);
@@ -1137,7 +1401,9 @@ window.__ModuleLoader__.load({
         const rng = o.rng || Math.random;
         const caseId = o.caseId || pickTrainCase(store, cases, o);
         if (!caseId) return null;
-        const auf = o.aufEnabled === false ? 0 : randInt(4, rng);
+        const pickedCase = cases.find((c) => c.id === caseId);
+        const custom = !!(pickedCase && pickedCase.custom);
+        const auf = o.aufEnabled === false || custom ? 0 : randInt(4, rng);
         let options = [];
         if (o.choices !== false) {
           const count = o.optionCount || 4;
@@ -1309,9 +1575,12 @@ window.__ModuleLoader__.load({
        */
       function adaptiveQueueSummary(store, cases, now) {
         const at = now || Date.now();
-        const enabled = new Set((store.settings && store.settings.groups) || GROUP_ORDER);
         const byId = Object.fromEntries((cases || []).map((c) => [c.id, c]));
-        const order = CURRICULUM_ORDER.filter((id) => byId[id] && enabled.has(byId[id].group));
+        // Enabled custom sets come first (importing one means "start training it"),
+        // followed by the built-in CMLL curriculum for the enabled groups.
+        const customOrder = (cases || []).filter((c) => c.custom && isCaseEnabled(store, c)).map((c) => c.id);
+        const builtInOrder = CURRICULUM_ORDER.filter((id) => byId[id] && !byId[id].custom && isCaseEnabled(store, byId[id]));
+        const order = customOrder.concat(builtInOrder);
         const unseenQueue = [];
         const learnedIds = [];
         const dueIds = [];
@@ -1465,6 +1734,7 @@ window.__ModuleLoader__.load({
           algsetVersion: null,
           migrations: { aufDefaultOff: true },
           settings: defaultSettings(),
+          customSets: [],
           stats: {},
           wrongPool: {},
           history: [],
@@ -1518,7 +1788,16 @@ window.__ModuleLoader__.load({
         out.migrations = Object.assign({}, base.migrations, raw.migrations || {}, { aufDefaultOff: true });
         out.settings = Object.assign({}, base.settings, raw.settings || {});
         if (!hasAufDefaultMigration) out.settings.auf = false;
-        if (!Array.isArray(out.settings.groups) || !out.settings.groups.length) out.settings.groups = GROUP_ORDER.slice();
+        if (Array.isArray(raw.settings && raw.settings.groups)) {
+          const seenGroups = new Set();
+          out.settings.groups = raw.settings.groups.filter((g) => {
+            if (GROUP_ORDER.indexOf(g) < 0 || seenGroups.has(g)) return false;
+            seenGroups.add(g);
+            return true;
+          });
+        } else {
+          out.settings.groups = GROUP_ORDER.slice();
+        }
         out.settings.budgetMin = clamp(Number(out.settings.budgetMin) || 30, 5, 60);
         out.settings.maxActiveLearn = raw.settings && raw.settings.maxActiveLearn != null && Number.isFinite(Number(raw.settings.maxActiveLearn))
           ? clamp(Math.round(Number(raw.settings.maxActiveLearn)), 0, 12)
@@ -1561,6 +1840,7 @@ window.__ModuleLoader__.load({
         out.xp = Math.max(0, Number(raw.xp) || 0);
         out.bestStreak = Math.max(0, Number(raw.bestStreak) || 0);
         out.agg = Object.assign({}, base.agg, raw.agg || {});
+        out.customSets = sanitizeCustomSets(raw.customSets);
         return out;
       }
 
@@ -1643,6 +1923,559 @@ window.__ModuleLoader__.load({
         } catch (e) {
           return { ok: false, error: 'parse' };
         }
+      }
+
+      // ==========================================================================
+      // 5b. custom algorithm sets (import / validate / enable / persist / render)
+      // ==========================================================================
+
+      const CUSTOM_LIMITS = {
+        sets: 50,
+        casesPerSet: 500,
+        textChars: 512 * 1024,
+        nameChars: 80,
+        descriptionChars: 500,
+      };
+
+      function normalizeCustomName(value) {
+        return String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
+      }
+
+      function normalizeCustomDescription(value) {
+        return String(value == null ? '' : value).replace(/\r\n?/g, '\n').trim().slice(0, CUSTOM_LIMITS.descriptionChars);
+      }
+
+      /** URL/file-safe stable id part; non-Latin names get a deterministic hash suffix. */
+      function customSlug(input, fallback) {
+        const source = String(input == null ? '' : input).trim();
+        const ascii = source.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        const slug = ascii.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48);
+        if (slug) return slug;
+        let hash = 5381;
+        for (let i = 0; i < source.length; i += 1) hash = ((hash * 33) ^ source.charCodeAt(i)) >>> 0;
+        return `${fallback || 'item'}-${hash.toString(36)}`;
+      }
+
+      function firstCustomString() {
+        for (let i = 0; i < arguments.length; i += 1) {
+          const value = arguments[i];
+          if (typeof value === 'string' && value.trim()) return value.trim();
+        }
+        return '';
+      }
+
+      function isCaseEnabled(store, caseObj) {
+        if (!caseObj) return false;
+        if (caseObj.custom) {
+          const sets = (store && Array.isArray(store.customSets)) ? store.customSets : [];
+          const set = sets.find((item) => item.id === caseObj.setId);
+          return !!(set && set.enabled !== false);
+        }
+        const groups = store && store.settings && Array.isArray(store.settings.groups)
+          ? store.settings.groups
+          : GROUP_ORDER;
+        return groups.indexOf(caseObj.group) >= 0;
+      }
+
+      /** Built-in CMLL cases followed by every stored custom case (enabled or not). */
+      function collectCases(store, builtins) {
+        const base = Array.isArray(builtins) ? builtins : [];
+        const sets = (store && Array.isArray(store.customSets)) ? store.customSets : [];
+        const custom = [];
+        sets.forEach((set) => {
+          (set.cases || []).forEach((item) => {
+            custom.push({
+              id: item.id,
+              name: item.name,
+              group: item.group || set.name,
+              set: set.name,
+              setId: set.id,
+              setName: set.name,
+              custom: true,
+              alg: item.alg,
+              fullAlg: item.alg,
+              facelets: item.facelets || customFaceletsForAlg(item.alg),
+            });
+          });
+        });
+        return base.concat(custom);
+      }
+
+      /** Parse one "name | alg | group" / tab / "name: alg" text row. */
+      function splitCustomCaseLine(line) {
+        const text = String(line == null ? '' : line).trim();
+        if (!text) return { error: 'bad-line' };
+        let cols;
+        if (text.indexOf('|') >= 0 || text.indexOf('｜') >= 0) {
+          cols = text.replace(/｜/g, '|').split('|').map((part) => part.trim());
+        } else if (text.indexOf('\t') >= 0) {
+          cols = text.split('\t').map((part) => part.trim());
+        } else {
+          const match = /^([^:：]+)[:：]\s*(.+)$/.exec(text);
+          if (match) cols = [match[1].trim(), match[2].trim()];
+        }
+        if (!cols) return { error: 'bad-line' };
+        if (cols.length < 2) return { error: 'bad-line' };
+        if (cols.length > 3) return { error: 'too-many-columns' };
+        return { name: cols[0], alg: cols[1], group: cols[2] || '' };
+      }
+
+      /** Validate one case draft and compute its full 54-facelet case state. */
+      function validateCustomCaseEntry(entry, defaultGroup) {
+        const name = normalizeCustomName(entry && entry.name);
+        const algRaw = String(entry && entry.alg != null ? entry.alg : '').trim();
+        if (!name) return { ok: false, error: { code: 'missing-case-name' } };
+        if (name.length > 100) return { ok: false, error: { code: 'case-name-too-long', max: 100 } };
+        if (!algRaw) return { ok: false, error: { code: 'empty-alg' } };
+        const parsed = parseAlgStrict(algRaw);
+        if (!parsed.ok) return { ok: false, error: parsed.error };
+        const facelets = applyAlgToFacelets(solvedFacelets(), invertTokens(parsed.tokens));
+        if (isUniformFacelets(facelets)) return { ok: false, error: { code: 'trivial-alg' } };
+        const group = normalizeCustomName(entry && entry.group) || normalizeCustomName(defaultGroup) || '';
+        return {
+          ok: true,
+          value: {
+            id: entry && entry.id ? customSlug(entry.id, 'case') : null,
+            name,
+            group,
+            alg: parsed.alg,
+            facelets,
+          },
+        };
+      }
+
+      function uniqueCustomGroups(cases) {
+        const out = [];
+        (cases || []).forEach((item) => {
+          if (item.group && out.indexOf(item.group) < 0) out.push(item.group);
+        });
+        return out;
+      }
+
+      function finalizeParsedCustomSet(input) {
+        const errors = (input.errors || []).slice();
+        const warnings = (input.warnings || []).slice();
+        const name = normalizeCustomName(input.nameOverride) || normalizeCustomName(input.rawName) || normalizeCustomName(input.fallbackName);
+        if (!name) errors.push({ code: 'missing-set-name', fatal: true });
+        if (name && name.length > CUSTOM_LIMITS.nameChars) errors.push({ code: 'set-name-too-long', max: CUSTOM_LIMITS.nameChars, fatal: true });
+        const defaultGroup = normalizeCustomName(input.rawGroup) || name;
+        const entries = input.entries || [];
+        if (entries.length > CUSTOM_LIMITS.casesPerSet) {
+          errors.push({ code: 'too-many-cases', max: CUSTOM_LIMITS.casesPerSet, fatal: true });
+        }
+        const cases = [];
+        const names = {};
+        const algs = {};
+        entries.slice(0, CUSTOM_LIMITS.casesPerSet).forEach((entry, index) => {
+          const meta = entry.meta || { index: index + 1 };
+          const checked = validateCustomCaseEntry(entry, defaultGroup);
+          if (!checked.ok) {
+            errors.push(Object.assign({}, meta, checked.error));
+            return;
+          }
+          const nameKey = checked.value.name.toLowerCase();
+          if (names[nameKey]) {
+            errors.push(Object.assign({ code: 'duplicate-name', name: checked.value.name }, meta));
+            return;
+          }
+          names[nameKey] = true;
+          if (algs[checked.value.alg]) {
+            warnings.push(Object.assign({ code: 'duplicate-alg', name: checked.value.name, other: algs[checked.value.alg] }, meta));
+          } else {
+            algs[checked.value.alg] = checked.value.name;
+          }
+          cases.push(checked.value);
+        });
+        if (!cases.length && !errors.length) errors.push({ code: 'no-cases' });
+        const fatal = errors.some((item) => item.fatal);
+        return {
+          ok: cases.length > 0 && !fatal,
+          format: input.format || 'text',
+          id: input.id || null,
+          name,
+          description: normalizeCustomDescription(input.description),
+          cases,
+          groups: uniqueCustomGroups(cases),
+          errors,
+          warnings,
+          validCount: cases.length,
+          invalidCount: errors.length,
+          fatal,
+        };
+      }
+
+      function parseCustomTextSet(text, opts) {
+        const o = opts || {};
+        const lines = text.replace(/\r\n?/g, '\n').split('\n');
+        let rawName = '';
+        let rawDescription = '';
+        let rawGroup = '';
+        const entries = [];
+        const errors = [];
+        lines.forEach((raw, lineIndex) => {
+          const line = raw.replace(/^\uFEFF/, '').trim();
+          if (!line) return;
+          if (line.indexOf('#') === 0 || line.indexOf('//') === 0) {
+            const body = line.replace(/^(\/\/|#)+\s*/, '').trim();
+            const match = /^(name|title|名称|标题|description|desc|描述|说明|group|分组|组)\s*[:：]\s*(.*)$/i.exec(body);
+            if (!match) return;
+            const key = match[1].toLowerCase();
+            const value = match[2].trim();
+            if (key === 'name' || key === 'title' || key === '名称' || key === '标题') rawName = rawName || value;
+            else if (key === 'group' || key === '分组' || key === '组') rawGroup = rawGroup || value;
+            else rawDescription = rawDescription || value;
+            return;
+          }
+          const split = splitCustomCaseLine(line);
+          if (split && split.error) {
+            errors.push({ line: lineIndex + 1, code: split.error });
+            return;
+          }
+          entries.push({ name: split.name, alg: split.alg, group: split.group, meta: { line: lineIndex + 1 } });
+        });
+        const fallbackName = o.fileName ? String(o.fileName).replace(/\.[^.]+$/, '') : '';
+        return finalizeParsedCustomSet({
+          format: 'text',
+          id: null,
+          nameOverride: o.name,
+          rawName,
+          rawGroup,
+          description: rawDescription,
+          entries,
+          errors,
+          warnings: [],
+          fallbackName,
+        });
+      }
+
+      function parseCustomJsonSet(text, opts) {
+        const o = opts || {};
+        const fallbackName = o.fileName ? String(o.fileName).replace(/\.[^.]+$/, '') : '';
+        let root;
+        try {
+          root = JSON.parse(text);
+        } catch (error) {
+          return finalizeParsedCustomSet({
+            format: 'json',
+            nameOverride: o.name,
+            entries: [],
+            errors: [{ code: 'bad-json', detail: String(error && error.message ? error.message : error), fatal: true }],
+            fallbackName,
+          });
+        }
+        let rawName = '';
+        let rawDescription = '';
+        let rawGroup = '';
+        let rawId = null;
+        let rawCases = null;
+        if (Array.isArray(root)) {
+          rawCases = root;
+        } else if (root && typeof root === 'object') {
+          rawCases = Array.isArray(root.cases) ? root.cases
+            : Array.isArray(root.items) ? root.items
+              : Array.isArray(root.algs) ? root.algs : null;
+          rawName = firstCustomString(root.name, root.title, root.setName, root.set);
+          rawDescription = firstCustomString(root.description, root.desc);
+          rawGroup = firstCustomString(root.group, root.defaultGroup);
+          rawId = firstCustomString(root.id, root.key);
+        }
+        if (!rawCases) {
+          return finalizeParsedCustomSet({
+            format: 'json',
+            nameOverride: o.name,
+            entries: [],
+            errors: [{ code: 'missing-cases', fatal: true }],
+            fallbackName,
+          });
+        }
+        const entries = [];
+        const errors = [];
+        const warnings = [];
+        rawCases.forEach((item, index) => {
+          const meta = { index: index + 1 };
+          let entry = null;
+          if (typeof item === 'string') {
+            const split = splitCustomCaseLine(item);
+            if (split && split.error) {
+              errors.push(Object.assign({}, meta, { code: split.error }));
+              return;
+            }
+            entry = { name: split.name, alg: split.alg, group: split.group };
+          } else if (Array.isArray(item)) {
+            entry = { name: item[0], alg: item[1] != null ? item[1] : item[3], group: item[2] };
+          } else if (item && typeof item === 'object') {
+            entry = {
+              name: firstCustomString(item.name, item.title, item.case, item.label),
+              alg: firstCustomString(item.alg, item.algorithm, item.formula, item.moves, item.sequence),
+              group: firstCustomString(item.group, item.category, item.section, item.part),
+              id: firstCustomString(item.id, item.key),
+            };
+          } else {
+            errors.push(Object.assign({}, meta, { code: 'bad-case' }));
+            return;
+          }
+          entry.meta = meta;
+          entries.push(entry);
+        });
+        return finalizeParsedCustomSet({
+          format: 'json',
+          nameOverride: o.name,
+          id: rawId ? customSlug(rawId, 'set') : null,
+          rawName,
+          rawGroup,
+          description: rawDescription,
+          entries,
+          errors,
+          warnings,
+          fallbackName,
+        });
+      }
+
+      /**
+       * Parse + validate an imported custom algorithm list (JSON or plain text).
+       * Never throws. Returns a draft with valid cases, per-row errors and warnings.
+       * opts: { name?, fileName? } — used when the list does not carry a set name.
+       */
+      function parseCustomAlgList(text, opts) {
+        const o = opts || {};
+        const rawText = String(text == null ? '' : text).replace(/^\uFEFF/, '');
+        const fallbackName = o.fileName ? String(o.fileName).replace(/\.[^.]+$/, '') : '';
+        if (!rawText.trim()) {
+          return finalizeParsedCustomSet({
+            format: 'text',
+            nameOverride: o.name,
+            entries: [],
+            errors: [{ code: 'empty-input', fatal: true }],
+            fallbackName,
+          });
+        }
+        if (rawText.length > CUSTOM_LIMITS.textChars) {
+          return finalizeParsedCustomSet({
+            format: 'text',
+            nameOverride: o.name,
+            entries: [],
+            errors: [{ code: 'text-too-large', max: CUSTOM_LIMITS.textChars, fatal: true }],
+            fallbackName,
+          });
+        }
+        const trimmed = rawText.trim();
+        if (trimmed[0] === '{' || trimmed[0] === '[') return parseCustomJsonSet(trimmed, Object.assign({}, o, { name: o.name, fileName: o.fileName }));
+        return parseCustomTextSet(rawText, o);
+      }
+
+      function customAlgTemplate() {
+        return [
+          '# dsh-rubiks-cube 自定义公式列表',
+          '# 每行一条：名称 | 公式 | 分组（分组可省略；也支持 Tab 分隔或「名称: 公式」）',
+          '# name 与 description 指令可省略；JSON 支持 { "name": "...", "cases": [{ "name": "...", "alg": "...", "group": "..." }] }',
+          '# name: 我的公式集',
+          '# description: 例如 CFOP OLL / PLL、COLL、LSE、ZBLL ……',
+          "OLL 21 | R U2 R' U' R U R' U' R U' R' | OLL",
+          "OLL 22 | R U2 R2 U' R2 U' R2 U2 R | OLL",
+          '',
+        ].join('\n');
+      }
+
+      /** Export a stored custom set in the public JSON import format (without generated ids). */
+      function exportCustomSetJson(set) {
+        const s = set || {};
+        return JSON.stringify({
+          name: s.name || '',
+          description: s.description || '',
+          cases: (s.cases || []).map((item) => ({ name: item.name, alg: item.alg, group: item.group || '' })),
+        }, null, 2);
+      }
+
+      /** Repair persisted custom sets; recomputes facelets so stale artefacts cannot render. */
+      function sanitizeCustomSets(rawSets) {
+        if (!Array.isArray(rawSets)) return [];
+        const out = [];
+        const usedSetIds = new Set();
+        rawSets.slice(0, CUSTOM_LIMITS.sets).forEach((raw) => {
+          if (!raw || typeof raw !== 'object') return;
+          const name = normalizeCustomName(raw.name);
+          if (!name) return;
+          const wantedId = customSlug(raw.id || name, 'set');
+          let id = wantedId;
+          let suffix = 2;
+          while (usedSetIds.has(id)) id = `${wantedId}-${suffix++}`;
+          usedSetIds.add(id);
+          const cases = [];
+          const usedCaseIds = new Set();
+          (Array.isArray(raw.cases) ? raw.cases : []).slice(0, CUSTOM_LIMITS.casesPerSet).forEach((rawCase) => {
+            if (!rawCase || typeof rawCase !== 'object') return;
+            const checked = validateCustomCaseEntry(rawCase, normalizeCustomName(raw.group) || name);
+            if (!checked.ok) return;
+            const storedId = typeof rawCase.id === 'string' ? rawCase.id : '';
+            let slugPart = storedId;
+            if (slugPart.indexOf('custom:') === 0) {
+              const parts = slugPart.split(':');
+              slugPart = parts.length >= 3 ? parts.slice(2).join(':') : '';
+            }
+            const baseSlug = customSlug(slugPart || checked.value.name, 'case');
+            let caseSlug = baseSlug;
+            let caseSuffix = 2;
+            while (usedCaseIds.has(caseSlug)) caseSlug = `${baseSlug}-${caseSuffix++}`;
+            usedCaseIds.add(caseSlug);
+            cases.push({
+              id: `custom:${id}:${caseSlug}`,
+              name: checked.value.name,
+              group: checked.value.group,
+              alg: checked.value.alg,
+              facelets: checked.value.facelets,
+            });
+          });
+          if (!cases.length) return;
+          const created = Number(raw.createdAt);
+          const updated = Number(raw.updatedAt);
+          out.push({
+            id,
+            name,
+            description: normalizeCustomDescription(raw.description),
+            enabled: raw.enabled !== false,
+            createdAt: Number.isFinite(created) ? created : Date.now(),
+            updatedAt: Number.isFinite(updated) ? updated : Date.now(),
+            cases,
+          });
+        });
+        return out;
+      }
+
+      /**
+       * Add or replace a custom set. Replacing matches by set name (case-insensitive)
+       * or explicit id and keeps createdAt / enabled; case stats with the same
+       * deterministic case ids survive a re-import.
+       */
+      function importCustomSet(store, draft) {
+        const base = store && typeof store === 'object' ? store : emptyStore();
+        const d = draft || {};
+        const name = normalizeCustomName(d.name);
+        if (!name) return { ok: false, error: { code: 'missing-set-name' } };
+        if (name.length > CUSTOM_LIMITS.nameChars) return { ok: false, error: { code: 'set-name-too-long', max: CUSTOM_LIMITS.nameChars } };
+        const existingSets = Array.isArray(base.customSets) ? base.customSets : [];
+        const nameKey = name.toLowerCase();
+        const requestedId = d.id ? customSlug(d.id, 'set') : null;
+        const existing = existingSets.find((item) => item.name.trim().toLowerCase() === nameKey)
+          || (requestedId ? existingSets.find((item) => item.id === requestedId) : null)
+          || null;
+        if (!existing && existingSets.length >= CUSTOM_LIMITS.sets) {
+          return { ok: false, error: { code: 'too-many-sets', max: CUSTOM_LIMITS.sets } };
+        }
+        let id = existing ? existing.id : (requestedId || customSlug(name, 'set'));
+        if (!existing) {
+          const wanted = id;
+          let suffix = 2;
+          while (existingSets.some((item) => item.id === id)) id = `${wanted}-${suffix++}`;
+        }
+        const rawCases = Array.isArray(d.cases) ? d.cases : [];
+        const built = [];
+        const usedSlugs = new Set();
+        let skipped = 0;
+        rawCases.slice(0, CUSTOM_LIMITS.casesPerSet).forEach((rawCase) => {
+          const checked = validateCustomCaseEntry(rawCase, normalizeCustomName(d.group) || name);
+          if (!checked.ok) {
+            skipped += 1;
+            return;
+          }
+          const baseSlug = customSlug(rawCase && rawCase.id ? rawCase.id : checked.value.name, 'case');
+          let slug = baseSlug;
+          let suffix = 2;
+          while (usedSlugs.has(slug)) slug = `${baseSlug}-${suffix++}`;
+          usedSlugs.add(slug);
+          built.push({
+            id: `custom:${id}:${slug}`,
+            name: checked.value.name,
+            group: checked.value.group,
+            alg: checked.value.alg,
+            facelets: checked.value.facelets,
+          });
+        });
+        if (!built.length) return { ok: false, error: { code: 'no-valid-cases' } };
+        const now = Date.now();
+        const setObj = {
+          id,
+          name,
+          description: normalizeCustomDescription(d.description),
+          enabled: existing ? existing.enabled !== false : true,
+          createdAt: existing && Number.isFinite(Number(existing.createdAt)) ? Number(existing.createdAt) : now,
+          updatedAt: now,
+          cases: built,
+        };
+        const next = deepClone(base);
+        if (!Array.isArray(next.customSets)) next.customSets = [];
+        const at = existing ? next.customSets.findIndex((item) => item.id === existing.id) : -1;
+        if (at >= 0) next.customSets[at] = setObj;
+        else next.customSets.push(setObj);
+        if (existing) {
+          const kept = new Set(built.map((item) => item.id));
+          const nextStats = next.stats || {};
+          const nextWrong = next.wrongPool || {};
+          (existing.cases || []).forEach((item) => {
+            if (!kept.has(item.id)) {
+              delete nextStats[item.id];
+              delete nextWrong[item.id];
+            }
+          });
+        }
+        return { ok: true, store: next, set: setObj, replaced: !!existing, skipped, total: built.length };
+      }
+
+      function removeCustomSet(store, setId) {
+        const next = deepClone(store);
+        const sets = Array.isArray(next.customSets) ? next.customSets : [];
+        const set = sets.find((item) => item.id === setId);
+        next.customSets = sets.filter((item) => item.id !== setId);
+        if (set) {
+          (set.cases || []).forEach((item) => {
+            if (next.stats) delete next.stats[item.id];
+            if (next.wrongPool) delete next.wrongPool[item.id];
+          });
+        }
+        return next;
+      }
+
+      function setCustomSetEnabled(store, setId, enabled) {
+        const sets = Array.isArray(store.customSets) ? store.customSets : [];
+        return Object.assign({}, store, {
+          customSets: sets.map((item) => (item.id === setId ? Object.assign({}, item, { enabled: !!enabled }) : item)),
+        });
+      }
+
+      function customSetSummaries(store, now) {
+        const at = now || Date.now();
+        return (store.customSets || []).map((set) => {
+          let learned = 0;
+          let mastered = 0;
+          let attempts = 0;
+          let correct = 0;
+          let due = 0;
+          let wrong = 0;
+          (set.cases || []).forEach((item) => {
+            const st = store.stats && store.stats[item.id];
+            if (!st) return;
+            attempts += st.attempts || 0;
+            correct += st.correct || 0;
+            if (st.bucket !== 'unseen') learned += 1;
+            if (st.bucket === 'mastered') mastered += 1;
+            if (st.bucket !== 'unseen' && caseMemory(store, item.id, at).due) due += 1;
+            if (store.wrongPool && store.wrongPool[item.id]) wrong += 1;
+          });
+          return {
+            id: set.id,
+            name: set.name,
+            description: set.description || '',
+            enabled: set.enabled !== false,
+            total: (set.cases || []).length,
+            learned,
+            mastered,
+            attempts,
+            correct,
+            accuracy: attempts ? Math.round((correct / attempts) * 100) : null,
+            due,
+            wrong,
+            groups: uniqueCustomGroups(set.cases || []),
+          };
+        });
       }
 
       // ---- XP ------------------------------------------------------------------
@@ -2044,7 +2877,7 @@ window.__ModuleLoader__.load({
 
       function groupStats(store, cases) {
         return GROUPS.map((g) => {
-          const groupCases = cases.filter((c) => c.group === g.key);
+          const groupCases = cases.filter((c) => !c.custom && c.group === g.key);
           let attempts = 0;
           let correct = 0;
           let learned = 0;
@@ -2244,11 +3077,20 @@ window.__ModuleLoader__.load({
         paletteKey,
         customPalette,
         parseAlg,
+        parseAlgStrict,
         invertTokens,
         simplifyTokens,
         simplifyAlgText,
         tokensToString,
         inverseAlg,
+        solvedFacelets,
+        applyFaceletMove,
+        applyAlgToFacelets,
+        customFaceletsForAlg,
+        isUniformFacelets,
+        facelet3dLayout,
+        faceletNetLayout,
+        faceletCaseView,
         scrambleFor,
         randomLseToken,
         uExponent,
@@ -2261,6 +3103,17 @@ window.__ModuleLoader__.load({
         isoCells,
         cube3dLayout,
         caseView,
+        CUSTOM_LIMITS,
+        isCaseEnabled,
+        collectCases,
+        parseCustomAlgList,
+        customAlgTemplate,
+        exportCustomSetJson,
+        sanitizeCustomSets,
+        importCustomSet,
+        removeCustomSet,
+        setCustomSetEnabled,
+        customSetSummaries,
         caseWeight,
         weightedPick,
         pickTrainCase,
@@ -2666,6 +3519,42 @@ window.__ModuleLoader__.load({
     .cmll-group-toggle.on{color:var(--dsw-alias-label-primary);background:var(--cmll-surface);border-color:var(--dsw-alias-border-l2);}
     .cmll-danger-zone{border-color:color-mix(in srgb,var(--cmll-bad) 40%,var(--dsw-alias-border-l1))!important;}
 
+    /* ---------- custom algorithm sets / import ---------- */
+    .cmll-custom-list{display:flex;flex-direction:column;gap:8px;margin-top:12px;}
+    .cmll-custom-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:11px 12px;border-radius:12px;
+      background:var(--cmll-fill-soft);border:1px solid var(--dsw-alias-border-l1);}
+    .cmll-custom-main{flex:1 1 240px;min-width:0;}
+    .cmll-custom-name{font-size:13px;font-weight:600;letter-spacing:-.01em;}
+    .cmll-custom-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+    .cmll-custom-actions .cmll-btn{padding:7px 11px;font-size:11.5px;}
+    .cmll-custom-empty{margin-top:12px;padding:16px;border:1px dashed var(--dsw-alias-border-l2);border-radius:12px;text-align:center;color:var(--dsw-alias-label-secondary);}
+    .cmll-custom-stats{display:flex;flex-direction:column;gap:0;margin-top:8px;}
+    .cmll-custom-stat-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--dsw-alias-border-l1);}
+    .cmll-custom-stat-row:last-child{border-bottom:0;}
+    .cmll-custom-stat-nums{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--dsw-alias-label-secondary);font-variant-numeric:tabular-nums;}
+    .cmll-modal.wide{max-width:680px;max-height:calc(100% - 24px);overflow:auto;}
+    .cmll-import-body{display:flex;flex-direction:column;gap:12px;margin-top:14px;}
+    .cmll-field{display:flex;flex-direction:column;gap:5px;min-width:0;}
+    .cmll-field label{font-size:11px;font-weight:600;color:var(--dsw-alias-label-secondary);}
+    .cmll-textarea{width:100%;min-height:150px;resize:vertical;padding:10px 11px;border-radius:10px;
+      border:1px solid var(--dsw-alias-border-l1);background:var(--cmll-fill-soft);color:var(--dsw-alias-label-primary);
+      font:11.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+    .cmll-textarea:focus{outline:none;border-color:var(--dsw-alias-brand-primary);box-shadow:0 0 0 3px color-mix(in srgb,var(--dsw-alias-brand-primary) 16%,transparent);}
+    .cmll-import-upload-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+    .cmll-import-preview{padding:11px 12px;border-radius:12px;background:var(--cmll-fill-soft);border:1px solid var(--dsw-alias-border-l1);}
+    .cmll-import-issues{margin-top:8px;padding:9px 11px;border-radius:10px;font-size:11px;line-height:1.6;max-height:118px;overflow:auto;}
+    .cmll-import-issues.bad{background:color-mix(in srgb,var(--cmll-bad) 9%,transparent);border:1px solid color-mix(in srgb,var(--cmll-bad) 28%,transparent);}
+    .cmll-import-issues.warn{background:color-mix(in srgb,var(--cmll-gold) 10%,transparent);border:1px solid color-mix(in srgb,var(--cmll-gold) 28%,transparent);}
+    .cmll-import-sample{margin-top:9px;display:flex;flex-direction:column;gap:4px;}
+    .cmll-import-row{display:flex;align-items:center;gap:8px;min-width:0;font-size:11px;}
+    .cmll-import-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:32%;}
+    .cmll-import-row code{flex:1;min-width:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dsw-alias-label-secondary);
+      white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .cmll-import-empty{margin-top:2px;padding:18px;border:1px dashed var(--dsw-alias-border-l2);border-radius:12px;text-align:center;
+      color:var(--dsw-alias-label-secondary);font-size:12px;}
+    .cmll-import-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:2px;}
+    .cmll-import-footer .cmll-btn{padding:8px 14px;}
+
     /* ---------- overlays / toasts / confetti ---------- */
     .cmll-overlay{position:absolute;inset:0;z-index:20;display:grid;place-items:center;padding:24px;
       background:color-mix(in srgb,var(--dsw-alias-bg-base) 68%,transparent);backdrop-filter:blur(16px);animation:cmll-fade .22s;}
@@ -2900,6 +3789,9 @@ window.__ModuleLoader__.load({
      */
     function CaseSvg(props) {
       const corner = props.corner;
+      const facelets = props.facelets;
+      const faceletKey = typeof facelets === 'string' ? facelets : (Array.isArray(facelets) ? facelets.join('') : '');
+      const hasFacelets = faceletKey.length === 54;
       const view = props.view || '3d';
       const palette = props.palette || 'anki';
       const auf = props.auf || 0;
@@ -2917,8 +3809,10 @@ window.__ModuleLoader__.load({
       const twistKey = corner && corner.twist ? corner.twist.join(',') : '';
       const paletteKey = CMLLCore.paletteKey(palette);
       const layout = React.useMemo(
-        () => CMLLCore.caseView(corner, view, palette, { yaw, pitch }),
-        [permKey, twistKey, view, paletteKey, yaw, pitch],
+        () => (hasFacelets
+          ? CMLLCore.faceletCaseView(faceletKey, view, palette, { yaw, pitch })
+          : CMLLCore.caseView(corner, view, palette, { yaw, pitch })),
+        [hasFacelets, faceletKey, permKey, twistKey, view, paletteKey, yaw, pitch],
       );
 
       React.useEffect(() => {
@@ -2962,7 +3856,7 @@ window.__ModuleLoader__.load({
       };
       const resetView = () => setOrbit(null);
 
-      if (!corner || !layout) return null;
+      if (!(hasFacelets || corner) || !layout) return null;
       const children = [];
       if (layout.kind === 'cube3d') {
         layout.baseFaces.forEach((face) => {
@@ -2979,6 +3873,21 @@ window.__ModuleLoader__.load({
             points: sticker.points,
             fill: sticker.fill,
             stroke: 'none',
+            strokeLinejoin: 'round',
+          }));
+        });
+      } else if (layout.kind === 'facelet-net') {
+        layout.cells.forEach((cell, index) => {
+          children.push(React.createElement('rect', {
+            key: `fc${index}`,
+            x: cell.x,
+            y: cell.y,
+            width: cell.w,
+            height: cell.h,
+            rx: cell.rx || 0,
+            fill: cell.fill,
+            stroke: CMLLCore.STICKER_STROKE,
+            strokeWidth: 2.2,
             strokeLinejoin: 'round',
           }));
         });
@@ -3246,7 +4155,7 @@ window.__ModuleLoader__.load({
         onMouseDown: (e) => { if (e.target === e.currentTarget && props.onClose) props.onClose(); },
         role: 'dialog',
         'aria-modal': 'true',
-      }, React.createElement('div', { className: 'cmll-modal' }, props.children));
+      }, React.createElement('div', { className: 'cmll-modal' + (props.className ? ` ${props.className}` : '') }, props.children));
     }
 
     function Switch(props) {
@@ -3326,7 +4235,7 @@ window.__ModuleLoader__.load({
 
     function CaseCue(props) {
       const { caseObj, showHints, t } = props;
-      if (showHints === false || !caseObj || !caseObj.name) return null;
+      if (showHints === false || !caseObj || !caseObj.name || caseObj.custom) return null;
       const key = `cue.${caseObj.name}`;
       const text = t(key);
       if (!text || text === key) return null;
@@ -3362,6 +4271,14 @@ window.__ModuleLoader__.load({
 
     function cornerOf(caseObj) {
       return { perm: caseObj.cornerPerm, twist: caseObj.cornerTwist };
+    }
+
+    function caseGroupLabel(caseObj) {
+      if (!caseObj) return '';
+      if (caseObj.custom) {
+        return caseObj.group && caseObj.group !== caseObj.setName ? `${caseObj.setName} · ${caseObj.group}` : caseObj.setName;
+      }
+      return caseObj.group;
     }
 
     function formatDueText(dueAt, t, now) {
@@ -3400,9 +4317,9 @@ window.__ModuleLoader__.load({
         onAction, actionLabel, actionIcon, actionPrimary,
       } = props;
       const settings = store.settings;
+      const customSets = store.customSets || [];
       const toggleGroup = (key) => {
         const has = settings.groups.indexOf(key) >= 0;
-        if (has && settings.groups.length <= 1) return;
         const next = has
           ? settings.groups.filter((g) => g !== key)
           : settings.groups.concat(key);
@@ -3426,7 +4343,7 @@ window.__ModuleLoader__.load({
           : (summary.total > 0 ? Chip({ icon: 'check', children: t('train.allUnlocked') }) : null),
       ] : [];
 
-      const hasCustomFilter = settings.groups.length < CMLLCore.GROUPS.length || settings.auf || mode !== 'exec';
+      const hasCustomFilter = settings.groups.length < CMLLCore.GROUPS.length || customSets.length > 0 || settings.auf || mode !== 'exec';
 
       return h('section', { className: 'cmll-card flat cmll-train-bar' },
         h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
@@ -3469,6 +4386,18 @@ window.__ModuleLoader__.load({
                 onClick: onToggleAuf,
               }, `AUF ${settings.auf ? 'ON' : 'OFF'}`),
               h('span', { className: 'cmll-small cmll-muted' }, schemeLabel(settings, t))),
+            customSets.length
+              ? h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
+                h('span', { className: 'cmll-kicker' }, t('train.customSets')),
+                h('div', { className: 'cmll-group-grid' },
+                  customSets.map((set) => h('button', {
+                    key: set.id,
+                    type: 'button',
+                    className: 'cmll-group-toggle' + (set.enabled !== false ? ' on' : ''),
+                    title: set.description || set.name,
+                    onClick: () => setStore((prev) => CMLLCore.setCustomSetEnabled(prev, set.id, set.enabled === false)),
+                  }, `${set.name} · ${set.cases.length}`))))
+              : null,
             h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
               h('span', { className: 'cmll-kicker' }, t('train.modeLabel')),
               h(Seg, {
@@ -3498,9 +4427,10 @@ window.__ModuleLoader__.load({
       const { store, casesById, question, t, mode, palette, view, onAnswer, onReveal, onNext, onGrade, recogMs } = props;
       const q = question;
       const caseObj = q ? casesById[q.caseId] : null;
+      const isCustom = !!(caseObj && caseObj.custom);
       const shade = React.useMemo(
-        () => (q ? CMLLCore.aufCorner(cornerOf(caseObj), q.auf || 0) : null),
-        [caseObj, q ? q.auf : 0],
+        () => (q && caseObj && !isCustom ? CMLLCore.aufCorner(cornerOf(caseObj), q.auf || 0) : null),
+        [caseObj, isCustom, q ? q.auf : 0],
       );
 
       if (!q || !caseObj) {
@@ -3515,7 +4445,14 @@ window.__ModuleLoader__.load({
       const badge = reasonBadgeInfo(q.reason, t);
       const caseBox = h('div', { className: 'cmll-case-box' + (q.revealed ? ' reveal' : '') },
         comboBadge,
-        h(CaseSvg, { corner: shade, view, palette, auf: q.auf, label: 'case' }));
+        h(CaseSvg, {
+          corner: shade,
+          facelets: isCustom ? caseObj.facelets : undefined,
+          view,
+          palette,
+          auf: isCustom ? 0 : q.auf,
+          label: isCustom ? caseObj.name : 'case',
+        }));
       const viewHint = view === '3d'
         ? h('div', { className: 'cmll-tiny cmll-muted cmll-center' }, t('view.dragHint'))
         : null;
@@ -3560,10 +4497,10 @@ window.__ModuleLoader__.load({
         const head = h('div', { className: 'cmll-answer-head' },
           Icon({ name: q.graded && !q.graded.correct ? 'close' : 'check', size: 18 }),
           h('span', { className: 'cmll-answer-name' }, caseObj.name),
-          h('span', { className: 'cmll-badge-soft' }, caseObj.group),
+          h('span', { className: 'cmll-badge-soft' }, caseGroupLabel(caseObj)),
           q.auf
             ? h('span', { className: 'cmll-answer-auf' }, `AUF ${CMLLCore.aufLabel(q.auf)}`)
-            : h('span', { className: 'cmll-badge-soft good' }, t('auf.none')),
+            : (isCustom ? null : h('span', { className: 'cmll-badge-soft good' }, t('auf.none'))),
           h('span', { className: 'cmll-grow' }),
           q.graded && q.graded.slow ? h('span', { className: 'cmll-badge-soft warn' }, t('q.slowBadge')) : null,
           q.graded
@@ -3596,10 +4533,10 @@ window.__ModuleLoader__.load({
           h(AlgMoves, { alg: caseObj.alg, auf: q.auf }),
           h(ScrambleHint, {
             scramble: q.scramble || CMLLCore.scrambleFor(caseObj, q.auf || 0),
-            label: t('scramble.title') + (store.settings.randomEdges ? ` · ${t('scramble.randomTag')}` : ''),
+            label: t('scramble.title') + (!isCustom && store.settings.randomEdges ? ` · ${t('scramble.randomTag')}` : ''),
             copyLabel: t('scramble.copy'),
           }),
-          store.settings.randomEdges
+          !isCustom && store.settings.randomEdges
             ? h('div', { className: 'cmll-tiny cmll-muted' }, t('scramble.scenarioHint'))
             : null,
           selfGradeRow,
@@ -3637,15 +4574,23 @@ window.__ModuleLoader__.load({
       const view = store.settings.view === '3d' ? '3d' : 'net';
       const palette = paletteOf(store);
       const stage = exec.stage;
+      const isCustom = !!(caseObj && caseObj.custom);
       const badge = reasonBadgeInfo(exec.reason, t);
       const nowTs = Date.now();
       const previews = stage === 'reveal' ? CMLLCore.previewGrades(store, exec.caseId, nowTs) : null;
-      const shade = exec.auf ? CMLLCore.aufCorner(cornerOf(caseObj), exec.auf) : cornerOf(caseObj);
+      const shade = isCustom ? null : (exec.auf ? CMLLCore.aufCorner(cornerOf(caseObj), exec.auf) : cornerOf(caseObj));
       const showHints = store.settings.showHints !== false;
 
       const visual = h('div', { className: 'cmll-case-box' + (stage === 'reveal' ? ' reveal' : '') },
         combo >= 2 ? h('div', { className: 'cmll-combo' }, Icon({ name: 'flame', size: 14 }), `x${combo}`) : null,
-        h(CaseSvg, { corner: shade, view, palette, auf: exec.auf, label: 'case' }));
+        h(CaseSvg, {
+          corner: shade,
+          facelets: isCustom ? caseObj.facelets : undefined,
+          view,
+          palette,
+          auf: isCustom ? 0 : exec.auf,
+          label: isCustom ? caseObj.name : 'case',
+        }));
 
       const visualCol = h('div', null,
         visual,
@@ -3712,7 +4657,7 @@ window.__ModuleLoader__.load({
               : null),
           h('div', { className: 'cmll-answer-head' },
             h('span', { className: 'cmll-answer-name' }, caseObj.name),
-            h(GroupBadge, { group: caseObj.group }))),
+            h(GroupBadge, { group: caseGroupLabel(caseObj) }))),
         h('div', { className: 'cmll-action-slot is-solve' },
           h('div', { className: 'cmll-scramble-head' },
             h('span', { className: 'cmll-slot-tag solve' }, t('train.solveSlotLabel')),
@@ -3788,9 +4733,8 @@ window.__ModuleLoader__.load({
       );
 
       const allPool = React.useMemo(() => {
-        const enabled = store.settings.groups || CMLLCore.GROUP_ORDER;
-        return cases.filter((c) => enabled.indexOf(c.group) >= 0);
-      }, [cases, store.settings.groups]);
+        return cases.filter((c) => CMLLCore.isCaseEnabled(store, c));
+      }, [cases, store.settings.groups, store.customSets]);
 
       const learnedPool = React.useMemo(() => allPool.filter((c) => {
         const status = store.stats[c.id];
@@ -3801,8 +4745,7 @@ window.__ModuleLoader__.load({
 
       const selectCaseFor = React.useCallback((targetStore, targetPoolMode, targetPickMode) => {
         const s = targetStore || latestStoreRef.current;
-        const enabled = s.settings.groups || CMLLCore.GROUP_ORDER;
-        const enabledAll = cases.filter((c) => enabled.indexOf(c.group) >= 0);
+        const enabledAll = cases.filter((c) => CMLLCore.isCaseEnabled(s, c));
         if (!enabledAll.length) return { caseId: null, reason: 'empty' };
 
         if (targetPoolMode === 'auto') {
@@ -3850,7 +4793,7 @@ window.__ModuleLoader__.load({
         if (!caseObj) return null;
         lastGroupRef.current = caseObj.group;
         const isNew = reason === 'new';
-        const auf = !isNew && s.settings.auf ? CMLLCore.randInt(4) : 0;
+        const auf = !isNew && s.settings.auf && !caseObj.custom ? CMLLCore.randInt(4) : 0;
         recentRef.current = [caseId].concat(recentRef.current.filter((id) => id !== caseId)).slice(0, 4);
         return {
           caseId,
@@ -3940,15 +4883,14 @@ window.__ModuleLoader__.load({
         }
         if ((exec.stage === 'front' || exec.stage === 'new') && exec.reason !== 'manual') {
           const c = casesById[exec.caseId];
-          const allowedGroups = store.settings.groups || CMLLCore.GROUP_ORDER;
-          const inGroup = c && allowedGroups.indexOf(c.group) >= 0;
+          const enabledNow = c && CMLLCore.isCaseEnabled(store, c);
           const st = store.stats[exec.caseId];
           const inLearned = !!(st && st.bucket !== 'unseen');
-          if (!inGroup || (poolMode === 'learned' && !inLearned)) {
+          if (!enabledNow || (poolMode === 'learned' && !inLearned)) {
             nextExec(latestStoreRef.current);
           }
         }
-      }, [mode, pool.length, poolMode, store.settings.groups, exec, queuedCase, casesById, nextExec]);
+      }, [mode, pool.length, poolMode, store.settings.groups, store.customSets, exec, queuedCase, casesById, nextExec]);
 
       const start = React.useCallback(() => {
         setStats({ asked: 0, correct: 0, recogSum: 0, bestCombo: 0 });
@@ -4307,6 +5249,7 @@ window.__ModuleLoader__.load({
 
     function CaseDetailModal(props) {
       const { caseObj, status, store, t, onClose, onPractice, onMarkKnown, onResetCase } = props;
+      const isCustom = !!caseObj.custom;
       const scramble = React.useMemo(
         () => CMLLCore.setupScramble(caseObj, 0, { randomEdges: store.settings.randomEdges !== false }).scramble,
         [caseObj.id, store.settings.randomEdges],
@@ -4333,20 +5276,26 @@ window.__ModuleLoader__.load({
       return h(Modal, { onClose },
         h('div', { className: 'cmll-row' },
           h('div', { className: 'cmll-grow' },
-            h('div', { className: 'cmll-kicker' }, `${caseObj.group} · ${t('stats.caseDetail')}`),
+            h('div', { className: 'cmll-kicker' }, `${caseGroupLabel(caseObj)} · ${t('stats.caseDetail')}`),
             h('h3', { className: 'cmll-h2', style: { fontSize: 22 } }, caseObj.name)),
           status && status.inWrongPool ? h('span', { className: 'cmll-badge-soft bad' }, t('stats.inWrongPool')) : null,
           status && !status.inWrongPool && status.due ? h('span', { className: 'cmll-badge-soft warn' }, t('stats.dueBadge')) : null,
           h(GroupBadge, { group: caseObj.group })),
         h('div', { style: { maxWidth: 230, margin: '8px auto 0' } },
-          h(CaseSvg, { corner: cornerOf(caseObj), view: store.settings.view === '3d' ? '3d' : 'net', palette: paletteOf(store), label: caseObj.name })),
+          h(CaseSvg, {
+            corner: isCustom ? null : cornerOf(caseObj),
+            facelets: isCustom ? caseObj.facelets : undefined,
+            view: store.settings.view === '3d' ? '3d' : 'net',
+            palette: paletteOf(store),
+            label: caseObj.name,
+          })),
         h(AlgMoves, { alg: caseObj.alg }),
         h('div', { style: { marginTop: 8 } },
           h(CaseCue, { caseObj, showHints: store.settings.showHints !== false, t })),
         h('div', { style: { marginTop: 8 } },
           h(ScrambleHint, {
             scramble,
-            label: t('scramble.setup') + (store.settings.randomEdges ? ` · ${t('scramble.randomTag')}` : ''),
+            label: t('scramble.setup') + (!isCustom && store.settings.randomEdges ? ` · ${t('scramble.randomTag')}` : ''),
             copyLabel: t('scramble.copy'),
           })),
         statPairs.length
@@ -4381,7 +5330,9 @@ window.__ModuleLoader__.load({
       const ov = React.useMemo(() => CMLLCore.overview(store, cases), [store, cases]);
       const summary = React.useMemo(() => CMLLCore.adaptiveQueueSummary(store, cases), [store, cases]);
       const groups = React.useMemo(() => CMLLCore.groupStats(store, cases), [store, cases]);
-      const grid = React.useMemo(() => CMLLCore.caseGrid(store, cases), [store, cases]);
+      const cmllCases = React.useMemo(() => cases.filter((c) => !c.custom), [cases]);
+      const grid = React.useMemo(() => CMLLCore.caseGrid(store, cmllCases), [store, cmllCases]);
+      const customSummaries = React.useMemo(() => CMLLCore.customSetSummaries(store), [store]);
       const activity = React.useMemo(() => CMLLCore.activitySeries(store, Date.now(), 14), [store]);
       const wrong = React.useMemo(() => CMLLCore.recentWrong(store, cases, 6), [store, cases]);
       const recent = React.useMemo(() => CMLLCore.recentAttempts(store, cases, 10), [store, cases]);
@@ -4556,6 +5507,30 @@ window.__ModuleLoader__.load({
               h('h3', { className: 'cmll-h2' }, t('stats.groupsTitle'))),
             h('span', { className: 'cmll-small cmll-muted' }, t('stats.groupsHint'))),
           h('div', { className: 'cmll-bars', style: { marginTop: 12 } }, groupBars)),
+        customSummaries.length
+          ? h('section', { className: 'cmll-card' },
+            h('div', { className: 'cmll-row wrap' },
+              h('div', { className: 'cmll-grow' },
+                h('div', { className: 'cmll-kicker' }, t('stats.customKicker')),
+                h('h3', { className: 'cmll-h2' }, t('stats.customTitle'))),
+              h('span', { className: 'cmll-small cmll-muted' }, t('stats.customHint'))),
+            h('div', { className: 'cmll-custom-stats' },
+              customSummaries.map((item) => h('div', { key: item.id, className: 'cmll-custom-stat-row' },
+                h('div', { className: 'cmll-grow', style: { minWidth: 0 } },
+                  h('div', { className: 'cmll-row', style: { gap: 8 } },
+                    h('b', { style: { fontSize: 12.5 } }, item.name),
+                    h('span', { className: 'cmll-badge-soft ' + (item.enabled ? 'good' : '') }, item.enabled ? t('custom.enabled') : t('custom.disabled')),
+                    item.groups.length
+                      ? h('span', { className: 'cmll-tiny cmll-muted' }, item.groups.slice(0, 4).join(' / ') + (item.groups.length > 4 ? ' …' : ''))
+                      : null),
+                  item.description
+                    ? h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 2 } }, item.description)
+                    : null),
+                h('div', { className: 'cmll-custom-stat-nums' },
+                  h('span', null, `${t('stats.learned')} ${item.learned}/${item.total}`),
+                  h('span', null, `${t('stats.dueReviews')} ${item.due}`),
+                  h('span', null, `${t('stats.accuracy')} ${item.accuracy == null ? '—' : item.accuracy + '%'}`))))))
+          : null,
         h('section', { className: 'cmll-card' },
           h('div', { className: 'cmll-row wrap' },
             h('div', { className: 'cmll-grow' },
@@ -4611,20 +5586,223 @@ window.__ModuleLoader__.load({
      * CMLL trainer — "设置" tab.
      */
 
+    function downloadTextFile(text, filename, mime) {
+      try {
+        const blob = new Blob([text], { type: mime || 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function customIssueText(err, t) {
+      const code = err && err.code ? err.code : 'unknown';
+      const key = 'custom.err.' + code;
+      let msg = t(key);
+      if (!msg || msg === key) msg = (err && (err.message || err.detail)) || code;
+      ['token', 'max', 'other', 'name', 'index', 'tokenIndex', 'detail'].forEach((field) => {
+        if (err && err[field] != null) msg = msg.split(`{${field}}`).join(String(err[field]));
+      });
+      let where = '';
+      if (err && err.line) where = t('custom.linePrefix').replace('{n}', String(err.line));
+      else if (err && err.index) where = t('custom.itemPrefix').replace('{n}', String(err.index));
+      return (where ? `${where} · ` : '') + msg;
+    }
+
+    function CustomImportModal(props) {
+      const { store, setStore, t, pushToast, onClose } = props;
+      const fileRef = React.useRef(null);
+      const [nameInput, setNameInput] = React.useState('');
+      const [text, setText] = React.useState('');
+      const [fileName, setFileName] = React.useState('');
+      // When a list carrying its own name is pasted, surface that name in the field
+      // (only while the field is empty; typing a custom name still overrides it).
+      React.useEffect(() => {
+        if (nameInput.trim()) return;
+        const probe = CMLLCore.parseCustomAlgList(text, { fileName });
+        if (probe.name) setNameInput(probe.name);
+      }, [text, fileName]);
+      const hasText = text.trim().length > 0;
+      const parsed = React.useMemo(
+        () => (hasText ? CMLLCore.parseCustomAlgList(text, { name: nameInput.trim(), fileName }) : null),
+        [hasText, text, nameInput, fileName],
+      );
+      const customSets = store.customSets || [];
+      const existing = parsed && parsed.name
+        ? customSets.find((set) => set.name.trim().toLowerCase() === parsed.name.trim().toLowerCase() || (parsed.id && set.id === parsed.id)) || null
+        : null;
+
+      const chooseFile = () => {
+        if (fileRef.current) fileRef.current.click();
+      };
+
+      const onFile = (event) => {
+        const file = event.target.files && event.target.files[0];
+        event.target.value = '';
+        if (!file) return;
+        let reader;
+        try {
+          reader = new FileReader();
+        } catch (e) {
+          if (pushToast) pushToast(t('custom.fileReadFailed'), 'bad');
+          return;
+        }
+        reader.onload = () => {
+          const content = String(reader.result || '');
+          setText(content);
+          setFileName(file.name || '');
+          if (!nameInput.trim()) {
+            const probe = CMLLCore.parseCustomAlgList(content, { fileName: file.name || '' });
+            if (probe.name) setNameInput(probe.name);
+          }
+        };
+        reader.onerror = () => {
+          if (pushToast) pushToast(t('custom.fileReadFailed'), 'bad');
+        };
+        reader.readAsText(file);
+      };
+
+      const downloadTemplate = () => {
+        if (!downloadTextFile(CMLLCore.customAlgTemplate(), 'alg-list-template.txt')) {
+          if (pushToast) pushToast(t('custom.templateFailed'), 'bad');
+        }
+      };
+
+      const doImport = () => {
+        if (!parsed || !parsed.ok) return;
+        const result = CMLLCore.importCustomSet(store, {
+          id: parsed.id,
+          name: parsed.name,
+          description: parsed.description,
+          cases: parsed.cases,
+        });
+        if (!result.ok) {
+          if (pushToast) pushToast(`${t('custom.importFailedToast')} ${customIssueText(result.error, t)}`, 'bad');
+          return;
+        }
+        setStore(result.store);
+        if (pushToast) {
+          const key = result.replaced ? 'custom.replacedToast' : 'custom.importedToast';
+          pushToast(t(key).replace('{name}', result.set.name).replace('{n}', String(result.total)), 'good', 'upload');
+        }
+        onClose();
+      };
+
+      const preview = parsed ? h('div', { className: 'cmll-import-preview' },
+        h('div', { className: 'cmll-row wrap', style: { gap: 8 } },
+          h('span', { className: 'cmll-badge-soft ' + (parsed.ok ? 'good' : 'bad') },
+            parsed.ok ? t('custom.previewReady').replace('{n}', String(parsed.validCount)) : t('custom.previewBlocked')),
+          h('span', { className: 'cmll-badge-soft' }, `${parsed.format.toUpperCase()} · ${parsed.validCount}/${parsed.validCount + parsed.invalidCount} ${t('custom.validUnit')}`),
+          parsed.name ? h('span', { className: 'cmll-badge-soft' }, parsed.name) : null,
+          parsed.groups.slice(0, 4).map((group) => h('span', { key: group, className: 'cmll-badge-soft' }, group)),
+          existing ? h('span', { className: 'cmll-badge-soft warn' }, t('custom.willReplace').replace('{name}', existing.name)) : null),
+        parsed.description ? h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 6 } }, parsed.description) : null,
+        parsed.errors.length
+          ? h('div', { className: 'cmll-import-issues bad' },
+            parsed.errors.slice(0, 8).map((err, index) => h('div', { key: index }, customIssueText(err, t))),
+            parsed.errors.length > 8 ? h('div', { className: 'cmll-tiny cmll-muted' }, t('custom.moreIssues').replace('{n}', String(parsed.errors.length - 8))) : null)
+          : null,
+        parsed.warnings.length
+          ? h('div', { className: 'cmll-import-issues warn' },
+            parsed.warnings.slice(0, 4).map((err, index) => h('div', { key: index }, customIssueText(err, t))),
+            parsed.warnings.length > 4 ? h('div', { className: 'cmll-tiny cmll-muted' }, t('custom.moreIssues').replace('{n}', String(parsed.warnings.length - 4))) : null)
+          : null,
+        parsed.cases.length
+          ? h('div', { className: 'cmll-import-sample' },
+            parsed.cases.slice(0, 4).map((item, index) => h('div', { key: index, className: 'cmll-import-row' },
+              h('span', { className: 'cmll-import-name' }, item.name),
+              h('code', null, item.alg),
+              item.group ? h('span', { className: 'cmll-badge-soft' }, item.group) : null)),
+            parsed.cases.length > 4
+              ? h('div', { className: 'cmll-tiny cmll-muted' }, t('custom.moreCases').replace('{n}', String(parsed.cases.length - 4)))
+              : null)
+          : null) : null;
+
+      const importLabel = parsed && parsed.ok
+        ? t(existing ? 'custom.replaceBtn' : 'custom.importBtn').replace('{n}', String(parsed.validCount))
+        : t('custom.importBtn').replace('{n}', '0');
+
+      return h(Modal, { onClose, className: 'wide' },
+        h('div', { className: 'cmll-row', style: { alignItems: 'flex-start', gap: 12 } },
+          h('div', { className: 'cmll-grow' },
+            h('div', { className: 'cmll-kicker' }, t('custom.modalKicker')),
+            h('h3', { className: 'cmll-h2' }, t('custom.modalTitle')),
+            h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 4 } }, t('custom.modalDesc'))),
+          h(Btn, { variant: 'icon', icon: 'close', onClick: onClose, 'aria-label': t('common.close') })),
+        h('div', { className: 'cmll-import-body' },
+          h('div', { className: 'cmll-field' },
+            h('label', null, t('custom.nameLabel')),
+            h('input', {
+              className: 'cmll-input',
+              value: nameInput,
+              placeholder: t('custom.namePlaceholder'),
+              onChange: (e) => setNameInput(e.target.value),
+            })),
+          h('div', { className: 'cmll-field' },
+            h('label', null, t('custom.fileLabel')),
+            h('div', { className: 'cmll-import-upload-row' },
+              h('input', {
+                ref: fileRef,
+                type: 'file',
+                accept: '.json,.txt,.csv,.tsv,application/json,text/plain,text/csv',
+                style: { display: 'none' },
+                onChange: onFile,
+              }),
+              h(Btn, { variant: 'soft', icon: 'upload', onClick: chooseFile }, t('custom.chooseFile')),
+              h(Btn, { variant: 'ghost', icon: 'download', onClick: downloadTemplate }, t('custom.templateBtn')),
+              fileName ? h('span', { className: 'cmll-tiny cmll-muted', title: fileName, style: { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: 220 } }, fileName) : null)),
+          h('div', { className: 'cmll-field' },
+            h('label', null, t('custom.textLabel')),
+            h('textarea', {
+              className: 'cmll-textarea',
+              rows: 8,
+              spellCheck: false,
+              value: text,
+              placeholder: t('custom.placeholder'),
+              onChange: (e) => { setText(e.target.value); setFileName(''); },
+            })),
+          preview || h('div', { className: 'cmll-import-empty' }, t('custom.emptyHint')),
+          h('div', { className: 'cmll-import-footer' },
+            h('span', { className: 'cmll-tiny cmll-muted' }, t('custom.keepLocalHint')),
+            h('div', { className: 'cmll-row', style: { gap: 8 } },
+              h(Btn, { variant: 'ghost', onClick: onClose }, t('common.cancel')),
+              h(Btn, { variant: 'primary', icon: 'upload', disabled: !(parsed && parsed.ok), onClick: doImport }, importLabel)))));
+    }
+
     function SettingsTab(props) {
-      const { store, setStore, cases, t, onExport, onImportFile, onReset, algsetVersion, storageBytes } = props;
+      const { store, setStore, cases, t, onExport, onImportFile, onReset, algsetVersion, storageBytes, pushToast } = props;
       const settings = store.settings;
       const fileRef = React.useRef(null);
       const [confirm, setConfirm] = React.useState(null);
+      const [customImportOpen, setCustomImportOpen] = React.useState(false);
+      const [customDelete, setCustomDelete] = React.useState(null);
       const patch = (patchObj) => setStore((prev) => Object.assign({}, prev, {
         settings: Object.assign({}, prev.settings, patchObj),
       }));
 
       const toggleGroup = (key) => {
         const has = settings.groups.indexOf(key) >= 0;
-        if (has && settings.groups.length <= 1) return;
         const next = has ? settings.groups.filter((g) => g !== key) : settings.groups.concat(key);
         patch({ groups: next });
+      };
+
+      const customSets = store.customSets || [];
+      const customSummaries = CMLLCore.customSetSummaries(store);
+      const exportCustomSet = (setObj) => {
+        const ok = downloadTextFile(
+          CMLLCore.exportCustomSetJson(setObj),
+          `${String(setObj.name || 'algset').replace(/[\\/:*?"<>|]+/g, '-')}.json`,
+          'application/json;charset=utf-8',
+        );
+        if (pushToast) pushToast(ok ? t('custom.exportedToast').replace('{name}', setObj.name) : t('toast.exportFailed'), ok ? 'good' : 'bad', 'download');
       };
 
       const previewCase = cases.find((c) => c.id === 'CMLL-S1') || cases[0];
@@ -4753,6 +5931,47 @@ window.__ModuleLoader__.load({
               h('div', { style: { marginTop: 6 } }, t('settings.customHint'))))),
 
         h('section', { className: 'cmll-card' },
+          h('div', { className: 'cmll-row wrap' },
+            h('div', { className: 'cmll-grow' },
+              h('div', { className: 'cmll-kicker' }, t('custom.kicker')),
+              h('h3', { className: 'cmll-h2' }, t('custom.title'))),
+            h('div', { className: 'cmll-row', style: { gap: 8, flexWrap: 'wrap' } },
+              h(Btn, {
+                variant: 'ghost',
+                icon: 'download',
+                onClick: () => {
+                  const ok = downloadTextFile(CMLLCore.customAlgTemplate(), 'alg-list-template.txt');
+                  if (pushToast) pushToast(ok ? t('custom.templateDownloadedToast') : t('custom.templateFailed'), ok ? 'good' : 'bad', 'download');
+                },
+              }, t('custom.templateBtn')),
+              h(Btn, { variant: 'primary', icon: 'upload', onClick: () => setCustomImportOpen(true) }, t('custom.importOpen')))),
+          h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 5, lineHeight: 1.7 } }, t('custom.intro')),
+          customSummaries.length
+            ? h('div', { className: 'cmll-custom-list' },
+              customSummaries.map((item) => {
+                const rawSet = customSets.find((set) => set.id === item.id) || item;
+                return h('div', { key: item.id, className: 'cmll-custom-row' },
+                  h('div', { className: 'cmll-custom-main' },
+                    h('div', { className: 'cmll-row wrap', style: { gap: 6 } },
+                      h('b', { className: 'cmll-custom-name' }, item.name),
+                      h('span', { className: 'cmll-badge-soft' }, `${item.total} ${t('custom.casesUnit')}`),
+                      h('span', { className: 'cmll-badge-soft ' + (item.enabled ? 'good' : '') }, item.enabled ? t('custom.enabled') : t('custom.disabled')),
+                      item.groups.slice(0, 3).map((group) => h('span', { key: group, className: 'cmll-badge-soft' }, group)),
+                      item.groups.length > 3 ? h('span', { className: 'cmll-tiny cmll-muted' }, `+${item.groups.length - 3}`) : null),
+                    item.description ? h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 3 } }, item.description) : null,
+                    h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 4 } },
+                      `${t('custom.progress')} ${item.learned}/${item.total} · ${t('custom.due')} ${item.due}${item.accuracy != null ? ` · ${t('stats.accuracy')} ${item.accuracy}%` : ''}`)),
+                  h('div', { className: 'cmll-custom-actions' },
+                    Switch({ checked: item.enabled, onChange: (value) => setStore((prev) => CMLLCore.setCustomSetEnabled(prev, item.id, value)), label: item.name }),
+                    h(Btn, { variant: 'ghost', icon: 'download', onClick: () => exportCustomSet(rawSet) }, t('custom.exportBtn')),
+                    h(Btn, { variant: 'ghost', icon: 'close', onClick: () => setCustomDelete(rawSet) }, t('custom.deleteBtn'))));
+              }))
+            : h('div', { className: 'cmll-custom-empty' },
+              h('div', { className: 'cmll-small', style: { fontWeight: 600 } }, t('custom.emptyTitle')),
+              h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 3 } }, t('custom.emptyDesc'))),
+          h('div', { className: 'cmll-tiny cmll-muted', style: { marginTop: 9, lineHeight: 1.7 } }, t('custom.priorityHint'))),
+
+        h('section', { className: 'cmll-card' },
           h('h3', { className: 'cmll-h2', style: { marginBottom: 4 } }, t('settings.dataTitle')),
           h('div', { className: 'cmll-set-row' },
             h('div', { className: 'cmll-set-copy' },
@@ -4802,6 +6021,34 @@ window.__ModuleLoader__.load({
             h('div', { className: 'cmll-row', style: { justifyContent: 'flex-end', marginTop: 14 } },
               h(Btn, { variant: 'ghost', onClick: () => setConfirm(null) }, t('common.cancel')),
               h(Btn, { variant: 'bad', onClick: () => { setConfirm(null); onReset(); } }, t('settings.resetConfirm'))))
+          : null,
+
+        customDelete
+          ? h(Modal, { onClose: () => setCustomDelete(null) },
+            h('h3', { className: 'cmll-h2' }, t('custom.deleteTitle')),
+            h('p', { className: 'cmll-small cmll-muted' }, t('custom.deleteBody').replace('{name}', customDelete.name)),
+            h('div', { className: 'cmll-row', style: { justifyContent: 'flex-end', marginTop: 14 } },
+              h(Btn, { variant: 'ghost', onClick: () => setCustomDelete(null) }, t('common.cancel')),
+              h(Btn, {
+                variant: 'bad',
+                onClick: () => {
+                  const removedName = customDelete.name;
+                  const next = CMLLCore.removeCustomSet(store, customDelete.id);
+                  setStore(next);
+                  setCustomDelete(null);
+                  if (pushToast) pushToast(t('custom.deletedToast').replace('{name}', removedName), 'good', 'refresh');
+                },
+              }, t('custom.deleteConfirm'))))
+          : null,
+
+        customImportOpen
+          ? h(CustomImportModal, {
+            store,
+            setStore,
+            t,
+            pushToast,
+            onClose: () => setCustomImportOpen(false),
+          })
           : null);
     }
 
@@ -4855,9 +6102,9 @@ window.__ModuleLoader__.load({
     function Page(props) {
       const { ctx, t } = props;
       void ctx;
-      const cases = CASES;
-      const casesById = CASE_BY_ID;
       const [store, setStore] = React.useState(() => CMLLCore.loadStore());
+      const cases = React.useMemo(() => CMLLCore.collectCases(store, CASES), [store.customSets]);
+      const casesById = React.useMemo(() => Object.fromEntries(cases.map((item) => [item.id, item])), [cases]);
       const [tab, setTab] = React.useState('train');
       const [queuedCase, setQueuedCase] = React.useState(null);
       const [toasts, setToasts] = React.useState([]);
@@ -4974,12 +6221,13 @@ window.__ModuleLoader__.load({
       const onReset = React.useCallback(() => {
         const fresh = CMLLCore.emptyStore();
         fresh.settings = Object.assign({}, fresh.settings, { palette: store.settings.palette, topColor: store.settings.topColor, frontColor: store.settings.frontColor });
+        fresh.customSets = Array.isArray(store.customSets) ? store.customSets : [];
         setStore(fresh);
         trainSessionRef.current = null;
         CMLLCore.clearActive();
         setTab('train');
         pushToast(t('toast.reset'), 'good', 'refresh');
-      }, [store.settings.palette, store.settings.topColor, store.settings.frontColor, pushToast, t]);
+      }, [store.settings.palette, store.settings.topColor, store.settings.frontColor, store.customSets, pushToast, t]);
 
       const ov = React.useMemo(() => CMLLCore.overview(store, cases), [store, cases]);
       const storageBytes = React.useMemo(() => {

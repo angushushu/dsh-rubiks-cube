@@ -46,9 +46,9 @@ function PanelIcon(props) {
 function Page(props) {
   const { ctx, t } = props;
   void ctx;
-  const cases = CASES;
-  const casesById = CASE_BY_ID;
   const [store, setStore] = React.useState(() => CMLLCore.loadStore());
+  const cases = React.useMemo(() => CMLLCore.collectCases(store, CASES), [store.customSets]);
+  const casesById = React.useMemo(() => Object.fromEntries(cases.map((item) => [item.id, item])), [cases]);
   const [tab, setTab] = React.useState('train');
   const [queuedCase, setQueuedCase] = React.useState(null);
   const [toasts, setToasts] = React.useState([]);
@@ -165,12 +165,13 @@ function Page(props) {
   const onReset = React.useCallback(() => {
     const fresh = CMLLCore.emptyStore();
     fresh.settings = Object.assign({}, fresh.settings, { palette: store.settings.palette, topColor: store.settings.topColor, frontColor: store.settings.frontColor });
+    fresh.customSets = Array.isArray(store.customSets) ? store.customSets : [];
     setStore(fresh);
     trainSessionRef.current = null;
     CMLLCore.clearActive();
     setTab('train');
     pushToast(t('toast.reset'), 'good', 'refresh');
-  }, [store.settings.palette, store.settings.topColor, store.settings.frontColor, pushToast, t]);
+  }, [store.settings.palette, store.settings.topColor, store.settings.frontColor, store.customSets, pushToast, t]);
 
   const ov = React.useMemo(() => CMLLCore.overview(store, cases), [store, cases]);
   const storageBytes = React.useMemo(() => {

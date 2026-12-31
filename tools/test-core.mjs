@@ -645,6 +645,279 @@ check('adaptive scheduler auto-introduces new cases, respects cap, and prioritis
 });
 
 // ---------------------------------------------------------------------------
+console.log('custom algorithm sets');
+
+check('facelet simulator: orders, inverse round trips, strict parsing and layouts', () => {
+  const solved = Core.solvedFacelets();
+  eq(solved.length, 54, '54 stickers');
+  eq(solved.slice(0, 9), 'UUUUUUUUU', 'U face solved');
+  eq(solved.slice(45), 'BBBBBBBBB', 'B face solved');
+  const apply = (alg) => Core.applyAlgToFacelets(solved, alg);
+  eq(apply("R R'"), solved, "R R' identity");
+  eq(apply('U U U U'), solved, 'U^4 identity');
+  eq(apply('M M M M'), solved, 'M^4 identity');
+  eq(apply('x x x x'), solved, 'x^4 identity');
+  eq(apply(Array(6).fill("R U R' U'").join(' ')), solved, 'sexy move order 6');
+  ["R U R' U'", "r U r' U'", "M' U M U'", "Rw Uw' F2 D' L B2", "F R U R' U' F'"].forEach((alg) => {
+    const facelets = Core.customFaceletsForAlg(alg);
+    ok(typeof facelets === 'string' && facelets.length === 54, 'case facelets: ' + alg);
+    ok(!Core.isUniformFacelets(facelets), 'non-trivial case: ' + alg);
+    eq(Core.applyAlgToFacelets(facelets, alg), solved, 'alg solves inverse case: ' + alg);
+    const parsed = Core.parseAlgStrict(alg);
+    ok(parsed.ok, 'strict parse: ' + alg);
+    ok(parsed.tokens.length > 0, 'tokens: ' + alg);
+  });
+  const rw = Core.parseAlgStrict("Rw2 U2' y'");
+  ok(rw.ok, 'wide + double-prime + rotation accepted');
+  eq(rw.alg, "r2 U2 y'", 'wide normalized to lowercase');
+  eq(Core.parseAlgStrict('').error.code, 'empty-alg', 'empty alg rejected');
+  const bad = Core.parseAlgStrict('R Q');
+  eq(bad.ok, false, 'bad token rejected');
+  eq(bad.error.code, 'invalid-token', 'bad token code');
+  eq(bad.error.token, 'Q', 'bad token value');
+  eq(bad.error.tokenIndex, 1, 'bad token position');
+  eq(Core.parseAlgStrict('R3').ok, false, 'R3 rejected');
+  eq(Core.parseAlgStrict('Rw2').tokens[0].base, 'r', 'Rw parsed as r');
+  eq(Core.parseAlgStrict('Rw2').alg, 'r2', 'Rw2 normalized to r2');
+  ok(Core.isUniformFacelets(Core.customFaceletsForAlg('x')), 'whole-cube rotation is trivial');
+  ok(Core.isUniformFacelets(Core.customFaceletsForAlg("R R'")), 'cancelling alg is trivial');
+  ok(Core.isUniformFacelets(Core.customFaceletsForAlg('x y z')), 'rotation combo is trivial');
+  eq(Core.customFaceletsForAlg('R Q'), null, 'invalid alg gives no facelets');
+
+  const facelets = Core.customFaceletsForAlg("R U R' U'");
+  const d3 = Core.faceletCaseView(facelets, '3d', 'anki', { yaw: -0.55, pitch: 0.5 });
+  eq(d3.kind, 'cube3d', 'facelet 3d layout kind');
+  eq(d3.stickers.length, 27, '27 visible stickers in 3D');
+  eq(d3.baseFaces.length, 3, '3 base faces in 3D');
+  const net = Core.faceletCaseView(facelets, 'net', 'anki', {});
+  eq(net.kind, 'facelet-net', 'facelet net layout kind');
+  eq(net.cells.length, 54, '54 net cells');
+  ok(net.cells.every((cell) => typeof cell.fill === 'string' && cell.fill.indexOf('rgb') === 0 || cell.fill.indexOf('#') === 0), 'every net cell has a colour');
+});
+
+check('custom list parser: text + JSON formats, validation, errors and template', () => {
+  const text = [
+    '# name: CFOP OLL',
+    '# description: test set',
+    "OLL 21 | R U2 R' U' R U R' U' R U' R' | OLL",
+    "OLL 22\tF R U R' U' F'",
+    "PLL 1: R U R' F' R U R' U' R' F R2 U' R'",
+    'bad | R Q | OLL',
+    "OLL 21 | R U R' U' | OLL",
+    'not a valid row',
+  ].join('\n');
+  const res = Core.parseCustomAlgList(text, {});
+  eq(res.ok, true, 'text result ok');
+  eq(res.format, 'text', 'text format');
+  eq(res.name, 'CFOP OLL', 'directive name');
+  eq(res.description, 'test set', 'directive description');
+  eq(res.validCount, 3, '3 valid cases');
+  eq(res.cases.map((c) => c.name), ['OLL 21', 'OLL 22', 'PLL 1'], 'case order');
+  eq(res.cases[0].group, 'OLL', 'explicit group');
+  eq(res.cases[1].group, 'CFOP OLL', 'default group falls back to set name');
+  eq(res.cases[2].group, 'CFOP OLL', 'default group for colon row');
+  eq(res.cases[0].alg, "R U2 R' U' R U R' U' R U' R'", 'alg normalized');
+  ok(res.errors.some((e) => e.line === 6 && e.code === 'invalid-token' && e.token === 'Q'), 'bad token reported with line');
+  ok(res.errors.some((e) => e.line === 7 && e.code === 'duplicate-name'), 'duplicate name reported');
+  ok(res.errors.some((e) => e.line === 8 && e.code === 'bad-line'), 'bad line reported');
+  eq(res.invalidCount, 3, 'error count');
+  eq(res.errors[0].fatal, undefined, 'row errors are not fatal');
+
+  const zh = Core.parseCustomAlgList('# 名称：中文集\n# 描述：说明\n# 分组：OLL\nA | R U\nB | F R', {});
+  eq(zh.ok, true, 'Chinese directives ok');
+  eq(zh.name, '中文集', 'Chinese directive name');
+  eq(zh.description, '说明', 'Chinese directive description');
+  eq(zh.cases[0].group, 'OLL', 'Chinese directive group');
+  eq(zh.cases[1].group, 'OLL', 'Chinese directive default group');
+
+  const override = Core.parseCustomAlgList('# name: Original\nA | R U', { name: 'Override' });
+  eq(override.name, 'Override', 'explicit name overrides content');
+  eq(override.cases[0].group, 'Override', 'override name is default group');
+  const byFile = Core.parseCustomAlgList('A | R U', { fileName: 'my-algs.txt' });
+  eq(byFile.ok, true, 'filename fallback ok');
+  eq(byFile.name, 'my-algs', 'filename fallback name');
+  eq(byFile.cases[0].group, 'my-algs', 'filename fallback group');
+  const noName = Core.parseCustomAlgList('A | R U', {});
+  eq(noName.ok, false, 'missing name blocked');
+  ok(noName.fatal, 'missing name is fatal');
+  ok(noName.errors.some((e) => e.code === 'missing-set-name'), 'missing-set-name reported');
+  eq(Core.parseCustomAlgList('   ', {}).errors[0].code, 'empty-input', 'empty input error');
+  eq(Core.parseCustomAlgList('# name: Only comments\n# description: none', {}).errors[0].code, 'no-cases', 'no-cases reported');
+  const trivial = Core.parseCustomAlgList("# name: Triv\nX | R R'", {});
+  eq(trivial.ok, false, 'trivial alg blocked');
+  ok(trivial.errors.some((e) => e.code === 'trivial-alg'), 'trivial-alg error');
+  const dupAlg = Core.parseCustomAlgList('# name: D\nA | R U\nB | R U', {});
+  eq(dupAlg.ok, true, 'duplicate alg is only a warning');
+  ok(dupAlg.warnings.some((w) => w.code === 'duplicate-alg' && w.other === 'A'), 'duplicate-alg warning');
+
+  const json = JSON.stringify({
+    name: 'My PLL',
+    description: 'json set',
+    cases: [
+      { name: 'Aa', alg: "R U R' F' R U R' U' R' F R2 U' R'", group: 'PLL' },
+      ['Ab', "F R U R' U' F'"],
+      { title: 'T', formula: "R U2 R' U' R U' R'", category: 'OLL' },
+      { name: 'Bad', algorithm: 'R Q' },
+      { name: 'Aa', alg: 'R U' },
+    ],
+  });
+  const jr = Core.parseCustomAlgList(json, {});
+  eq(jr.ok, true, 'JSON result ok');
+  eq(jr.format, 'json', 'JSON format');
+  eq(jr.name, 'My PLL', 'JSON name');
+  eq(jr.description, 'json set', 'JSON description');
+  eq(jr.validCount, 3, 'JSON valid count');
+  eq(jr.cases.map((c) => c.name), ['Aa', 'Ab', 'T'], 'JSON names and aliases');
+  eq(jr.cases[0].group, 'PLL', 'JSON explicit group');
+  eq(jr.cases[1].group, 'My PLL', 'JSON default group');
+  eq(jr.cases[2].group, 'OLL', 'JSON category alias');
+  ok(jr.errors.some((e) => e.index === 4 && e.code === 'invalid-token'), 'JSON bad alg index');
+  ok(jr.errors.some((e) => e.index === 5 && e.code === 'duplicate-name'), 'JSON duplicate name index');
+
+  eq(Core.parseCustomAlgList('{ bad', {}).errors[0].code, 'bad-json', 'bad JSON error');
+  eq(Core.parseCustomAlgList('{"name":"x"}', {}).errors[0].code, 'missing-cases', 'missing cases error');
+  const arr = Core.parseCustomAlgList(JSON.stringify([{ name: 'X', alg: 'R U' }]), { fileName: 'arr.json' });
+  eq(arr.ok, true, 'top-level array accepted');
+  eq(arr.name, 'arr', 'array fallback name from filename');
+
+  const tpl = Core.parseCustomAlgList(Core.customAlgTemplate(), {});
+  eq(tpl.ok, true, 'template parses');
+  eq(tpl.name, '我的公式集', 'template set name');
+  eq(tpl.validCount, 2, 'template has 2 cases');
+});
+
+check('custom sets: import, priority, exact scramble, persistence, replace and remove', () => {
+  const parsed = Core.parseCustomAlgList([
+    '# name: OLL Set',
+    "OLL 21 | R U2 R' U' R U R' U' R U' R' | OLL",
+    "OLL 22 | F R U R' U' F' | OLL",
+    "PLL 1 | R U R' F' R U R' U' R' F R2 U' R' | PLL",
+  ].join('\n'), {});
+  const store0 = Core.emptyStore();
+  const res = Core.importCustomSet(store0, parsed);
+  ok(res.ok, 'import ok');
+  eq(res.replaced, false, 'new set');
+  eq(res.total, 3, 'imported 3');
+  eq(res.set.id, 'oll-set', 'slugged set id');
+  eq(res.set.cases.length, 3, 'stored cases');
+  ok(res.set.cases.every((c) => c.id.indexOf('custom:oll-set:') === 0 && c.facelets.length === 54), 'case ids and facelets');
+  eq(res.store.customSets.length, 1, 'store has custom set');
+  eq(store0.customSets.length, 0, 'import does not mutate input store');
+
+  const all = Core.collectCases(res.store, CASES);
+  eq(all.length, 45, '42 built-in + 3 custom');
+  eq(all.filter((c) => c.custom).length, 3, 'custom case count');
+  const first = all.find((c) => c.id === res.set.cases[0].id);
+  const second = all.find((c) => c.id === res.set.cases[1].id);
+  ok(Core.isCaseEnabled(res.store, first), 'custom case enabled by default');
+
+  const sum = Core.adaptiveQueueSummary(res.store, all, 1000);
+  eq(sum.total, 45, 'summary counts custom cases');
+  eq(sum.nextLearnId, first.id, 'custom set queued before built-in curriculum');
+  eq(sum.unseen, 45, 'all unseen');
+  const pick = Core.pickAdaptiveCase(res.store, all, { now: 1000, recent: [], rng: Core.seededRng(1) });
+  eq(pick.caseId, first.id, 'adaptive picker prioritises custom new case');
+  eq(pick.reason, 'new', 'reason new');
+  const q = Core.makeQuestion(res.store, all, { caseId: first.id, choices: true, optionCount: 4, aufEnabled: true, rng: Core.seededRng(2) });
+  eq(q.auf, 0, 'custom question ignores random AUF');
+  eq(q.options.length, 4, '4 options');
+  eq(q.options[q.correctIndex], first.id, 'correct option present');
+  const sc = Core.setupScramble(first, 3, { randomEdges: true });
+  eq(sc.auf, 0, 'custom scramble ignores AUF');
+  eq(sc.randomEdges, false, 'custom scramble has no random edges');
+  eq(sc.scramble, Core.inverseAlg(first.alg), 'custom scramble is exact inverse alg');
+  const human = Core.setupScramble(CASE_BY_ID['CMLL-S1'], 2, { randomEdges: false });
+  eq(human.auf, 2, 'built-in AUF unchanged');
+  eq(human.randomEdges, false, 'built-in fixed setup unchanged');
+
+  // A custom group named "T" must not inflate built-in T statistics.
+  const collide = Core.parseCustomAlgList('# name: Collide\nX | R U | T', {});
+  const withCollide = Core.importCustomSet(res.store, collide).store;
+  const tStats = Core.groupStats(withCollide, Core.collectCases(withCollide, CASES)).find((g) => g.key === 'T');
+  eq(tStats.total, 6, 'built-in group stats ignore custom cases');
+
+  let toggled = Core.setCustomSetEnabled(res.store, 'oll-set', false);
+  eq(Core.isCaseEnabled(toggled, first), false, 'disabled custom case excluded');
+  eq(Core.adaptiveQueueSummary(toggled, all, 1000).total, 42, 'disabled set leaves only built-in cases');
+  toggled = Core.setCustomSetEnabled(toggled, 'oll-set', true);
+  eq(Core.isCaseEnabled(toggled, first), true, 're-enabled custom case included');
+
+  // Attempts on custom cases use the same FSRS / wrong-pool machinery.
+  let tried = Core.recordAttempt(toggled, { caseId: first.id, grade: 'good', usedHint: true, recogMs: null, activeMs: 5000, mode: 'exec', now: 2000 });
+  tried = Core.recordAttempt(tried, { caseId: first.id, grade: 'wrong', usedHint: false, recogMs: 1200, activeMs: 5000, mode: 'train', now: 3000 });
+  tried = Core.recordAttempt(tried, { caseId: second.id, grade: 'good', usedHint: true, recogMs: null, activeMs: 5000, mode: 'exec', now: 4000 });
+  let summary = Core.customSetSummaries(tried)[0];
+  eq(summary.total, 3, 'summary total');
+  eq(summary.learned, 2, 'summary learned');
+  eq(summary.attempts, 3, 'summary attempts');
+  eq(summary.accuracy, 67, 'summary accuracy');
+  eq(summary.wrong, 1, 'summary wrong pool count');
+  ok(summary.due >= 1, 'summary due count');
+
+  // Re-import by the same name: deterministic ids keep progress; dropped cases are cleaned.
+  const keptBefore = tried.customSets[0];
+  let disabled = Core.setCustomSetEnabled(tried, 'oll-set', false);
+  const parsed2 = Core.parseCustomAlgList([
+    '# name: OLL Set',
+    '# description: updated',
+    "OLL 21 | R U2 R' U' R U R' U' R U' R' | OLL",
+    "PLL 1 | R U R' F' R U R' U' R' F R2 U' R' | PLL",
+    "NEW | R U R' U' | NEW",
+  ].join('\n'), {});
+  const imp2 = Core.importCustomSet(disabled, parsed2);
+  ok(imp2.ok, 're-import ok');
+  eq(imp2.replaced, true, 'replaced existing set');
+  eq(imp2.set.id, 'oll-set', 'set id stable');
+  eq(imp2.set.description, 'updated', 'description updated');
+  eq(imp2.set.enabled, false, 'disabled state preserved on replace');
+  eq(imp2.set.createdAt, keptBefore.createdAt, 'createdAt preserved on replace');
+  eq(imp2.set.cases.length, 3, 'new case count');
+  ok(imp2.store.stats[first.id], 'kept case stats survive re-import');
+  eq(imp2.store.stats[second.id], undefined, 'removed case stats cleaned up');
+  eq(imp2.store.wrongPool[first.id] && imp2.store.wrongPool[first.id].count, 1, 'wrong pool survives kept case');
+  eq(imp2.store.customSets.length, 1, 'still one custom set');
+  eq(disabled.customSets[0].enabled, false, 'setCustomSetEnabled does not mutate source');
+
+  // Export format round-trips through the importer.
+  const exported = JSON.parse(Core.exportCustomSetJson(imp2.set));
+  eq(exported.name, 'OLL Set', 'export name');
+  eq(exported.cases.length, 3, 'export case count');
+  ok(!('facelets' in exported.cases[0]), 'export omits internal facelets');
+  const reparsed = Core.parseCustomAlgList(JSON.stringify(exported), {});
+  ok(reparsed.ok && reparsed.validCount === 3, 'exported JSON parses again');
+
+  // Backup round trip keeps custom sets; older backups without customSets still load.
+  const backup = Core.exportStoreData(imp2.store);
+  const restored = Core.importStoreData(backup);
+  ok(restored.ok, 'backup restores');
+  eq(restored.store.customSets.length, 1, 'restored custom set');
+  eq(restored.store.customSets[0].cases.length, 3, 'restored cases');
+  eq(restored.store.customSets[0].cases[0].facelets.length, 54, 'restored facelets');
+  const legacy = JSON.parse(backup);
+  delete legacy.data.customSets;
+  legacy.data.settings.groups = [];
+  const migrated = Core.sanitizeStore(legacy.data);
+  eq(migrated.customSets, [], 'legacy store gets empty customSets');
+  eq(migrated.settings.groups, [], 'empty built-in group list is preserved');
+
+  const repaired = Core.sanitizeCustomSets([{ id: 'my-set', name: 'Repaired', cases: [{ id: 'custom:my-set:x', name: 'X', alg: 'R U' }] }]);
+  eq(repaired.length, 1, 'sanitize custom sets');
+  eq(repaired[0].id, 'my-set', 'sanitized set id');
+  eq(repaired[0].cases[0].id, 'custom:my-set:x', 'sanitized case id');
+  eq(repaired[0].cases[0].facelets.length, 54, 'sanitize recomputes facelets');
+
+  // Removing a set clears its stats but not built-in progress or the source store.
+  let withProgress = Core.recordAttempt(imp2.store, { caseId: first.id, grade: 'wrong', usedHint: false, recogMs: 900, activeMs: 5000, mode: 'train', now: 5000 });
+  withProgress = Core.recordAttempt(withProgress, { caseId: 'CMLL-S1', grade: 'wrong', usedHint: false, recogMs: 900, activeMs: 5000, mode: 'train', now: 5000 });
+  const stopped = Core.removeCustomSet(withProgress, 'oll-set');
+  eq(stopped.customSets.length, 0, 'set removed');
+  eq(stopped.stats[first.id], undefined, 'custom stats removed');
+  eq(stopped.wrongPool[first.id], undefined, 'custom wrong entry removed');
+  ok(stopped.stats['CMLL-S1'], 'built-in stats untouched');
+  eq(withProgress.customSets.length, 1, 'removeCustomSet does not mutate input');
+});
+
+// ---------------------------------------------------------------------------
 console.log('');
 if (failures.length) {
   console.error(`FAIL: ${failures.length}/${checks} checks failed`);

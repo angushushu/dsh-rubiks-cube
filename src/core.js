@@ -478,6 +478,174 @@ const CMLLCore = (() => {
     return tokensToString(invertTokens(parseAlg(text)));
   }
 
+  // ---- full 3x3 facelet model: arbitrary imported algorithms ----------------
+  // The built-in CMLL renderer only needs U-layer corners + solved blocks.
+  // Imported algorithm sets can touch any layer, so these helpers simulate a
+  // complete 54-sticker cube (6 faces x 3x3) using the same geometric
+  // conventions as CUBE3D below. Sticker colours are face letters (U/R/F/D/L/B).
+
+  const FACELET_FACES = ['U', 'R', 'F', 'D', 'L', 'B'];
+  const FACELET_VECTORS = {
+    U: [0, 1, 0], R: [1, 0, 0], F: [0, 0, 1],
+    D: [0, -1, 0], L: [-1, 0, 0], B: [0, 0, -1],
+  };
+
+  /** Rotate an integer 3D vector around an axis by +90° (dir=1) or -90° (dir=-1). */
+  function rotateFaceletVector(v, axis, dir) {
+    if (axis === 'x') return dir === 1 ? [v[0], -v[2], v[1]] : [v[0], v[2], -v[1]];
+    if (axis === 'y') return dir === 1 ? [v[2], v[1], -v[0]] : [-v[2], v[1], v[0]];
+    return dir === 1 ? [-v[1], v[0], v[2]] : [v[1], -v[0], v[2]];
+  }
+
+  /** Cubie position + outward normal of one facelet (row/col 0..2, row 0 = top). */
+  function faceletCell(face, row, col) {
+    const r = row - 1;
+    const c = col - 1;
+    if (face === 'U') return { pos: [c, 1, r], normal: FACELET_VECTORS.U };
+    if (face === 'D') return { pos: [c, -1, -r], normal: FACELET_VECTORS.D };
+    if (face === 'F') return { pos: [c, -r, 1], normal: FACELET_VECTORS.F };
+    if (face === 'B') return { pos: [-c, -r, -1], normal: FACELET_VECTORS.B };
+    if (face === 'R') return { pos: [1, -r, -c], normal: FACELET_VECTORS.R };
+    return { pos: [-1, -r, c], normal: FACELET_VECTORS.L };
+  }
+
+  const FACELET_TABLE = (() => {
+    const coords = [];
+    const byKey = new Map();
+    FACELET_FACES.forEach((face) => {
+      for (let row = 0; row < 3; row += 1) {
+        for (let col = 0; col < 3; col += 1) {
+          const cell = faceletCell(face, row, col);
+          const index = coords.length;
+          coords.push({ face, normal: cell.normal, pos: cell.pos });
+          byKey.set(`${cell.normal.join(',')}|${cell.pos.join(',')}`, index);
+        }
+      }
+    });
+    return { coords, byKey, solved: coords.map((coord) => coord.face) };
+  })();
+
+  function solvedFacelets() {
+    return FACELET_TABLE.solved.join('');
+  }
+
+  /**
+   * Move specs use standard Singmaster directions (clockwise looking at that
+   * face from outside). Lower-case R/L/U/D/F/B are wide moves; M/E/S slices
+   * follow L/D/F; x/y/z are whole-cube rotations following R/U/F.
+   */
+  const FACE_MOVE_SPEC = {
+    R: { axis: 'x', dir: -1, layer: (p) => p[0] === 1 },
+    L: { axis: 'x', dir: 1, layer: (p) => p[0] === -1 },
+    U: { axis: 'y', dir: -1, layer: (p) => p[1] === 1 },
+    D: { axis: 'y', dir: 1, layer: (p) => p[1] === -1 },
+    F: { axis: 'z', dir: -1, layer: (p) => p[2] === 1 },
+    B: { axis: 'z', dir: 1, layer: (p) => p[2] === -1 },
+    r: { axis: 'x', dir: -1, layer: (p) => p[0] >= 0 },
+    l: { axis: 'x', dir: 1, layer: (p) => p[0] <= 0 },
+    u: { axis: 'y', dir: -1, layer: (p) => p[1] >= 0 },
+    d: { axis: 'y', dir: 1, layer: (p) => p[1] <= 0 },
+    f: { axis: 'z', dir: -1, layer: (p) => p[2] >= 0 },
+    b: { axis: 'z', dir: 1, layer: (p) => p[2] <= 0 },
+    M: { axis: 'x', dir: 1, layer: (p) => p[0] === 0 },
+    E: { axis: 'y', dir: 1, layer: (p) => p[1] === 0 },
+    S: { axis: 'z', dir: -1, layer: (p) => p[2] === 0 },
+    x: { axis: 'x', dir: -1, layer: () => true },
+    y: { axis: 'y', dir: -1, layer: () => true },
+    z: { axis: 'z', dir: -1, layer: () => true },
+  };
+
+  /** Apply one parsed move token to a 54-char facelet string (returns a new string). */
+  function applyFaceletMove(state, token) {
+    const spec = FACE_MOVE_SPEC[token.base];
+    if (!spec) return state;
+    let cur = String(state).split('');
+    if (cur.length !== 54) cur = FACELET_TABLE.solved.slice();
+    const amount = tokenAmount(token);
+    for (let step = 0; step < amount; step += 1) {
+      const next = cur.slice();
+      FACELET_TABLE.coords.forEach((coord, index) => {
+        if (!spec.layer(coord.pos)) return;
+        const pos = rotateFaceletVector(coord.pos, spec.axis, spec.dir);
+        const normal = rotateFaceletVector(coord.normal, spec.axis, spec.dir);
+        const target = FACELET_TABLE.byKey.get(`${normal.join(',')}|${pos.join(',')}`);
+        if (target != null) next[target] = cur[index];
+      });
+      cur = next;
+    }
+    return cur.join('');
+  }
+
+  /** Apply an alg (text or token list) to a facelet state. */
+  function applyAlgToFacelets(facelets, alg) {
+    let tokens;
+    if (typeof alg === 'string') {
+      const parsed = parseAlgStrict(alg);
+      if (!parsed.ok) return null;
+      tokens = parsed.tokens;
+    } else {
+      tokens = Array.isArray(alg) ? alg : [];
+    }
+    let state = typeof facelets === 'string' ? facelets : (facelets || []).join('');
+    tokens.forEach((token) => { state = applyFaceletMove(state, token); });
+    return state;
+  }
+
+  /** True when every face shows a single colour (solved or a whole-cube rotation). */
+  function isUniformFacelets(facelets) {
+    const state = String(facelets || '');
+    if (state.length !== 54) return true;
+    for (let face = 0; face < 6; face += 1) {
+      const start = face * 9;
+      for (let i = 1; i < 9; i += 1) {
+        if (state[start + i] !== state[start]) return false;
+      }
+    }
+    return true;
+  }
+
+  /**
+   * Strict tokenizer for imported algorithms. Accepts standard Singmaster
+   * faces, wide moves (r or Rw), slices (M/E/S), rotations (x/y/z), and
+   * prime / 2 / 2' suffixes. Grouping brackets are ignored; anything else is
+   * rejected with a positional error so the import UI can point at the token.
+   */
+  function parseAlgStrict(text) {
+    const raw = String(text == null ? '' : text);
+    if (raw.length > 400) return { ok: false, error: { code: 'alg-too-long', max: 400 } };
+    const cleaned = raw
+      .replace(/[\u2019\u2018\u0060]/g, "'")
+      .replace(/[()\[\]{}]/g, ' ')
+      .replace(/[,;]/g, ' ');
+    const parts = cleaned.trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) return { ok: false, error: { code: 'empty-alg' } };
+    const tokens = [];
+    for (let i = 0; i < parts.length; i += 1) {
+      const rawTok = parts[i];
+      const match = /^([RLUDFBrludfbMESxyzXYZ])(w)?(.*)$/.exec(rawTok);
+      if (!match) return { ok: false, error: { code: 'invalid-token', token: rawTok, tokenIndex: i } };
+      let base = match[1];
+      const suffix = match[3];
+      if (match[2]) {
+        if ('RLUDFB'.indexOf(base) < 0) return { ok: false, error: { code: 'invalid-token', token: rawTok, tokenIndex: i } };
+        base = base.toLowerCase();
+      }
+      if ('XYZ'.indexOf(base) >= 0) base = base.toLowerCase();
+      if (suffix === '') tokens.push({ base, turns: 1, prime: false });
+      else if (suffix === "'") tokens.push({ base, turns: 1, prime: true });
+      else if (suffix === '2' || suffix === "2'") tokens.push({ base, turns: 2, prime: false });
+      else return { ok: false, error: { code: 'invalid-token', token: rawTok, tokenIndex: i } };
+    }
+    return { ok: true, tokens, alg: tokensToString(tokens) };
+  }
+
+  /** Facelets of the case solved by `alg`: inverse(alg) applied to a solved cube. */
+  function customFaceletsForAlg(alg) {
+    const parsed = parseAlgStrict(alg);
+    if (!parsed.ok) return null;
+    return applyAlgToFacelets(solvedFacelets(), invertTokens(parsed.tokens));
+  }
+
   // ---- scenario setup: randomise the free LSE edges, keep the corner case ----
 
   /** One random turn of one given LSE layer (U or M), amount 1 / 2 / prime. */
@@ -548,6 +716,12 @@ const CMLLCore = (() => {
   /** Setup scramble used by the UI: random LSE edges when enabled, otherwise the fixed representative. */
   function setupScramble(caseObj, auf, opts) {
     const o = opts || {};
+    if (caseObj && caseObj.custom) {
+      // Imported algorithms are self-contained: inverse(alg) from solved is the
+      // exact case. Random AUF / random LSE slices belong to the built-in CMLL
+      // model and would change (or break) arbitrary imported algorithms.
+      return { scramble: scrambleFor(caseObj, 0), auf: 0, randomEdges: false };
+    }
     if (o.randomEdges === false) {
       return { scramble: scrambleFor(caseObj, auf), auf: ((Number(auf) || 0) % 4 + 4) % 4, randomEdges: false };
     }
@@ -925,6 +1099,97 @@ const CMLLCore = (() => {
     return { viewBox: '0 0 320 320', baseFaces, stickers, yaw, pitch, kind: 'cube3d' };
   }
 
+  /** Render a full 54-sticker state through the same 3D camera as cube3dLayout. */
+  function facelet3dLayout(facelets, paletteInput, opts) {
+    const o = opts || {};
+    const yaw = typeof o.yaw === 'number' ? o.yaw : -0.55;
+    const pitch = typeof o.pitch === 'number' ? o.pitch : 0.5;
+    const palette = resolvePalette(paletteInput);
+    const colors = typeof facelets === 'string' ? facelets.split('') : (facelets || []).slice();
+    const baseFaces = [];
+    const stickers = [];
+    Object.keys(CUBE3D.grid).forEach((face) => {
+      const spec = CUBE3D.grid[face];
+      const rotatedNormal = orbitPoint(spec.normal, yaw, pitch);
+      if (rotatedNormal[2] <= 0.02) return;
+      const light = Math.max(0, rotatedNormal[0] * 0.32 + rotatedNormal[1] * 0.78 + rotatedNormal[2] * 0.54);
+      const factor = 0.8 + 0.2 * light;
+      const cornerQuad = [
+        add3(spec.normal, spec.u, spec.v),
+        add3(spec.normal, scale3(spec.u, -1), spec.v),
+        add3(spec.normal, scale3(spec.u, -1), scale3(spec.v, -1)),
+        add3(spec.normal, spec.u, scale3(spec.v, -1)),
+      ].map((point) => projectPoint(point, yaw, pitch).map((value) => Number(value.toFixed(1))).join(','));
+      baseFaces.push({ key: `base-${face}`, points: cornerQuad.join(' '), fill: shadeHex(CUBE_BASE_FILL, 1) });
+
+      const half = 1 / 3 - 0.045;
+      for (let row = 0; row < 3; row += 1) {
+        for (let col = 0; col < 3; col += 1) {
+          const center = add3(
+            spec.normal,
+            scale3(spec.u, (col - 1) * (2 / 3)),
+            scale3(spec.v, (row - 1) * (2 / 3)),
+          );
+          const pos = center.map((value) => Math.round(value));
+          const idx = FACELET_TABLE.byKey.get(`${spec.normal.join(',')}|${pos.join(',')}`);
+          const letter = idx == null ? '' : colors[idx];
+          const color = palette[letter] || UNKNOWN_FILL;
+          const quad = [
+            add3(center, scale3(spec.u, -half), scale3(spec.v, -half)),
+            add3(center, scale3(spec.u, half), scale3(spec.v, -half)),
+            add3(center, scale3(spec.u, half), scale3(spec.v, half)),
+            add3(center, scale3(spec.u, -half), scale3(spec.v, half)),
+          ];
+          const rotatedCenter = orbitPoint(center, yaw, pitch);
+          stickers.push({
+            key: `${face}-${row}-${col}`,
+            points: quad.map((point) => projectPoint(point, yaw, pitch).map((value) => Number(value.toFixed(1))).join(',')).join(' '),
+            fill: shadeHex(color, factor),
+            depth: rotatedCenter[2],
+            unknown: !palette[letter],
+          });
+        }
+      }
+    });
+    stickers.sort((left, right) => left.depth - right.depth);
+    return { viewBox: '0 0 320 320', baseFaces, stickers, yaw, pitch, kind: 'cube3d' };
+  }
+
+  /** Full six-face unfolded net for arbitrary algorithms (standard cross layout). */
+  function faceletNetLayout(facelets, paletteInput) {
+    const palette = resolvePalette(paletteInput);
+    const colors = typeof facelets === 'string' ? facelets.split('') : (facelets || []).slice();
+    const net = { U: [3, 0], L: [0, 3], F: [3, 3], R: [6, 3], B: [9, 3], D: [3, 6] };
+    const cell = 22;
+    const gap = 2.5;
+    const x0 = 14;
+    const y0 = 51;
+    const cells = [];
+    FACELET_FACES.forEach((face, faceIndex) => {
+      const [baseCol, baseRow] = net[face];
+      for (let row = 0; row < 3; row += 1) {
+        for (let col = 0; col < 3; col += 1) {
+          const color = palette[colors[faceIndex * 9 + row * 3 + col]] || UNKNOWN_FILL;
+          cells.push({
+            x: Number((x0 + (baseCol * 3 + col) * (cell + gap)).toFixed(2)),
+            y: Number((y0 + (baseRow * 3 + row) * (cell + gap)).toFixed(2)),
+            w: cell,
+            h: cell,
+            rx: 3.2,
+            fill: color,
+          });
+        }
+      }
+    });
+    return { viewBox: '0 0 320 320', cells, kind: 'facelet-net' };
+  }
+
+  /** View dispatcher for custom facelet cases (3d or full-net). */
+  function faceletCaseView(facelets, view, paletteInput, opts) {
+    if (view === 'net') return faceletNetLayout(facelets, paletteInput);
+    return facelet3dLayout(facelets, paletteInput, opts);
+  }
+
   function caseView(corner, view, paletteInput, opts) {
     if (view === 'net') return netCells(corner, paletteInput);
     if (view === '3d') return cube3dLayout(corner, paletteInput, opts);
@@ -1079,10 +1344,9 @@ const CMLLCore = (() => {
 
   function poolFor(store, cases, opts) {
     const extra = (opts && opts.extraIds) || [];
-    const enabled = new Set((store.settings && store.settings.groups) || GROUP_ORDER);
     const ids = [];
     cases.forEach((c) => {
-      if (enabled.has(c.group)) ids.push(c.id);
+      if (isCaseEnabled(store, c)) ids.push(c.id);
     });
     extra.forEach((id) => {
       if (ids.indexOf(id) < 0) ids.push(id);
@@ -1118,7 +1382,9 @@ const CMLLCore = (() => {
     const rng = o.rng || Math.random;
     const caseId = o.caseId || pickTrainCase(store, cases, o);
     if (!caseId) return null;
-    const auf = o.aufEnabled === false ? 0 : randInt(4, rng);
+    const pickedCase = cases.find((c) => c.id === caseId);
+    const custom = !!(pickedCase && pickedCase.custom);
+    const auf = o.aufEnabled === false || custom ? 0 : randInt(4, rng);
     let options = [];
     if (o.choices !== false) {
       const count = o.optionCount || 4;
@@ -1290,9 +1556,12 @@ const CMLLCore = (() => {
    */
   function adaptiveQueueSummary(store, cases, now) {
     const at = now || Date.now();
-    const enabled = new Set((store.settings && store.settings.groups) || GROUP_ORDER);
     const byId = Object.fromEntries((cases || []).map((c) => [c.id, c]));
-    const order = CURRICULUM_ORDER.filter((id) => byId[id] && enabled.has(byId[id].group));
+    // Enabled custom sets come first (importing one means "start training it"),
+    // followed by the built-in CMLL curriculum for the enabled groups.
+    const customOrder = (cases || []).filter((c) => c.custom && isCaseEnabled(store, c)).map((c) => c.id);
+    const builtInOrder = CURRICULUM_ORDER.filter((id) => byId[id] && !byId[id].custom && isCaseEnabled(store, byId[id]));
+    const order = customOrder.concat(builtInOrder);
     const unseenQueue = [];
     const learnedIds = [];
     const dueIds = [];
@@ -1446,6 +1715,7 @@ const CMLLCore = (() => {
       algsetVersion: null,
       migrations: { aufDefaultOff: true },
       settings: defaultSettings(),
+      customSets: [],
       stats: {},
       wrongPool: {},
       history: [],
@@ -1499,7 +1769,16 @@ const CMLLCore = (() => {
     out.migrations = Object.assign({}, base.migrations, raw.migrations || {}, { aufDefaultOff: true });
     out.settings = Object.assign({}, base.settings, raw.settings || {});
     if (!hasAufDefaultMigration) out.settings.auf = false;
-    if (!Array.isArray(out.settings.groups) || !out.settings.groups.length) out.settings.groups = GROUP_ORDER.slice();
+    if (Array.isArray(raw.settings && raw.settings.groups)) {
+      const seenGroups = new Set();
+      out.settings.groups = raw.settings.groups.filter((g) => {
+        if (GROUP_ORDER.indexOf(g) < 0 || seenGroups.has(g)) return false;
+        seenGroups.add(g);
+        return true;
+      });
+    } else {
+      out.settings.groups = GROUP_ORDER.slice();
+    }
     out.settings.budgetMin = clamp(Number(out.settings.budgetMin) || 30, 5, 60);
     out.settings.maxActiveLearn = raw.settings && raw.settings.maxActiveLearn != null && Number.isFinite(Number(raw.settings.maxActiveLearn))
       ? clamp(Math.round(Number(raw.settings.maxActiveLearn)), 0, 12)
@@ -1542,6 +1821,7 @@ const CMLLCore = (() => {
     out.xp = Math.max(0, Number(raw.xp) || 0);
     out.bestStreak = Math.max(0, Number(raw.bestStreak) || 0);
     out.agg = Object.assign({}, base.agg, raw.agg || {});
+    out.customSets = sanitizeCustomSets(raw.customSets);
     return out;
   }
 
@@ -1624,6 +1904,559 @@ const CMLLCore = (() => {
     } catch (e) {
       return { ok: false, error: 'parse' };
     }
+  }
+
+  // ==========================================================================
+  // 5b. custom algorithm sets (import / validate / enable / persist / render)
+  // ==========================================================================
+
+  const CUSTOM_LIMITS = {
+    sets: 50,
+    casesPerSet: 500,
+    textChars: 512 * 1024,
+    nameChars: 80,
+    descriptionChars: 500,
+  };
+
+  function normalizeCustomName(value) {
+    return String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
+  }
+
+  function normalizeCustomDescription(value) {
+    return String(value == null ? '' : value).replace(/\r\n?/g, '\n').trim().slice(0, CUSTOM_LIMITS.descriptionChars);
+  }
+
+  /** URL/file-safe stable id part; non-Latin names get a deterministic hash suffix. */
+  function customSlug(input, fallback) {
+    const source = String(input == null ? '' : input).trim();
+    const ascii = source.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const slug = ascii.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48);
+    if (slug) return slug;
+    let hash = 5381;
+    for (let i = 0; i < source.length; i += 1) hash = ((hash * 33) ^ source.charCodeAt(i)) >>> 0;
+    return `${fallback || 'item'}-${hash.toString(36)}`;
+  }
+
+  function firstCustomString() {
+    for (let i = 0; i < arguments.length; i += 1) {
+      const value = arguments[i];
+      if (typeof value === 'string' && value.trim()) return value.trim();
+    }
+    return '';
+  }
+
+  function isCaseEnabled(store, caseObj) {
+    if (!caseObj) return false;
+    if (caseObj.custom) {
+      const sets = (store && Array.isArray(store.customSets)) ? store.customSets : [];
+      const set = sets.find((item) => item.id === caseObj.setId);
+      return !!(set && set.enabled !== false);
+    }
+    const groups = store && store.settings && Array.isArray(store.settings.groups)
+      ? store.settings.groups
+      : GROUP_ORDER;
+    return groups.indexOf(caseObj.group) >= 0;
+  }
+
+  /** Built-in CMLL cases followed by every stored custom case (enabled or not). */
+  function collectCases(store, builtins) {
+    const base = Array.isArray(builtins) ? builtins : [];
+    const sets = (store && Array.isArray(store.customSets)) ? store.customSets : [];
+    const custom = [];
+    sets.forEach((set) => {
+      (set.cases || []).forEach((item) => {
+        custom.push({
+          id: item.id,
+          name: item.name,
+          group: item.group || set.name,
+          set: set.name,
+          setId: set.id,
+          setName: set.name,
+          custom: true,
+          alg: item.alg,
+          fullAlg: item.alg,
+          facelets: item.facelets || customFaceletsForAlg(item.alg),
+        });
+      });
+    });
+    return base.concat(custom);
+  }
+
+  /** Parse one "name | alg | group" / tab / "name: alg" text row. */
+  function splitCustomCaseLine(line) {
+    const text = String(line == null ? '' : line).trim();
+    if (!text) return { error: 'bad-line' };
+    let cols;
+    if (text.indexOf('|') >= 0 || text.indexOf('｜') >= 0) {
+      cols = text.replace(/｜/g, '|').split('|').map((part) => part.trim());
+    } else if (text.indexOf('\t') >= 0) {
+      cols = text.split('\t').map((part) => part.trim());
+    } else {
+      const match = /^([^:：]+)[:：]\s*(.+)$/.exec(text);
+      if (match) cols = [match[1].trim(), match[2].trim()];
+    }
+    if (!cols) return { error: 'bad-line' };
+    if (cols.length < 2) return { error: 'bad-line' };
+    if (cols.length > 3) return { error: 'too-many-columns' };
+    return { name: cols[0], alg: cols[1], group: cols[2] || '' };
+  }
+
+  /** Validate one case draft and compute its full 54-facelet case state. */
+  function validateCustomCaseEntry(entry, defaultGroup) {
+    const name = normalizeCustomName(entry && entry.name);
+    const algRaw = String(entry && entry.alg != null ? entry.alg : '').trim();
+    if (!name) return { ok: false, error: { code: 'missing-case-name' } };
+    if (name.length > 100) return { ok: false, error: { code: 'case-name-too-long', max: 100 } };
+    if (!algRaw) return { ok: false, error: { code: 'empty-alg' } };
+    const parsed = parseAlgStrict(algRaw);
+    if (!parsed.ok) return { ok: false, error: parsed.error };
+    const facelets = applyAlgToFacelets(solvedFacelets(), invertTokens(parsed.tokens));
+    if (isUniformFacelets(facelets)) return { ok: false, error: { code: 'trivial-alg' } };
+    const group = normalizeCustomName(entry && entry.group) || normalizeCustomName(defaultGroup) || '';
+    return {
+      ok: true,
+      value: {
+        id: entry && entry.id ? customSlug(entry.id, 'case') : null,
+        name,
+        group,
+        alg: parsed.alg,
+        facelets,
+      },
+    };
+  }
+
+  function uniqueCustomGroups(cases) {
+    const out = [];
+    (cases || []).forEach((item) => {
+      if (item.group && out.indexOf(item.group) < 0) out.push(item.group);
+    });
+    return out;
+  }
+
+  function finalizeParsedCustomSet(input) {
+    const errors = (input.errors || []).slice();
+    const warnings = (input.warnings || []).slice();
+    const name = normalizeCustomName(input.nameOverride) || normalizeCustomName(input.rawName) || normalizeCustomName(input.fallbackName);
+    if (!name) errors.push({ code: 'missing-set-name', fatal: true });
+    if (name && name.length > CUSTOM_LIMITS.nameChars) errors.push({ code: 'set-name-too-long', max: CUSTOM_LIMITS.nameChars, fatal: true });
+    const defaultGroup = normalizeCustomName(input.rawGroup) || name;
+    const entries = input.entries || [];
+    if (entries.length > CUSTOM_LIMITS.casesPerSet) {
+      errors.push({ code: 'too-many-cases', max: CUSTOM_LIMITS.casesPerSet, fatal: true });
+    }
+    const cases = [];
+    const names = {};
+    const algs = {};
+    entries.slice(0, CUSTOM_LIMITS.casesPerSet).forEach((entry, index) => {
+      const meta = entry.meta || { index: index + 1 };
+      const checked = validateCustomCaseEntry(entry, defaultGroup);
+      if (!checked.ok) {
+        errors.push(Object.assign({}, meta, checked.error));
+        return;
+      }
+      const nameKey = checked.value.name.toLowerCase();
+      if (names[nameKey]) {
+        errors.push(Object.assign({ code: 'duplicate-name', name: checked.value.name }, meta));
+        return;
+      }
+      names[nameKey] = true;
+      if (algs[checked.value.alg]) {
+        warnings.push(Object.assign({ code: 'duplicate-alg', name: checked.value.name, other: algs[checked.value.alg] }, meta));
+      } else {
+        algs[checked.value.alg] = checked.value.name;
+      }
+      cases.push(checked.value);
+    });
+    if (!cases.length && !errors.length) errors.push({ code: 'no-cases' });
+    const fatal = errors.some((item) => item.fatal);
+    return {
+      ok: cases.length > 0 && !fatal,
+      format: input.format || 'text',
+      id: input.id || null,
+      name,
+      description: normalizeCustomDescription(input.description),
+      cases,
+      groups: uniqueCustomGroups(cases),
+      errors,
+      warnings,
+      validCount: cases.length,
+      invalidCount: errors.length,
+      fatal,
+    };
+  }
+
+  function parseCustomTextSet(text, opts) {
+    const o = opts || {};
+    const lines = text.replace(/\r\n?/g, '\n').split('\n');
+    let rawName = '';
+    let rawDescription = '';
+    let rawGroup = '';
+    const entries = [];
+    const errors = [];
+    lines.forEach((raw, lineIndex) => {
+      const line = raw.replace(/^\uFEFF/, '').trim();
+      if (!line) return;
+      if (line.indexOf('#') === 0 || line.indexOf('//') === 0) {
+        const body = line.replace(/^(\/\/|#)+\s*/, '').trim();
+        const match = /^(name|title|名称|标题|description|desc|描述|说明|group|分组|组)\s*[:：]\s*(.*)$/i.exec(body);
+        if (!match) return;
+        const key = match[1].toLowerCase();
+        const value = match[2].trim();
+        if (key === 'name' || key === 'title' || key === '名称' || key === '标题') rawName = rawName || value;
+        else if (key === 'group' || key === '分组' || key === '组') rawGroup = rawGroup || value;
+        else rawDescription = rawDescription || value;
+        return;
+      }
+      const split = splitCustomCaseLine(line);
+      if (split && split.error) {
+        errors.push({ line: lineIndex + 1, code: split.error });
+        return;
+      }
+      entries.push({ name: split.name, alg: split.alg, group: split.group, meta: { line: lineIndex + 1 } });
+    });
+    const fallbackName = o.fileName ? String(o.fileName).replace(/\.[^.]+$/, '') : '';
+    return finalizeParsedCustomSet({
+      format: 'text',
+      id: null,
+      nameOverride: o.name,
+      rawName,
+      rawGroup,
+      description: rawDescription,
+      entries,
+      errors,
+      warnings: [],
+      fallbackName,
+    });
+  }
+
+  function parseCustomJsonSet(text, opts) {
+    const o = opts || {};
+    const fallbackName = o.fileName ? String(o.fileName).replace(/\.[^.]+$/, '') : '';
+    let root;
+    try {
+      root = JSON.parse(text);
+    } catch (error) {
+      return finalizeParsedCustomSet({
+        format: 'json',
+        nameOverride: o.name,
+        entries: [],
+        errors: [{ code: 'bad-json', detail: String(error && error.message ? error.message : error), fatal: true }],
+        fallbackName,
+      });
+    }
+    let rawName = '';
+    let rawDescription = '';
+    let rawGroup = '';
+    let rawId = null;
+    let rawCases = null;
+    if (Array.isArray(root)) {
+      rawCases = root;
+    } else if (root && typeof root === 'object') {
+      rawCases = Array.isArray(root.cases) ? root.cases
+        : Array.isArray(root.items) ? root.items
+          : Array.isArray(root.algs) ? root.algs : null;
+      rawName = firstCustomString(root.name, root.title, root.setName, root.set);
+      rawDescription = firstCustomString(root.description, root.desc);
+      rawGroup = firstCustomString(root.group, root.defaultGroup);
+      rawId = firstCustomString(root.id, root.key);
+    }
+    if (!rawCases) {
+      return finalizeParsedCustomSet({
+        format: 'json',
+        nameOverride: o.name,
+        entries: [],
+        errors: [{ code: 'missing-cases', fatal: true }],
+        fallbackName,
+      });
+    }
+    const entries = [];
+    const errors = [];
+    const warnings = [];
+    rawCases.forEach((item, index) => {
+      const meta = { index: index + 1 };
+      let entry = null;
+      if (typeof item === 'string') {
+        const split = splitCustomCaseLine(item);
+        if (split && split.error) {
+          errors.push(Object.assign({}, meta, { code: split.error }));
+          return;
+        }
+        entry = { name: split.name, alg: split.alg, group: split.group };
+      } else if (Array.isArray(item)) {
+        entry = { name: item[0], alg: item[1] != null ? item[1] : item[3], group: item[2] };
+      } else if (item && typeof item === 'object') {
+        entry = {
+          name: firstCustomString(item.name, item.title, item.case, item.label),
+          alg: firstCustomString(item.alg, item.algorithm, item.formula, item.moves, item.sequence),
+          group: firstCustomString(item.group, item.category, item.section, item.part),
+          id: firstCustomString(item.id, item.key),
+        };
+      } else {
+        errors.push(Object.assign({}, meta, { code: 'bad-case' }));
+        return;
+      }
+      entry.meta = meta;
+      entries.push(entry);
+    });
+    return finalizeParsedCustomSet({
+      format: 'json',
+      nameOverride: o.name,
+      id: rawId ? customSlug(rawId, 'set') : null,
+      rawName,
+      rawGroup,
+      description: rawDescription,
+      entries,
+      errors,
+      warnings,
+      fallbackName,
+    });
+  }
+
+  /**
+   * Parse + validate an imported custom algorithm list (JSON or plain text).
+   * Never throws. Returns a draft with valid cases, per-row errors and warnings.
+   * opts: { name?, fileName? } — used when the list does not carry a set name.
+   */
+  function parseCustomAlgList(text, opts) {
+    const o = opts || {};
+    const rawText = String(text == null ? '' : text).replace(/^\uFEFF/, '');
+    const fallbackName = o.fileName ? String(o.fileName).replace(/\.[^.]+$/, '') : '';
+    if (!rawText.trim()) {
+      return finalizeParsedCustomSet({
+        format: 'text',
+        nameOverride: o.name,
+        entries: [],
+        errors: [{ code: 'empty-input', fatal: true }],
+        fallbackName,
+      });
+    }
+    if (rawText.length > CUSTOM_LIMITS.textChars) {
+      return finalizeParsedCustomSet({
+        format: 'text',
+        nameOverride: o.name,
+        entries: [],
+        errors: [{ code: 'text-too-large', max: CUSTOM_LIMITS.textChars, fatal: true }],
+        fallbackName,
+      });
+    }
+    const trimmed = rawText.trim();
+    if (trimmed[0] === '{' || trimmed[0] === '[') return parseCustomJsonSet(trimmed, Object.assign({}, o, { name: o.name, fileName: o.fileName }));
+    return parseCustomTextSet(rawText, o);
+  }
+
+  function customAlgTemplate() {
+    return [
+      '# dsh-rubiks-cube 自定义公式列表',
+      '# 每行一条：名称 | 公式 | 分组（分组可省略；也支持 Tab 分隔或「名称: 公式」）',
+      '# name 与 description 指令可省略；JSON 支持 { "name": "...", "cases": [{ "name": "...", "alg": "...", "group": "..." }] }',
+      '# name: 我的公式集',
+      '# description: 例如 CFOP OLL / PLL、COLL、LSE、ZBLL ……',
+      "OLL 21 | R U2 R' U' R U R' U' R U' R' | OLL",
+      "OLL 22 | R U2 R2 U' R2 U' R2 U2 R | OLL",
+      '',
+    ].join('\n');
+  }
+
+  /** Export a stored custom set in the public JSON import format (without generated ids). */
+  function exportCustomSetJson(set) {
+    const s = set || {};
+    return JSON.stringify({
+      name: s.name || '',
+      description: s.description || '',
+      cases: (s.cases || []).map((item) => ({ name: item.name, alg: item.alg, group: item.group || '' })),
+    }, null, 2);
+  }
+
+  /** Repair persisted custom sets; recomputes facelets so stale artefacts cannot render. */
+  function sanitizeCustomSets(rawSets) {
+    if (!Array.isArray(rawSets)) return [];
+    const out = [];
+    const usedSetIds = new Set();
+    rawSets.slice(0, CUSTOM_LIMITS.sets).forEach((raw) => {
+      if (!raw || typeof raw !== 'object') return;
+      const name = normalizeCustomName(raw.name);
+      if (!name) return;
+      const wantedId = customSlug(raw.id || name, 'set');
+      let id = wantedId;
+      let suffix = 2;
+      while (usedSetIds.has(id)) id = `${wantedId}-${suffix++}`;
+      usedSetIds.add(id);
+      const cases = [];
+      const usedCaseIds = new Set();
+      (Array.isArray(raw.cases) ? raw.cases : []).slice(0, CUSTOM_LIMITS.casesPerSet).forEach((rawCase) => {
+        if (!rawCase || typeof rawCase !== 'object') return;
+        const checked = validateCustomCaseEntry(rawCase, normalizeCustomName(raw.group) || name);
+        if (!checked.ok) return;
+        const storedId = typeof rawCase.id === 'string' ? rawCase.id : '';
+        let slugPart = storedId;
+        if (slugPart.indexOf('custom:') === 0) {
+          const parts = slugPart.split(':');
+          slugPart = parts.length >= 3 ? parts.slice(2).join(':') : '';
+        }
+        const baseSlug = customSlug(slugPart || checked.value.name, 'case');
+        let caseSlug = baseSlug;
+        let caseSuffix = 2;
+        while (usedCaseIds.has(caseSlug)) caseSlug = `${baseSlug}-${caseSuffix++}`;
+        usedCaseIds.add(caseSlug);
+        cases.push({
+          id: `custom:${id}:${caseSlug}`,
+          name: checked.value.name,
+          group: checked.value.group,
+          alg: checked.value.alg,
+          facelets: checked.value.facelets,
+        });
+      });
+      if (!cases.length) return;
+      const created = Number(raw.createdAt);
+      const updated = Number(raw.updatedAt);
+      out.push({
+        id,
+        name,
+        description: normalizeCustomDescription(raw.description),
+        enabled: raw.enabled !== false,
+        createdAt: Number.isFinite(created) ? created : Date.now(),
+        updatedAt: Number.isFinite(updated) ? updated : Date.now(),
+        cases,
+      });
+    });
+    return out;
+  }
+
+  /**
+   * Add or replace a custom set. Replacing matches by set name (case-insensitive)
+   * or explicit id and keeps createdAt / enabled; case stats with the same
+   * deterministic case ids survive a re-import.
+   */
+  function importCustomSet(store, draft) {
+    const base = store && typeof store === 'object' ? store : emptyStore();
+    const d = draft || {};
+    const name = normalizeCustomName(d.name);
+    if (!name) return { ok: false, error: { code: 'missing-set-name' } };
+    if (name.length > CUSTOM_LIMITS.nameChars) return { ok: false, error: { code: 'set-name-too-long', max: CUSTOM_LIMITS.nameChars } };
+    const existingSets = Array.isArray(base.customSets) ? base.customSets : [];
+    const nameKey = name.toLowerCase();
+    const requestedId = d.id ? customSlug(d.id, 'set') : null;
+    const existing = existingSets.find((item) => item.name.trim().toLowerCase() === nameKey)
+      || (requestedId ? existingSets.find((item) => item.id === requestedId) : null)
+      || null;
+    if (!existing && existingSets.length >= CUSTOM_LIMITS.sets) {
+      return { ok: false, error: { code: 'too-many-sets', max: CUSTOM_LIMITS.sets } };
+    }
+    let id = existing ? existing.id : (requestedId || customSlug(name, 'set'));
+    if (!existing) {
+      const wanted = id;
+      let suffix = 2;
+      while (existingSets.some((item) => item.id === id)) id = `${wanted}-${suffix++}`;
+    }
+    const rawCases = Array.isArray(d.cases) ? d.cases : [];
+    const built = [];
+    const usedSlugs = new Set();
+    let skipped = 0;
+    rawCases.slice(0, CUSTOM_LIMITS.casesPerSet).forEach((rawCase) => {
+      const checked = validateCustomCaseEntry(rawCase, normalizeCustomName(d.group) || name);
+      if (!checked.ok) {
+        skipped += 1;
+        return;
+      }
+      const baseSlug = customSlug(rawCase && rawCase.id ? rawCase.id : checked.value.name, 'case');
+      let slug = baseSlug;
+      let suffix = 2;
+      while (usedSlugs.has(slug)) slug = `${baseSlug}-${suffix++}`;
+      usedSlugs.add(slug);
+      built.push({
+        id: `custom:${id}:${slug}`,
+        name: checked.value.name,
+        group: checked.value.group,
+        alg: checked.value.alg,
+        facelets: checked.value.facelets,
+      });
+    });
+    if (!built.length) return { ok: false, error: { code: 'no-valid-cases' } };
+    const now = Date.now();
+    const setObj = {
+      id,
+      name,
+      description: normalizeCustomDescription(d.description),
+      enabled: existing ? existing.enabled !== false : true,
+      createdAt: existing && Number.isFinite(Number(existing.createdAt)) ? Number(existing.createdAt) : now,
+      updatedAt: now,
+      cases: built,
+    };
+    const next = deepClone(base);
+    if (!Array.isArray(next.customSets)) next.customSets = [];
+    const at = existing ? next.customSets.findIndex((item) => item.id === existing.id) : -1;
+    if (at >= 0) next.customSets[at] = setObj;
+    else next.customSets.push(setObj);
+    if (existing) {
+      const kept = new Set(built.map((item) => item.id));
+      const nextStats = next.stats || {};
+      const nextWrong = next.wrongPool || {};
+      (existing.cases || []).forEach((item) => {
+        if (!kept.has(item.id)) {
+          delete nextStats[item.id];
+          delete nextWrong[item.id];
+        }
+      });
+    }
+    return { ok: true, store: next, set: setObj, replaced: !!existing, skipped, total: built.length };
+  }
+
+  function removeCustomSet(store, setId) {
+    const next = deepClone(store);
+    const sets = Array.isArray(next.customSets) ? next.customSets : [];
+    const set = sets.find((item) => item.id === setId);
+    next.customSets = sets.filter((item) => item.id !== setId);
+    if (set) {
+      (set.cases || []).forEach((item) => {
+        if (next.stats) delete next.stats[item.id];
+        if (next.wrongPool) delete next.wrongPool[item.id];
+      });
+    }
+    return next;
+  }
+
+  function setCustomSetEnabled(store, setId, enabled) {
+    const sets = Array.isArray(store.customSets) ? store.customSets : [];
+    return Object.assign({}, store, {
+      customSets: sets.map((item) => (item.id === setId ? Object.assign({}, item, { enabled: !!enabled }) : item)),
+    });
+  }
+
+  function customSetSummaries(store, now) {
+    const at = now || Date.now();
+    return (store.customSets || []).map((set) => {
+      let learned = 0;
+      let mastered = 0;
+      let attempts = 0;
+      let correct = 0;
+      let due = 0;
+      let wrong = 0;
+      (set.cases || []).forEach((item) => {
+        const st = store.stats && store.stats[item.id];
+        if (!st) return;
+        attempts += st.attempts || 0;
+        correct += st.correct || 0;
+        if (st.bucket !== 'unseen') learned += 1;
+        if (st.bucket === 'mastered') mastered += 1;
+        if (st.bucket !== 'unseen' && caseMemory(store, item.id, at).due) due += 1;
+        if (store.wrongPool && store.wrongPool[item.id]) wrong += 1;
+      });
+      return {
+        id: set.id,
+        name: set.name,
+        description: set.description || '',
+        enabled: set.enabled !== false,
+        total: (set.cases || []).length,
+        learned,
+        mastered,
+        attempts,
+        correct,
+        accuracy: attempts ? Math.round((correct / attempts) * 100) : null,
+        due,
+        wrong,
+        groups: uniqueCustomGroups(set.cases || []),
+      };
+    });
   }
 
   // ---- XP ------------------------------------------------------------------
@@ -2025,7 +2858,7 @@ const CMLLCore = (() => {
 
   function groupStats(store, cases) {
     return GROUPS.map((g) => {
-      const groupCases = cases.filter((c) => c.group === g.key);
+      const groupCases = cases.filter((c) => !c.custom && c.group === g.key);
       let attempts = 0;
       let correct = 0;
       let learned = 0;
@@ -2225,11 +3058,20 @@ const CMLLCore = (() => {
     paletteKey,
     customPalette,
     parseAlg,
+    parseAlgStrict,
     invertTokens,
     simplifyTokens,
     simplifyAlgText,
     tokensToString,
     inverseAlg,
+    solvedFacelets,
+    applyFaceletMove,
+    applyAlgToFacelets,
+    customFaceletsForAlg,
+    isUniformFacelets,
+    facelet3dLayout,
+    faceletNetLayout,
+    faceletCaseView,
     scrambleFor,
     randomLseToken,
     uExponent,
@@ -2242,6 +3084,17 @@ const CMLLCore = (() => {
     isoCells,
     cube3dLayout,
     caseView,
+    CUSTOM_LIMITS,
+    isCaseEnabled,
+    collectCases,
+    parseCustomAlgList,
+    customAlgTemplate,
+    exportCustomSetJson,
+    sanitizeCustomSets,
+    importCustomSet,
+    removeCustomSet,
+    setCustomSetEnabled,
+    customSetSummaries,
     caseWeight,
     weightedPick,
     pickTrainCase,

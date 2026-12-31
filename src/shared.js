@@ -127,6 +127,9 @@ function copyText(text) {
  */
 function CaseSvg(props) {
   const corner = props.corner;
+  const facelets = props.facelets;
+  const faceletKey = typeof facelets === 'string' ? facelets : (Array.isArray(facelets) ? facelets.join('') : '');
+  const hasFacelets = faceletKey.length === 54;
   const view = props.view || '3d';
   const palette = props.palette || 'anki';
   const auf = props.auf || 0;
@@ -144,8 +147,10 @@ function CaseSvg(props) {
   const twistKey = corner && corner.twist ? corner.twist.join(',') : '';
   const paletteKey = CMLLCore.paletteKey(palette);
   const layout = React.useMemo(
-    () => CMLLCore.caseView(corner, view, palette, { yaw, pitch }),
-    [permKey, twistKey, view, paletteKey, yaw, pitch],
+    () => (hasFacelets
+      ? CMLLCore.faceletCaseView(faceletKey, view, palette, { yaw, pitch })
+      : CMLLCore.caseView(corner, view, palette, { yaw, pitch })),
+    [hasFacelets, faceletKey, permKey, twistKey, view, paletteKey, yaw, pitch],
   );
 
   React.useEffect(() => {
@@ -189,7 +194,7 @@ function CaseSvg(props) {
   };
   const resetView = () => setOrbit(null);
 
-  if (!corner || !layout) return null;
+  if (!(hasFacelets || corner) || !layout) return null;
   const children = [];
   if (layout.kind === 'cube3d') {
     layout.baseFaces.forEach((face) => {
@@ -206,6 +211,21 @@ function CaseSvg(props) {
         points: sticker.points,
         fill: sticker.fill,
         stroke: 'none',
+        strokeLinejoin: 'round',
+      }));
+    });
+  } else if (layout.kind === 'facelet-net') {
+    layout.cells.forEach((cell, index) => {
+      children.push(React.createElement('rect', {
+        key: `fc${index}`,
+        x: cell.x,
+        y: cell.y,
+        width: cell.w,
+        height: cell.h,
+        rx: cell.rx || 0,
+        fill: cell.fill,
+        stroke: CMLLCore.STICKER_STROKE,
+        strokeWidth: 2.2,
         strokeLinejoin: 'round',
       }));
     });
@@ -473,7 +493,7 @@ function Modal(props) {
     onMouseDown: (e) => { if (e.target === e.currentTarget && props.onClose) props.onClose(); },
     role: 'dialog',
     'aria-modal': 'true',
-  }, React.createElement('div', { className: 'cmll-modal' }, props.children));
+  }, React.createElement('div', { className: 'cmll-modal' + (props.className ? ` ${props.className}` : '') }, props.children));
 }
 
 function Switch(props) {
@@ -553,7 +573,7 @@ function AlgMoves(props) {
 
 function CaseCue(props) {
   const { caseObj, showHints, t } = props;
-  if (showHints === false || !caseObj || !caseObj.name) return null;
+  if (showHints === false || !caseObj || !caseObj.name || caseObj.custom) return null;
   const key = `cue.${caseObj.name}`;
   const text = t(key);
   if (!text || text === key) return null;
@@ -589,6 +609,14 @@ function CaseTile(props) {
 
 function cornerOf(caseObj) {
   return { perm: caseObj.cornerPerm, twist: caseObj.cornerTwist };
+}
+
+function caseGroupLabel(caseObj) {
+  if (!caseObj) return '';
+  if (caseObj.custom) {
+    return caseObj.group && caseObj.group !== caseObj.setName ? `${caseObj.setName} · ${caseObj.group}` : caseObj.setName;
+  }
+  return caseObj.group;
 }
 
 function formatDueText(dueAt, t, now) {
