@@ -12,13 +12,13 @@
 // signature   : canonical U-conjugation form of the case state (minimum over
 //               U^a·C·U^b, a,b in 0..3), formatted "twist=<t0,t1,t2,t3>|perm=<p0,p1,p2,p3>".
 //
-// ALG_SET_VERSION = sha256(algset/roux-algset.json)[0..12] + "-" + algset date.
+// ALG_SET_VERSION = sha256(LF-normalized algset/roux-algset.json)[0..12] + "-" + algset date.
 //
 // Regenerate: node tools/gen-cases.mjs
 // Verify    : node tools/gen-cases.mjs --check
 // =============================================================================
 
-export const ALG_SET_VERSION = "bf7e03f426e1-2026-11-10";
+export const ALG_SET_VERSION = "2a5b5a8b5d14-2026-11-10";
 
 export const CASES = [
   {

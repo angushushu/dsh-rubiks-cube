@@ -6,7 +6,7 @@
 
 | 检查 | 命令 | 结果 |
 |---|---|---|
-| case 数据生成 + 26 项自检 | `node tools/gen-cases.mjs --check` | PASS：26 checks；42 cases；`ALG_SET_VERSION=bf7e03f426e1-2026-11-10` |
+| case 数据生成 + 26 项自检 | `node tools/gen-cases.mjs --check` | PASS：26 checks；42 cases；`ALG_SET_VERSION=2a5b5a8b5d14-2026-11-10` |
 | case 数据独立测试 | `node tools/test-cases.mjs` | PASS：15/15 checks，1967 assertions |
 | 纯逻辑（计划/会话/调度/统计/持久化/渲染数据） | `node tools/test-core.mjs` | PASS：27/27 checks，9938 assertions |
 | bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：313482 bytes，42 cases，zh/en 各 519 条字符串 |
@@ -18,7 +18,7 @@
 ## 2. 仓库独立化说明
 
 - 将生成/测试所需的两份只读数据快照随仓库带上：`sources/algset/roux-algset.json`、`sources/validation/signatures.json`，脚本路径改为相对仓库根目录解析，不再依赖外部 Roux 工作区。
-- 公开的 `roux-algset.json` 副本移除了 `source.collectionPath`（本机 Anki 数据库路径）；公式与 case 数据未变。因 `ALG_SET_VERSION` 是 algset 文件字节的哈希，版本号随之更新为 `bf7e03f426e1-2026-11-10`，不影响调度与训练记录（case id 未变）。
+- 公开的 `roux-algset.json` 副本移除了 `source.collectionPath`（本机 Anki 数据库路径）；公式与 case 数据未变。因 `ALG_SET_VERSION` 是 algset 文件字节的哈希，版本号随之更新为 `2a5b5a8b5d14-2026-11-10`，不影响调度与训练记录（case id 未变）。哈希前会把行尾统一规范化为 LF，保证 Windows / Linux 检出一致（此前 CI 已发现并覆盖了 CRLF 差异问题）。
 - `tools/tmp-focus.mjs` 为开发期临时脚本，不纳入版本库（已在 `.gitignore` 中忽略）。
 
 ## 3. 在线验证（历史记录）

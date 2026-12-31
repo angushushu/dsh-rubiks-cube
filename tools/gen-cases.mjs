@@ -686,11 +686,13 @@ export function getCmllCases(algset) {
 }
 
 /**
- * ALG_SET_VERSION = sha256(algset file bytes)[0..12] + "-" + algset.generatedAt date.
- * Uses only source-file content, so regeneration is deterministic across days.
+ * ALG_SET_VERSION = sha256(LF-normalized algset file bytes)[0..12] + "-" + algset.generatedAt date.
+ * Uses only source-file content, so regeneration is deterministic across days
+ * and across Windows/Linux checkouts (CRLF and LF hash identically).
  */
 export function computeAlgSetVersion(algsetRaw, algset) {
-  const hash = createHash('sha256').update(algsetRaw).digest('hex').slice(0, 12);
+  const normalized = Buffer.from(String(algsetRaw).replace(/\r\n/g, '\n'), 'utf8');
+  const hash = createHash('sha256').update(normalized).digest('hex').slice(0, 12);
   const generatedAt = typeof algset.generatedAt === 'string' ? algset.generatedAt : '';
   const m = /^(\d{4}-\d{2}-\d{2})/.exec(generatedAt);
   const date = m ? m[1] : 'unknown-date';
@@ -1286,7 +1288,7 @@ export function renderGeneratedModule(records, { version, date }) {
   lines.push('// signature   : canonical U-conjugation form of the case state (minimum over');
   lines.push('//               U^a·C·U^b, a,b in 0..3), formatted "twist=<t0,t1,t2,t3>|perm=<p0,p1,p2,p3>".');
   lines.push('//');
-  lines.push('// ALG_SET_VERSION = sha256(algset/roux-algset.json)[0..12] + "-" + algset date.');
+  lines.push('// ALG_SET_VERSION = sha256(LF-normalized algset/roux-algset.json)[0..12] + "-" + algset date.');
   lines.push('//');
   lines.push('// Regenerate: node tools/gen-cases.mjs');
   lines.push('// Verify    : node tools/gen-cases.mjs --check');
