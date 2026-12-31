@@ -1,29 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CMLL trainer">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="dsh-rubiks-cube — Roux bridge">
+  <!-- Roux bridge mark generated from the plugin's own cube3dLayout (CMLL-T1, yaw 0.55, pitch 0.5):
+       orange/blue first two blocks solved, top-layer corner stickers highlighted, U-layer edges neutral. -->
   <defs>
-    <linearGradient id="cmll-top" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5eead4"/>
-      <stop offset="1" stop-color="#38bdf8"/>
-    </linearGradient>
-    <linearGradient id="cmll-left" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#6366f1"/>
-      <stop offset="1" stop-color="#4338ca"/>
-    </linearGradient>
-    <linearGradient id="cmll-right" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f472b6"/>
-      <stop offset="1" stop-color="#db2777"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a3c"/>
+      <stop offset="1" stop-color="#0a111b"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="62" height="62" rx="14" fill="#111827"/>
-  <g stroke="#0b1220" stroke-width="2.4" stroke-linejoin="round">
-    <path d="M32 8 55 19 32 30 9 19Z" fill="url(#cmll-top)"/>
-    <path d="M9 19 32 30 32 55 9 44Z" fill="url(#cmll-left)"/>
-    <path d="M55 19 55 44 32 55 32 30Z" fill="url(#cmll-right)"/>
-  </g>
-  <g stroke="rgba(255,255,255,.55)" stroke-width="1.6" fill="none">
-    <path d="M24.3 13.5 47.3 24.5M17.3 26.2 40.3 37.2"/>
-    <path d="M17 27.7 17 46.4M24.7 31.6 24.7 50.3M31 8.6 31 20.4"/>
-    <path d="M38.7 18.7 38.7 36.7M46.3 22.8 46.3 40.8"/>
-  </g>
-  <circle cx="51" cy="12" r="6.4" fill="#facc15"/>
-  <path d="M51 6.4v11.2M45.4 12h11.2" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <svg x="0" y="0" width="64" height="64" viewBox="38 46 252 252">
+    <polygon points="269.5,104.7 129.9,142.1 58.6,85.6 181.8,60.6" fill="#11161c"/><polygon points="256.7,234.8 133.9,283.7 129.9,142.1 269.5,104.7" fill="#11161c"/><polygon points="133.9,283.7 69.7,209.3 58.6,85.6 129.9,142.1" fill="#11161c"/>
+    <polygon points="67.7,175.1 84.4,192.8 87,227 70.6,208.2" fill="rgb(204,127,37)"/><polygon points="147.9,68.7 180.9,61.9 203.1,73.1 169,80.6" fill="rgb(46,189,112)"/><polygon points="64.1,134.1 81.3,150.2 84,187.2 67.2,169.8" fill="rgb(204,127,37)"/><polygon points="107,77 142.6,69.7 163.5,81.8 126.7,89.9" fill="#334155"/><polygon points="224,210.9 257.8,198.7 254.5,233.2 221.8,246.2" fill="rgb(40,108,191)"/><polygon points="87.2,195.7 106.2,215.7 108.1,251.3 89.7,230.1" fill="rgb(204,127,37)"/><polygon points="172.5,82.6 206.7,75 231.8,87.7 196.5,96.2" fill="#334155"/><polygon points="60.2,89.8 77.9,104 80.8,144.2 63.6,128.3" fill="#334155"/><polygon points="63,86 101.3,78.2 120.7,91.2 80.9,100" fill="rgb(46,189,112)"/><polygon points="181.8,226.1 218.5,212.9 216.4,248.3 181,262.3" fill="#334155"/><polygon points="226.8,166.8 262,155.6 258.4,193.1 224.4,205.2" fill="rgb(40,108,191)"/><polygon points="84.2,152.9 103.8,171.2 105.8,210 86.8,190.1" fill="rgb(204,127,37)"/><polygon points="130,92.1 167,83.8 190.7,97.6 152.4,106.8" fill="#334155"/><polygon points="109.3,219.1 131,242 132.1,278.9 111.1,254.8" fill="rgb(204,127,37)"/><polygon points="200.4,98.4 235.9,89.8 264.4,104.2 227.8,114" fill="rgb(252,215,73)"/><polygon points="136,242.7 175.9,228.3 175.3,264.5 136.9,279.7" fill="rgb(40,108,191)"/><polygon points="182.8,180.8 221.1,168.6 218.8,207.1 182,220.3" fill="rgb(40,108,191)"/><polygon points="229.9,118.7 266.5,108.7 262.6,149.5 227.2,160.6" fill="#334155"/><polygon points="80.8,106.3 101.1,122.6 103.4,164.9 83.7,146.8" fill="#334155"/><polygon points="83.8,102.3 124,93.4 146.1,108.3 104.3,118.3" fill="#334155"/><polygon points="107,174.3 129.6,195.4 130.8,235.9 109,213.3" fill="rgb(204,127,37)"/><polygon points="156.1,109.3 194.7,99.8 221.8,115.6 181.9,126.2" fill="#334155"/><polygon points="134.9,196.1 176.6,182.8 176,222.4 135.9,236.7" fill="rgb(40,108,191)"/><polygon points="183.9,131.1 223.9,120.3 221.5,162.4 183,174.4" fill="#334155"/><polygon points="104.5,125.3 128,144.2 129.4,188.8 106.7,168" fill="#334155"/><polygon points="107.8,121 149.8,110.8 175.3,127.9 131.5,139.6" fill="rgb(252,215,73)"/><polygon points="133.6,144.8 177.4,132.9 176.7,176.3 134.7,189.4" fill="#334155"/>
+  </svg>
 </svg>

@@ -15,36 +15,32 @@ const TAB_DEFS = [
 function PanelIcon(props) {
   const size = props.size || 22;
   const active = !!props.active;
+  // Roux bridge mark: the bottom two layers (the two blocks) are solid while
+  // the top layer is open for the last-layer corners. Matches the 3D icon.svg.
   return React.createElement('svg', {
     width: size,
     height: size,
-    viewBox: '0 0 24 24',
-    fill: 'none',
+    viewBox: '0 0 64 64',
     'aria-hidden': true,
     style: { display: 'block' },
   },
-  React.createElement('path', {
-    d: 'M12 2.3 21.5 7.2v9.6L12 21.7 2.5 16.8V7.2Z',
-    fill: active ? 'currentColor' : 'none',
-    fillOpacity: active ? 0.2 : 0,
+  React.createElement('g', {
+    fill: 'none',
     stroke: 'currentColor',
-    strokeWidth: 1.7,
+    strokeWidth: 3.6,
     strokeLinejoin: 'round',
-  }),
-  React.createElement('path', {
-    d: 'M2.5 7.2 12 12.1l9.5-4.9M12 12.1v9.6',
-    stroke: 'currentColor',
-    strokeWidth: 1.5,
-    strokeLinejoin: 'round',
-    opacity: 0.9,
-  }),
-  React.createElement('path', {
-    d: 'M17.6 5.1l.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6.6-1.7Z',
-    fill: active ? 'currentColor' : 'none',
-    stroke: 'currentColor',
-    strokeWidth: 1.2,
-    strokeLinejoin: 'round',
-  }));
+    strokeLinecap: 'round',
+  },
+    React.createElement('path', { d: 'M32 9 54 21v24L32 57 10 45V21Z' }),
+    React.createElement('path', {
+      d: 'M32 9 54 21 32 33 10 21Z',
+      fill: 'currentColor',
+      fillOpacity: active ? 0.28 : 0.14,
+    }),
+    React.createElement('path', {
+      d: 'M10 29 32 41l22-12V45L32 57 10 45Z',
+      fill: 'currentColor',
+    })));
 }
 
 function Page(props) {
@@ -213,7 +209,7 @@ function Page(props) {
   React.createElement('div', { className: 'cmll-bg', 'aria-hidden': true }),
   React.createElement('header', { className: 'cmll-head' },
     React.createElement('div', { className: 'cmll-brand' },
-      React.createElement('span', { className: 'cmll-logo' }, Icon({ name: 'cube', size: 21 })),
+      React.createElement('span', { className: 'cmll-logo' }, PanelIcon({ size: 21, active: true })),
       React.createElement('div', null,
         React.createElement('h1', null, t('appTitle')),
         React.createElement('p', null, t('tagline')))),
