@@ -30,6 +30,7 @@
     "README.md",
     "VERIFICATION.md",
     "locale/*.json",
+    "assets",
     "icon.svg"
   ],
   "dsh": {

@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="dsh-rubiks-cube — Roux bridges">
   <!-- Roux bridge mark rendered from the plugin's own cube3dLayout (yaw -0.55, pitch 0.5):
-       red front bridge stickers, blue right bridge stickers, white body. Top-layer pieces and
-       front/back centres are intentionally omitted; only the two bridges are coloured. -->
+       red front bridge stickers, blue right bridge stickers, white cube body on a dark navy tile.
+       Top-layer pieces and front/back centres are intentionally omitted; only the two bridges are coloured. -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#edf1f6"/>
+      <stop offset="0" stop-color="#1b2a3c"/>
+      <stop offset="1" stop-color="#0a111b"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" stroke="#d7dfe8" stroke-width=".8"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" stroke="#263445" stroke-width=".8"/>
   <svg x="0" y="0" width="64" height="64" viewBox="38 46 252 252">
     <polygon points="190.1,142.1 50.5,104.7 138.2,60.6 261.4,85.6" fill="#eef2f7"/><polygon points="186.1,283.7 63.3,234.8 50.5,104.7 190.1,142.1" fill="#dbe3ed"/><polygon points="250.3,209.3 186.1,283.7 190.1,142.1 261.4,85.6" fill="#c5d1e0"/>
-    <polygon points="235.6,192.8 252.3,175.1 249.4,208.2 233,227" fill="#2f7fe0"/><polygon points="238.7,150.2 255.9,134.1 252.8,169.8 236,187.2" fill="#2f7fe0"/><polygon points="62.2,198.7 96,210.9 98.2,246.2 65.5,233.2" fill="#e8443f"/><polygon points="213.8,215.7 232.8,195.7 230.3,230.1 211.9,251.3" fill="#2f7fe0"/><polygon points="58,155.6 93.2,166.8 95.6,205.2 61.6,193.1" fill="#e8443f"/><polygon points="216.2,171.2 235.8,152.9 233.2,190.1 214.2,210" fill="#2f7fe0"/><polygon points="189,242 210.7,219.1 208.9,254.8 187.9,278.9" fill="#2f7fe0"/><polygon points="144.1,228.3 184,242.7 183.1,279.7 144.7,264.5" fill="#e8443f"/><polygon points="190.4,195.4 213,174.3 211,213.3 189.2,235.9" fill="#2f7fe0"/><polygon points="143.4,182.8 185.1,196.1 184.1,236.7 144,222.4" fill="#e8443f"/>
+    <polygon points="235.6,192.8 252.3,175.1 249.4,208.2 233,227" fill="#3f8ff0"/><polygon points="238.7,150.2 255.9,134.1 252.8,169.8 236,187.2" fill="#3f8ff0"/><polygon points="62.2,198.7 96,210.9 98.2,246.2 65.5,233.2" fill="#f0564d"/><polygon points="213.8,215.7 232.8,195.7 230.3,230.1 211.9,251.3" fill="#3f8ff0"/><polygon points="58,155.6 93.2,166.8 95.6,205.2 61.6,193.1" fill="#f0564d"/><polygon points="216.2,171.2 235.8,152.9 233.2,190.1 214.2,210" fill="#3f8ff0"/><polygon points="189,242 210.7,219.1 208.9,254.8 187.9,278.9" fill="#3f8ff0"/><polygon points="144.1,228.3 184,242.7 183.1,279.7 144.7,264.5" fill="#f0564d"/><polygon points="190.4,195.4 213,174.3 211,213.3 189.2,235.9" fill="#3f8ff0"/><polygon points="143.4,182.8 185.1,196.1 184.1,236.7 144,222.4" fill="#f0564d"/>
   </svg>
 </svg>
