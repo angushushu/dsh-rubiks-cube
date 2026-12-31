@@ -1,0 +1,1436 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-10T00:17:33-0500",
+  "generator": "tools/export_anki_algset.py",
+  "source": {
+    "app": "DSH Anki workspace (independent collection, headless Anki core)",
+    "deckName": "娱乐",
+    "deckId": 1743544985375,
+    "noteCount": 56
+  },
+  "conventions": {
+    "alg": "pure algorithm, leading AUF removed (execute after inserting your own AUF)",
+    "fullAlg": "algorithm exactly as stored on the Anki card (may start with (U)/(U')/(U2))",
+    "recognition": "case diagrams in images/ are the Anki card diagrams (fixed orientation)"
+  },
+  "sets": [
+    {
+      "id": "cmll",
+      "name": "CMLL (Roux)",
+      "variant": "one-look",
+      "description": "Corners of the Last Layer, 42 cases: orient + permute the 4 last-layer corners at once.",
+      "cases": [
+        {
+          "id": "CMLL-O3",
+          "name": "O3",
+          "set": "O",
+          "alg": "R U R' F' R U R' U' R' F R2 U' R'",
+          "auf": null,
+          "fullAlg": "R U R' F' R U R' U' R' F R2 U' R'",
+          "images": [
+            "images/CMLL-O3.png"
+          ],
+          "anki": {
+            "noteId": 1745381912433,
+            "cardId": 1745381912433,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2912,
+            "interval": 3,
+            "reps": 80,
+            "lapses": 11,
+            "modifiedAt": 1778112407
+          }
+        },
+        {
+          "id": "CMLL-O6",
+          "name": "O6",
+          "set": "O",
+          "alg": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+          "auf": null,
+          "fullAlg": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+          "images": [
+            "images/CMLL-O6.png"
+          ],
+          "anki": {
+            "noteId": 1745381942338,
+            "cardId": 1745381942338,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2918,
+            "interval": 2,
+            "reps": 75,
+            "lapses": 10,
+            "modifiedAt": 1778819876
+          }
+        },
+        {
+          "id": "CMLL-T1",
+          "name": "T1",
+          "set": "T",
+          "alg": "R U2 R' U' R U' R2 U2 R U R' U R",
+          "auf": null,
+          "fullAlg": "R U2 R' U' R U' R2 U2 R U R' U R",
+          "images": [
+            "images/CMLL-T1.png"
+          ],
+          "anki": {
+            "noteId": 1749780214317,
+            "cardId": 1749780214320,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2858,
+            "interval": 8,
+            "reps": 127,
+            "lapses": 18,
+            "modifiedAt": 1763260364
+          }
+        },
+        {
+          "id": "CMLL-T2",
+          "name": "T2",
+          "set": "T",
+          "alg": "r' U r U2' R2' F R F' R",
+          "auf": null,
+          "fullAlg": "r' U r U2' R2' F R F' R",
+          "images": [
+            "images/CMLL-T2.png"
+          ],
+          "anki": {
+            "noteId": 1752634499816,
+            "cardId": 1752634499817,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 138,
+            "lapses": 21,
+            "modifiedAt": 1754727769
+          }
+        },
+        {
+          "id": "CMLL-T3",
+          "name": "T3",
+          "set": "T",
+          "alg": "L' U' L U L F' L' F",
+          "auf": "U",
+          "fullAlg": "(U) L' U' L U L F' L' F",
+          "images": [
+            "images/CMLL-T3.png"
+          ],
+          "anki": {
+            "noteId": 1756291094529,
+            "cardId": 1756291094529,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2873,
+            "interval": 18,
+            "reps": 49,
+            "lapses": 6,
+            "modifiedAt": 1756291094
+          }
+        },
+        {
+          "id": "CMLL-T4",
+          "name": "T4",
+          "set": "T",
+          "alg": "r' D' r U r' D r U' r U r'",
+          "auf": null,
+          "fullAlg": "r' D' r U r' D r U' r U r'",
+          "images": [
+            "images/CMLL-T4.png"
+          ],
+          "anki": {
+            "noteId": 1752222513747,
+            "cardId": 1752222513747,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2911,
+            "interval": 2,
+            "reps": 152,
+            "lapses": 28,
+            "modifiedAt": 1754154765
+          }
+        },
+        {
+          "id": "CMLL-T5",
+          "name": "T5",
+          "set": "T",
+          "alg": "R U R' U' R' F R F'",
+          "auf": "U'",
+          "fullAlg": "(U') R U R' U' R' F R F'",
+          "images": [
+            "images/CMLL-T5.png"
+          ],
+          "anki": {
+            "noteId": 1756291340501,
+            "cardId": 1756291340501,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2860,
+            "interval": 55,
+            "reps": 18,
+            "lapses": 1,
+            "modifiedAt": 1756291340
+          }
+        },
+        {
+          "id": "CMLL-T6",
+          "name": "T6",
+          "set": "T",
+          "alg": "r2 D' r U r' D r2 U' r' U' r",
+          "auf": "U2",
+          "fullAlg": "(U2) r2 D' r U r' D r2 U' r' U' r",
+          "images": [
+            "images/CMLL-T6.png"
+          ],
+          "anki": {
+            "noteId": 1756293720128,
+            "cardId": 1756293720128,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2858,
+            "interval": 8,
+            "reps": 89,
+            "lapses": 11,
+            "modifiedAt": 1770008455
+          }
+        },
+        {
+          "id": "CMLL-U1",
+          "name": "U1",
+          "set": "U",
+          "alg": "R' U' R U' R' U2 R2 U R' U R U2 R'",
+          "auf": null,
+          "fullAlg": "R' U' R U' R' U2 R2 U R' U R U2 R'",
+          "images": [
+            "images/CMLL-U1.png"
+          ],
+          "anki": {
+            "noteId": 1749105898054,
+            "cardId": 1749105898054,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2912,
+            "interval": 1,
+            "reps": 135,
+            "lapses": 24,
+            "modifiedAt": 1753026465
+          }
+        },
+        {
+          "id": "CMLL-U2",
+          "name": "U2",
+          "set": "U",
+          "alg": "F R2 D R' U R D' R2' U' F'",
+          "auf": "U'",
+          "fullAlg": "(U') F R2 D R' U R D' R2' U' F'",
+          "images": [
+            "images/CMLL-U2.png"
+          ],
+          "anki": {
+            "noteId": 1750330393078,
+            "cardId": 1750330393081,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 203,
+            "lapses": 37,
+            "modifiedAt": 1753447469
+          }
+        },
+        {
+          "id": "CMLL-U3",
+          "name": "U3",
+          "set": "U",
+          "alg": "R2 D R' U2 R D' R' U2 R'",
+          "auf": "U2",
+          "fullAlg": "(U2) R2 D R' U2 R D' R' U2 R'",
+          "images": [
+            "images/CMLL-U3.png"
+          ],
+          "anki": {
+            "noteId": 1751902806990,
+            "cardId": 1751902806991,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2861,
+            "interval": 3,
+            "reps": 111,
+            "lapses": 15,
+            "modifiedAt": 1758082498
+          }
+        },
+        {
+          "id": "CMLL-U4",
+          "name": "U4",
+          "set": "U",
+          "alg": "r U' r' U r' D' r U' r' D r",
+          "auf": "U2",
+          "fullAlg": "(U2) r U' r' U r' D' r U' r' D r",
+          "images": [
+            "images/CMLL-U4.png"
+          ],
+          "anki": {
+            "noteId": 1752222490033,
+            "cardId": 1752222490034,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2861,
+            "interval": 3,
+            "reps": 153,
+            "lapses": 26,
+            "modifiedAt": 1753521079
+          }
+        },
+        {
+          "id": "CMLL-U5",
+          "name": "U5",
+          "set": "U",
+          "alg": "R2' D' R U2 R' D R U2 R",
+          "auf": null,
+          "fullAlg": "R2' D' R U2 R' D R U2 R",
+          "images": [
+            "images/CMLL-U5.png"
+          ],
+          "anki": {
+            "noteId": 1752634975681,
+            "cardId": 1752634975681,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2857,
+            "interval": 8,
+            "reps": 113,
+            "lapses": 13,
+            "modifiedAt": 1762578758
+          }
+        },
+        {
+          "id": "CMLL-U6",
+          "name": "U6",
+          "set": "U",
+          "alg": "F R U R' U' F'",
+          "auf": "U'",
+          "fullAlg": "(U') F R U R' U' F'",
+          "images": [
+            "images/CMLL-U6.png"
+          ],
+          "anki": {
+            "noteId": 1751008918806,
+            "cardId": 1751008918809,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2871,
+            "interval": 3,
+            "reps": 107,
+            "lapses": 16,
+            "modifiedAt": 1760762950
+          }
+        },
+        {
+          "id": "CMLL-L1",
+          "name": "L1",
+          "set": "L",
+          "alg": "R U R' U R U' R' U R U' R' U R U2 R'",
+          "auf": "U2",
+          "fullAlg": "(U2) R U R' U R U' R' U R U' R' U R U2 R'",
+          "images": [
+            "images/CMLL-L1.png"
+          ],
+          "anki": {
+            "noteId": 1775917103953,
+            "cardId": 1775917103953,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8920,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917103
+          }
+        },
+        {
+          "id": "CMLL-L2",
+          "name": "L2",
+          "set": "L",
+          "alg": "R U2 R D R' U2 R D' R2",
+          "auf": null,
+          "fullAlg": "R U2 R D R' U2 R D' R2",
+          "images": [
+            "images/CMLL-L2.png"
+          ],
+          "anki": {
+            "noteId": 1775917113718,
+            "cardId": 1775917113718,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8921,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917113
+          }
+        },
+        {
+          "id": "CMLL-L3",
+          "name": "L3",
+          "set": "L",
+          "alg": "F R' F' r U R U' r'",
+          "auf": null,
+          "fullAlg": "F R' F' r U R U' r'",
+          "images": [
+            "images/CMLL-L3.png"
+          ],
+          "anki": {
+            "noteId": 1775917290323,
+            "cardId": 1775917290323,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8922,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917290
+          }
+        },
+        {
+          "id": "CMLL-L4",
+          "name": "L4",
+          "set": "L",
+          "alg": "F' r U R' U' r' F R",
+          "auf": "U",
+          "fullAlg": "(U) F' r U R' U' r' F R",
+          "images": [
+            "images/CMLL-L4.png"
+          ],
+          "anki": {
+            "noteId": 1775917296145,
+            "cardId": 1775917296145,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8923,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917306
+          }
+        },
+        {
+          "id": "CMLL-L5",
+          "name": "L5",
+          "set": "L",
+          "alg": "R' U2 R' D' R U2 R' D R2",
+          "auf": "U'",
+          "fullAlg": "(U') R' U2 R' D' R U2 R' D R2",
+          "images": [
+            "images/CMLL-L5.png"
+          ],
+          "anki": {
+            "noteId": 1775917320024,
+            "cardId": 1775917320024,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8924,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917320
+          }
+        },
+        {
+          "id": "CMLL-L6",
+          "name": "L6",
+          "set": "L",
+          "alg": "r U2 R2 F R F' R U2 r'",
+          "auf": null,
+          "fullAlg": "r U2 R2 F R F' R U2 r'",
+          "images": [
+            "images/CMLL-L6.png"
+          ],
+          "anki": {
+            "noteId": 1775917330811,
+            "cardId": 1775917330811,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8925,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917330
+          }
+        },
+        {
+          "id": "CMLL-S1",
+          "name": "S1",
+          "set": "S",
+          "alg": "R U R' U R U2 R'",
+          "auf": "U",
+          "fullAlg": "(U) R U R' U R U2 R'",
+          "images": [
+            "images/CMLL-S1.png"
+          ],
+          "anki": {
+            "noteId": 1775916705794,
+            "cardId": 1775916705795,
+            "modelId": 1708829611494,
+            "tags": [
+              "leech"
+            ],
+            "type": 3,
+            "queue": 1,
+            "due": 1789183589,
+            "interval": 1,
+            "reps": 70,
+            "lapses": 15,
+            "modifiedAt": 1779421676
+          }
+        },
+        {
+          "id": "CMLL-S2",
+          "name": "S2",
+          "set": "S",
+          "alg": "r' F2 r U2 r U' r' F",
+          "auf": "U",
+          "fullAlg": "(U) r' F2 r U2 r U' r' F",
+          "images": [
+            "images/CMLL-S2.png"
+          ],
+          "anki": {
+            "noteId": 1775916715757,
+            "cardId": 1775916715758,
+            "modelId": 1708829611494,
+            "tags": [
+              "leech"
+            ],
+            "type": 3,
+            "queue": 1,
+            "due": 1789182944,
+            "interval": 1,
+            "reps": 45,
+            "lapses": 9,
+            "modifiedAt": 1782350616
+          }
+        },
+        {
+          "id": "CMLL-S3",
+          "name": "S3",
+          "set": "S",
+          "alg": "F R' F' R U2 R U2 R'",
+          "auf": "U",
+          "fullAlg": "(U) F R' F' R U2 R U2 R'",
+          "images": [
+            "images/CMLL-S3.png"
+          ],
+          "anki": {
+            "noteId": 1775916783610,
+            "cardId": 1775916783610,
+            "modelId": 1708829611494,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 66,
+            "lapses": 13,
+            "modifiedAt": 1779680852
+          }
+        },
+        {
+          "id": "CMLL-S4",
+          "name": "S4",
+          "set": "S",
+          "alg": "R U R' U' R' F R F' R U R' U R U2 R'",
+          "auf": "U",
+          "fullAlg": "(U) R U R' U' R' F R F' R U R' U R U2 R'",
+          "images": [
+            "images/CMLL-S4.png"
+          ],
+          "anki": {
+            "noteId": 1775916793943,
+            "cardId": 1775916793943,
+            "modelId": 1708829611494,
+            "tags": [
+              "leech"
+            ],
+            "type": 3,
+            "queue": 1,
+            "due": 1789183544,
+            "interval": 1,
+            "reps": 56,
+            "lapses": 12,
+            "modifiedAt": 1779329666
+          }
+        },
+        {
+          "id": "CMLL-S5",
+          "name": "S5",
+          "set": "S",
+          "alg": "R U' L' U R' U' L",
+          "auf": "U",
+          "fullAlg": "(U) R U' L' U R' U' L",
+          "images": [
+            "images/CMLL-S5.png"
+          ],
+          "anki": {
+            "noteId": 1775916803677,
+            "cardId": 1775916803677,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8912,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775916803
+          }
+        },
+        {
+          "id": "CMLL-S6",
+          "name": "S6",
+          "set": "S",
+          "alg": "R U R' U R' F R F' R U2 R'",
+          "auf": "U'",
+          "fullAlg": "(U') R U R' U R' F R F' R U2 R'",
+          "images": [
+            "images/CMLL-S6.png"
+          ],
+          "anki": {
+            "noteId": 1775916819660,
+            "cardId": 1775916819660,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8913,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775916819
+          }
+        },
+        {
+          "id": "CMLL-aS1",
+          "name": "aS1",
+          "set": "aS",
+          "alg": "R U2 R' U' R U' R'",
+          "auf": "U2",
+          "fullAlg": "(U2) R U2 R' U' R U' R'",
+          "images": [
+            "images/CMLL-aS1.png"
+          ],
+          "anki": {
+            "noteId": 1775917022683,
+            "cardId": 1775917022683,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8914,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917022
+          }
+        },
+        {
+          "id": "CMLL-aS2",
+          "name": "aS2",
+          "set": "aS",
+          "alg": "R U2 R' U2 R' F R F'",
+          "auf": "U'",
+          "fullAlg": "(U') R U2 R' U2 R' F R F'",
+          "images": [
+            "images/CMLL-aS2.png"
+          ],
+          "anki": {
+            "noteId": 1775917034366,
+            "cardId": 1775917034366,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8915,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917034
+          }
+        },
+        {
+          "id": "CMLL-aS3",
+          "name": "aS3",
+          "set": "aS",
+          "alg": "L' U R U' L U R'",
+          "auf": "U'",
+          "fullAlg": "(U') L' U R U' L U R'",
+          "images": [
+            "images/CMLL-aS3.png"
+          ],
+          "anki": {
+            "noteId": 1775917045783,
+            "cardId": 1775917045783,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8916,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917045
+          }
+        },
+        {
+          "id": "CMLL-aS4",
+          "name": "aS4",
+          "set": "aS",
+          "alg": "R2 D R' U R D' R' U R' U' R U' R'",
+          "auf": "U'",
+          "fullAlg": "(U') R2 D R' U R D' R' U R' U' R U' R'",
+          "images": [
+            "images/CMLL-aS4.png"
+          ],
+          "anki": {
+            "noteId": 1775917056201,
+            "cardId": 1775917056201,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8917,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917056
+          }
+        },
+        {
+          "id": "CMLL-aS5",
+          "name": "aS5",
+          "set": "aS",
+          "alg": "F' L F L' U2 L' U2 L",
+          "auf": "U'",
+          "fullAlg": "(U') F' L F L' U2 L' U2 L",
+          "images": [
+            "images/CMLL-aS5.png"
+          ],
+          "anki": {
+            "noteId": 1775917073501,
+            "cardId": 1775917073501,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8918,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917073
+          }
+        },
+        {
+          "id": "CMLL-aS6",
+          "name": "aS6",
+          "set": "aS",
+          "alg": "R U R' F' R U2 R' U' R U' R' F R U' R'",
+          "auf": "U",
+          "fullAlg": "(U) R U R' F' R U2 R' U' R U' R' F R U' R'",
+          "images": [
+            "images/CMLL-aS6.png"
+          ],
+          "anki": {
+            "noteId": 1775917084634,
+            "cardId": 1775917084634,
+            "modelId": 1708829611494,
+            "tags": [],
+            "type": 0,
+            "queue": 0,
+            "due": 8919,
+            "interval": 0,
+            "reps": 0,
+            "lapses": 0,
+            "modifiedAt": 1775917084
+          }
+        },
+        {
+          "id": "CMLL-H1",
+          "name": "H1",
+          "set": "H",
+          "alg": "R U2 R' U' R U R' U' R U' R'",
+          "auf": null,
+          "fullAlg": "R U2 R' U' R U R' U' R U' R'",
+          "images": [
+            "images/CMLL-H1.png"
+          ],
+          "anki": {
+            "noteId": 1745769204721,
+            "cardId": 1745769204722,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 181,
+            "lapses": 36,
+            "modifiedAt": 1747243010
+          }
+        },
+        {
+          "id": "CMLL-H2",
+          "name": "H2",
+          "set": "H",
+          "alg": "r U' r' F U2' r2' F r U' r",
+          "auf": null,
+          "fullAlg": "r U' r' F U2' r2' F r U' r",
+          "images": [
+            "images/CMLL-H2.png"
+          ],
+          "anki": {
+            "noteId": 1745769341800,
+            "cardId": 1745769341810,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2871,
+            "interval": 21,
+            "reps": 114,
+            "lapses": 18,
+            "modifiedAt": 1753518095
+          }
+        },
+        {
+          "id": "CMLL-H3",
+          "name": "H3",
+          "set": "H",
+          "alg": "F R U R' U' F' R U R' U' R' F R F'",
+          "auf": "U",
+          "fullAlg": "(U) F R U R' U' F' R U R' U' R' F R F'",
+          "images": [
+            "images/CMLL-H3.png"
+          ],
+          "anki": {
+            "noteId": 1745769368768,
+            "cardId": 1745769368768,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 197,
+            "lapses": 41,
+            "modifiedAt": 1747536753
+          }
+        },
+        {
+          "id": "CMLL-H6",
+          "name": "H6",
+          "set": "H",
+          "alg": "F R U R' U' R U R' U' R U R' U' F'",
+          "auf": null,
+          "fullAlg": "F R U R' U' R U R' U' R U R' U' F'",
+          "images": [
+            "images/CMLL-H6.png"
+          ],
+          "anki": {
+            "noteId": 1749105853693,
+            "cardId": 1749105853693,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 47,
+            "lapses": 7,
+            "modifiedAt": 1749105853
+          }
+        },
+        {
+          "id": "CMLL-Pi1",
+          "name": "Pi1",
+          "set": "Pi",
+          "alg": "F R U R' U' R U R' U' F'",
+          "auf": null,
+          "fullAlg": "F R U R' U' R U R' U' F'",
+          "images": [
+            "images/CMLL-Pi1.png"
+          ],
+          "anki": {
+            "noteId": 1746075043210,
+            "cardId": 1746075043210,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2866,
+            "interval": 7,
+            "reps": 161,
+            "lapses": 32,
+            "modifiedAt": 1748664310
+          }
+        },
+        {
+          "id": "CMLL-Pi2",
+          "name": "Pi2",
+          "set": "Pi",
+          "alg": "F R' F' R U2 R U' R' U R U2' R'",
+          "auf": "U",
+          "fullAlg": "(U) F R' F' R U2 R U' R' U R U2' R'",
+          "images": [
+            "images/CMLL-Pi2.png"
+          ],
+          "anki": {
+            "noteId": 1746075050969,
+            "cardId": 1746075050969,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2904,
+            "interval": 1,
+            "reps": 151,
+            "lapses": 24,
+            "modifiedAt": 1760846601
+          }
+        },
+        {
+          "id": "CMLL-Pi3",
+          "name": "Pi3",
+          "set": "Pi",
+          "alg": "R' F R U F U' R U R' U' F'",
+          "auf": "U'",
+          "fullAlg": "(U') R' F R U F U' R U R' U' F'",
+          "images": [
+            "images/CMLL-Pi3.png"
+          ],
+          "anki": {
+            "noteId": 1746075057916,
+            "cardId": 1746075057916,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2910,
+            "interval": 1,
+            "reps": 244,
+            "lapses": 45,
+            "modifiedAt": 1750908786
+          }
+        },
+        {
+          "id": "CMLL-Pi4",
+          "name": "Pi4",
+          "set": "Pi",
+          "alg": "R U2 R' U' R U R' U2' R' F R F'",
+          "auf": null,
+          "fullAlg": "R U2 R' U' R U R' U2' R' F R F'",
+          "images": [
+            "images/CMLL-Pi4.png"
+          ],
+          "anki": {
+            "noteId": 1746075064903,
+            "cardId": 1746075064903,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 3,
+            "queue": 1,
+            "due": 1789182880,
+            "interval": 1,
+            "reps": 188,
+            "lapses": 30,
+            "modifiedAt": 1754584472
+          }
+        },
+        {
+          "id": "CMLL-Pi5",
+          "name": "Pi5",
+          "set": "Pi",
+          "alg": "R' U R U' R2' F R2 U R' U' F' R",
+          "auf": "U2",
+          "fullAlg": "(U2) R' U R U' R2' F R2 U R' U' F' R",
+          "images": [
+            "images/CMLL-Pi5.png"
+          ],
+          "anki": {
+            "noteId": 1746075072060,
+            "cardId": 1746075072060,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2900,
+            "interval": 3,
+            "reps": 175,
+            "lapses": 27,
+            "modifiedAt": 1760410726
+          }
+        },
+        {
+          "id": "CMLL-Pi6",
+          "name": "Pi6",
+          "set": "Pi",
+          "alg": "R' U' R' F R F' R U' R' U2 R",
+          "auf": "U'",
+          "fullAlg": "(U') R' U' R' F R F' R U' R' U2 R",
+          "images": [
+            "images/CMLL-Pi6.png"
+          ],
+          "anki": {
+            "noteId": 1746075080122,
+            "cardId": 1746075080122,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2876,
+            "interval": 18,
+            "reps": 122,
+            "lapses": 15,
+            "modifiedAt": 1752678191
+          }
+        }
+      ]
+    },
+    {
+      "id": "2x2",
+      "name": "2×2 桥式/二阶相关公式",
+      "variant": "other",
+      "description": "",
+      "cases": [
+        {
+          "id": "2x2-01",
+          "name": "二阶对齐黄色",
+          "set": "2x2",
+          "alg": "R U R' U'",
+          "auf": null,
+          "fullAlg": "黄色在左侧，处理左上角 R U R' U'",
+          "images": [],
+          "anki": {
+            "noteId": 1748627658183,
+            "cardId": 1748627658191,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2865,
+            "interval": 35,
+            "reps": 28,
+            "lapses": 2,
+            "modifiedAt": 1748627878
+          }
+        },
+        {
+          "id": "2x2-02",
+          "name": "二阶还原侧面",
+          "set": "2x2",
+          "alg": "R' F R F' R U2 R' U R U2 R'",
+          "auf": null,
+          "fullAlg": "同色靠左 R' F R F' R U2 R' U R U2 R'",
+          "images": [],
+          "anki": {
+            "noteId": 1748627727405,
+            "cardId": 1748627727405,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2863,
+            "interval": 14,
+            "reps": 65,
+            "lapses": 6,
+            "modifiedAt": 1748627727
+          }
+        }
+      ]
+    },
+    {
+      "id": "roux-3x3-corner-orientation",
+      "name": "桥式三阶 · 角块色向",
+      "variant": "other",
+      "description": "",
+      "cases": [
+        {
+          "id": "roux-3x3-corner-orientation-01",
+          "name": "桥式三阶 - 角块色向",
+          "set": "roux-3x3-corner-orientation",
+          "alg": "R' U' R U' R' U2 R",
+          "auf": null,
+          "fullAlg": "R' U' R U' R' U2 R",
+          "images": [
+            "images/roux-3x3-corner-orientation-01.jpg"
+          ],
+          "anki": {
+            "noteId": 1743545291917,
+            "cardId": 1743545291917,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2860,
+            "interval": 11,
+            "reps": 43,
+            "lapses": 5,
+            "modifiedAt": 1743546140
+          }
+        },
+        {
+          "id": "roux-3x3-corner-orientation-02",
+          "name": "桥式三阶 - 角块色向",
+          "set": "roux-3x3-corner-orientation",
+          "alg": "R U R' U R U2 R'",
+          "auf": null,
+          "fullAlg": "R U R' U R U2 R'",
+          "images": [
+            "images/roux-3x3-corner-orientation-02.jpg"
+          ],
+          "anki": {
+            "noteId": 1743545348155,
+            "cardId": 1743545348155,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2899,
+            "interval": 49,
+            "reps": 39,
+            "lapses": 3,
+            "modifiedAt": 1743546138
+          }
+        },
+        {
+          "id": "roux-3x3-corner-orientation-03",
+          "name": "桥式三阶 - 角块色向",
+          "set": "roux-3x3-corner-orientation",
+          "alg": "(L F' L' F) (U F U' F')",
+          "auf": null,
+          "fullAlg": "(L F' L' F) (U F U' F')",
+          "images": [
+            "images/roux-3x3-corner-orientation-03.jpg"
+          ],
+          "anki": {
+            "noteId": 1743545404560,
+            "cardId": 1743545404560,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2886,
+            "interval": 28,
+            "reps": 44,
+            "lapses": 3,
+            "modifiedAt": 1743546134
+          }
+        },
+        {
+          "id": "roux-3x3-corner-orientation-04",
+          "name": "桥式三阶 - 角块色向",
+          "set": "roux-3x3-corner-orientation",
+          "alg": "F' U' F U F R' F' R",
+          "auf": null,
+          "fullAlg": "F' U' F U F R' F' R",
+          "images": [
+            "images/roux-3x3-corner-orientation-04.jpg"
+          ],
+          "anki": {
+            "noteId": 1743545513406,
+            "cardId": 1743545513406,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2950,
+            "interval": 43,
+            "reps": 53,
+            "lapses": 5,
+            "modifiedAt": 1743545513
+          }
+        }
+      ]
+    },
+    {
+      "id": "roux-m-slice",
+      "name": "桥式中间归位（M 层棱）",
+      "variant": "other",
+      "description": "",
+      "cases": [
+        {
+          "id": "roux-m-slice-01",
+          "name": "桥式中间归位",
+          "set": "roux-m-slice",
+          "alg": "U2 M U2",
+          "auf": null,
+          "fullAlg": "U2 M U2",
+          "images": [
+            "images/roux-m-slice-01.jpg"
+          ],
+          "anki": {
+            "noteId": 1745295314848,
+            "cardId": 1745295314848,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2895,
+            "interval": 71,
+            "reps": 18,
+            "lapses": 1,
+            "modifiedAt": 1745295314
+          }
+        },
+        {
+          "id": "roux-m-slice-02",
+          "name": "桥式中间归位",
+          "set": "roux-m-slice",
+          "alg": "U2 M2 U2",
+          "auf": null,
+          "fullAlg": "U2 M2 U2",
+          "images": [
+            "images/roux-m-slice-02.jpg"
+          ],
+          "anki": {
+            "noteId": 1745295347511,
+            "cardId": 1745295347511,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 3084,
+            "interval": 177,
+            "reps": 11,
+            "lapses": 0,
+            "modifiedAt": 1745295347
+          }
+        },
+        {
+          "id": "roux-m-slice-03",
+          "name": "桥式中间归位",
+          "set": "roux-m-slice",
+          "alg": "E2 M E2",
+          "auf": null,
+          "fullAlg": "E2 M E2",
+          "images": [
+            "images/roux-m-slice-03.jpg"
+          ],
+          "anki": {
+            "noteId": 1745295373023,
+            "cardId": 1745295373024,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2866,
+            "interval": 34,
+            "reps": 29,
+            "lapses": 2,
+            "modifiedAt": 1745295373
+          }
+        }
+      ]
+    },
+    {
+      "id": "roux-4x4",
+      "name": "桥式四阶",
+      "variant": "other",
+      "description": "",
+      "cases": [
+        {
+          "id": "roux-4x4-01",
+          "name": "桥式4阶特 - 奇数个朝向不对的棱",
+          "set": "roux-4x4",
+          "alg": "r U2 x r U2 (r U2' r' U2) l U2 (r' U2' r U2) r' U2' r'",
+          "auf": null,
+          "fullAlg": "r U2 x r U2 (r U2' r' U2) l U2 (r' U2' r U2) r' U2' r'",
+          "images": [],
+          "anki": {
+            "noteId": 1743545174982,
+            "cardId": 1743545174986,
+            "modelId": 1536324472312,
+            "tags": [
+              "leech"
+            ],
+            "type": 2,
+            "queue": 2,
+            "due": 2857,
+            "interval": 2,
+            "reps": 95,
+            "lapses": 10,
+            "modifiedAt": 1764988130
+          }
+        },
+        {
+          "id": "roux-4x4-02",
+          "name": "桥式四阶 - P特",
+          "set": "roux-4x4",
+          "alg": "2R2' U2 2R2 u2 2R2 2U2",
+          "auf": null,
+          "fullAlg": "2R2' U2 2R2 u2 2R2 2U2",
+          "images": [
+            "images/roux-4x4-02.jpg"
+          ],
+          "anki": {
+            "noteId": 1743546098730,
+            "cardId": 1743546098730,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2917,
+            "interval": 59,
+            "reps": 20,
+            "lapses": 1,
+            "modifiedAt": 1743546098
+          }
+        },
+        {
+          "id": "roux-4x4-03",
+          "name": "桥式四阶 - 对称棱块",
+          "set": "roux-4x4",
+          "alg": "u R U R' F R' F' R u'",
+          "auf": null,
+          "fullAlg": "u R U R' F R' F' R u'",
+          "images": [
+            "images/roux-4x4-03.jpg"
+          ],
+          "anki": {
+            "noteId": 1743604601978,
+            "cardId": 1743604601978,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 2938,
+            "interval": 31,
+            "reps": 69,
+            "lapses": 6,
+            "modifiedAt": 1743604601
+          }
+        },
+        {
+          "id": "roux-4x4-04",
+          "name": "四阶F2C对心",
+          "set": "roux-4x4",
+          "alg": "U' r U' r' U r U2' r'",
+          "auf": null,
+          "fullAlg": "U' r U' r' U r U2' r'",
+          "images": [
+            "images/roux-4x4-04.jpg"
+          ],
+          "anki": {
+            "noteId": 1745085322337,
+            "cardId": 1745085322338,
+            "modelId": 1536324472312,
+            "tags": [],
+            "type": 2,
+            "queue": 2,
+            "due": 3023,
+            "interval": 119,
+            "reps": 16,
+            "lapses": 0,
+            "modifiedAt": 1745122845
+          }
+        }
+      ]
+    }
+  ],
+  "duplicates": [
+    {
+      "name": "L2",
+      "keptId": "CMLL-L2",
+      "keptNoteId": 1775917113718,
+      "droppedNoteIds": [
+        1751902889197
+      ],
+      "note": "same case duplicated from two sources; only keptId is exported"
+    }
+  ],
+  "warnings": []
+}

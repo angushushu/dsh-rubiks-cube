@@ -1,0 +1,6 @@
+# Bundle patch for the CMLL trainer. Adds one Loader row; the browser half is
+# discovered through package.json's `exports["./client"]`.
+- insert:
+    - id: cmll-trainer
+      name: '@local/dsh-cmll-trainer'
+      config: {}

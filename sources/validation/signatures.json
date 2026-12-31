@@ -1,0 +1,4636 @@
+{
+  "schemaVersion": 2,
+  "version": "v2",
+  "generatedAt": "2026-11-10T00:50:38-05:00",
+  "generatedBy": "validation/validate_algs.py（v2，入口 validate_algs2.py）",
+  "method": {
+    "caseState": "case 状态 C = inverse(去前导 AUF 后的纯 alg)，即公式要解决的角块状态",
+    "canonical": "对 C 做 U^a · C · U^b（a,b ∈ 0..3）共 16 个 U 共轭变体，取 (cornerTwist, cornerPerm) 词典序最小的表示；canonical.cornerTwist 即组一致性判据用的归一化朝向签名（uAfter=a 作用于 C 之后，uBefore=b 作用于 C 之前）",
+    "cornerTwist": "0 = U/D 色贴纸在 U/D 面（已定向）；1/2 = 在按位置定序的另外两个相邻面（Kociemba 角块朝向约定；URF: 1=R,2=F；UFL: 1=F,2=L；ULB: 1=L,2=B；UBR: 1=B,2=R）。U 层整体旋转只让 tuple 循环移位，扭转和恒 ≡ 0 (mod 3)",
+    "cornerPerm": "U 层位置顺序 [URF, UFL, ULB, UBR] 上的块名（块名 = 该块复原位置）",
+    "patternClass": "cornerTwist tuple 的循环旋转类，共 8 类：O/S/aS/T/U/L/H/Pi",
+    "groupConsensusOk": "canonical.cornerTwist 与同组众数一致（已含 U 层整体旋转/AUF 共轭）",
+    "orbit": "CMLL 等价类标识（16 个 U 共轭组合下相同视为同一 case）"
+  },
+  "groupConsensus": {
+    "O": {
+      "cornerTwist": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "consistent": true,
+      "patternClass": "O",
+      "cases": [
+        "CMLL-O3",
+        "CMLL-O6"
+      ]
+    },
+    "T": {
+      "cornerTwist": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "consistent": true,
+      "patternClass": "T",
+      "cases": [
+        "CMLL-T1",
+        "CMLL-T2",
+        "CMLL-T3",
+        "CMLL-T4",
+        "CMLL-T5",
+        "CMLL-T6"
+      ]
+    },
+    "U": {
+      "cornerTwist": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "consistent": true,
+      "patternClass": "U",
+      "cases": [
+        "CMLL-U1",
+        "CMLL-U2",
+        "CMLL-U3",
+        "CMLL-U4",
+        "CMLL-U5",
+        "CMLL-U6"
+      ]
+    },
+    "L": {
+      "cornerTwist": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "consistent": true,
+      "patternClass": "L",
+      "cases": [
+        "CMLL-L1",
+        "CMLL-L2",
+        "CMLL-L3",
+        "CMLL-L4",
+        "CMLL-L5",
+        "CMLL-L6"
+      ]
+    },
+    "S": {
+      "cornerTwist": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "consistent": true,
+      "patternClass": "S",
+      "cases": [
+        "CMLL-S1",
+        "CMLL-S2",
+        "CMLL-S3",
+        "CMLL-S4",
+        "CMLL-S5",
+        "CMLL-S6"
+      ]
+    },
+    "aS": {
+      "cornerTwist": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "consistent": true,
+      "patternClass": "aS",
+      "cases": [
+        "CMLL-aS1",
+        "CMLL-aS2",
+        "CMLL-aS3",
+        "CMLL-aS4",
+        "CMLL-aS5",
+        "CMLL-aS6"
+      ]
+    },
+    "H": {
+      "cornerTwist": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "consistent": true,
+      "patternClass": "H",
+      "cases": [
+        "CMLL-H1",
+        "CMLL-H2",
+        "CMLL-H3",
+        "CMLL-H6"
+      ]
+    },
+    "Pi": {
+      "cornerTwist": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "consistent": true,
+      "patternClass": "Pi",
+      "cases": [
+        "CMLL-Pi1",
+        "CMLL-Pi2",
+        "CMLL-Pi3",
+        "CMLL-Pi4",
+        "CMLL-Pi5",
+        "CMLL-Pi6"
+      ]
+    }
+  },
+  "coverage": {
+    "totalCornerStates": 648,
+    "totalOrbits": 43,
+    "realCaseOrbits": 42,
+    "solvedOrbit": "twist=(0, 0, 0, 0) perm=('UBR', 'URF', 'UFL', 'ULB')",
+    "deckDistinctOrbits": 42,
+    "missingOrbits": [],
+    "extraOrbits": [],
+    "duplicateOrbits": [],
+    "classCounts": {
+      "O": 2,
+      "T": 6,
+      "U": 6,
+      "L": 6,
+      "S": 6,
+      "aS": 6,
+      "H": 4,
+      "Pi": 6
+    },
+    "expectedClassCounts": {
+      "O": 2,
+      "H": 4,
+      "S": 6,
+      "aS": 6,
+      "T": 6,
+      "U": 6,
+      "L": 6,
+      "Pi": 6
+    },
+    "ok": true
+  },
+  "statusCounts": {
+    "PASS": 42,
+    "WARN": 0,
+    "FAIL": 0
+  },
+  "v1v2": {
+    "v1Summary": {
+      "PASS": 27,
+      "WARN": 0,
+      "FAIL": 15
+    },
+    "v1FalsePositives": [
+      "CMLL-T2",
+      "CMLL-T3",
+      "CMLL-T5",
+      "CMLL-U2",
+      "CMLL-U3",
+      "CMLL-U5",
+      "CMLL-L1",
+      "CMLL-L6",
+      "CMLL-S1",
+      "CMLL-S4",
+      "CMLL-aS4",
+      "CMLL-H1",
+      "CMLL-H6",
+      "CMLL-Pi3",
+      "CMLL-Pi5"
+    ],
+    "explanation": "v1 读取的是 fullAlg 施加到复原态后的状态（= case 状态的逆）的朝向签名，该状态会被 case 自身的角块置换重新排列，同组不同 case 天然签名不同；且 v1 早期版本的扭转标号不是合法朝向函数（U 转会把 1/2 互换）。两者叠加导致 v1 的 15 条 FAIL 全部为误报。v2 用 case 状态 + U 共轭判据后全部通过。"
+  },
+  "cases": [
+    {
+      "id": "CMLL-O3",
+      "name": "O3",
+      "set": "O",
+      "status": "PASS",
+      "steps": 13,
+      "leadingAufSteps": 0,
+      "pureAlg": "R U R' F' R U R' U' R' F R2 U' R'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "ULB",
+          "UBR",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cornerPermCycles": "(UFL ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "patternClass": "O",
+      "expectedClass": "O",
+      "classOk": true,
+      "orbit": {
+        "class": "O",
+        "canonicalTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "ULB",
+        "UBR",
+        "UFL"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-O6",
+      "name": "O6",
+      "set": "O",
+      "status": "PASS",
+      "steps": 17,
+      "leadingAufSteps": 0,
+      "pureAlg": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UFL",
+          "URF",
+          "UBR"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cornerPermCycles": "(URF ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uAfter": 0,
+        "uBefore": 3
+      },
+      "patternClass": "O",
+      "expectedClass": "O",
+      "classOk": true,
+      "orbit": {
+        "class": "O",
+        "canonicalTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UFL",
+        "URF",
+        "UBR"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uAfter": 0,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-T1",
+      "name": "T1",
+      "set": "T",
+      "status": "PASS",
+      "steps": 13,
+      "leadingAufSteps": 0,
+      "pureAlg": "R U2 R' U' R U' R2 U2 R U R' U R",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UFL",
+          "ULB",
+          "UBR"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "cornerPermCycles": "identity"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "patternClass": "T",
+      "expectedClass": "T",
+      "classOk": true,
+      "orbit": {
+        "class": "T",
+        "canonicalTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UFL",
+        "ULB",
+        "UBR"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-T2",
+      "name": "T2",
+      "set": "T",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 0,
+      "pureAlg": "r' U r U2 R2 F R F' R",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UBR",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "cornerPermCycles": "(URF ULB UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 3
+      },
+      "patternClass": "T",
+      "expectedClass": "T",
+      "classOk": true,
+      "orbit": {
+        "class": "T",
+        "canonicalTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": false,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [
+        "严格『全 D 层』口径下 DF/DB 棱偏移（Roux CMLL 允许，属 LSE，不算错误）：DB<-UR"
+      ],
+      "corner_perm": [
+        "ULB",
+        "UBR",
+        "UFL",
+        "URF"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-T3",
+      "name": "T3",
+      "set": "T",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "L' U' L U L F' L' F",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UFL",
+          "UBR",
+          "URF"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          0,
+          1
+        ],
+        "cornerPermCycles": "(URF ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "patternClass": "T",
+      "expectedClass": "T",
+      "classOk": true,
+      "orbit": {
+        "class": "T",
+        "canonicalTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UFL",
+        "UBR",
+        "URF"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-T4",
+      "name": "T4",
+      "set": "T",
+      "status": "PASS",
+      "steps": 11,
+      "leadingAufSteps": 0,
+      "pureAlg": "r' D' r U r' D r U' r U r'",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "cornerPermCycles": "(URF UBR UFL ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "patternClass": "T",
+      "expectedClass": "T",
+      "classOk": true,
+      "orbit": {
+        "class": "T",
+        "canonicalTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": false,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [
+        "严格『全 D 层』口径下 DF/DB 棱偏移（Roux CMLL 允许，属 LSE，不算错误）：DF<-UL"
+      ],
+      "corner_perm": [
+        "UBR",
+        "ULB",
+        "URF",
+        "UFL"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-T5",
+      "name": "T5",
+      "set": "T",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U R' U' R' F R F'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UBR",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "cornerPermCycles": "(UFL UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "patternClass": "T",
+      "expectedClass": "T",
+      "classOk": true,
+      "orbit": {
+        "class": "T",
+        "canonicalTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UBR",
+        "UFL",
+        "ULB"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-T6",
+      "name": "T6",
+      "set": "T",
+      "status": "PASS",
+      "steps": 12,
+      "leadingAufSteps": 1,
+      "pureAlg": "r2 D' r U r' D r2 U' r' U' r",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UBR",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "cornerPermCycles": "(UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "patternClass": "T",
+      "expectedClass": "T",
+      "classOk": true,
+      "orbit": {
+        "class": "T",
+        "canonicalTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UBR",
+        "ULB",
+        "UFL"
+      ],
+      "corner_twist": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-U1",
+      "name": "U1",
+      "set": "U",
+      "status": "PASS",
+      "steps": 13,
+      "leadingAufSteps": 0,
+      "pureAlg": "R' U' R U' R' U2 R2 U R' U R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UFL",
+          "ULB",
+          "UBR"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "cornerPermCycles": "identity"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "patternClass": "U",
+      "expectedClass": "U",
+      "classOk": true,
+      "orbit": {
+        "class": "U",
+        "canonicalTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UFL",
+        "ULB",
+        "UBR"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-U2",
+      "name": "U2",
+      "set": "U",
+      "status": "PASS",
+      "steps": 11,
+      "leadingAufSteps": 1,
+      "pureAlg": "F R2 D R' U R D' R2 U' F'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "UBR",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "cornerPermCycles": "(URF UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 1,
+        "uBefore": 1
+      },
+      "patternClass": "U",
+      "expectedClass": "U",
+      "classOk": true,
+      "orbit": {
+        "class": "U",
+        "canonicalTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "UBR",
+        "ULB",
+        "URF"
+      ],
+      "corner_twist": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 1,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-U3",
+      "name": "U3",
+      "set": "U",
+      "status": "PASS",
+      "steps": 10,
+      "leadingAufSteps": 1,
+      "pureAlg": "R2 D R' U2 R D' R' U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "UBR",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "cornerPermCycles": "(URF UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "patternClass": "U",
+      "expectedClass": "U",
+      "classOk": true,
+      "orbit": {
+        "class": "U",
+        "canonicalTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "UBR",
+        "ULB",
+        "URF"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-U4",
+      "name": "U4",
+      "set": "U",
+      "status": "PASS",
+      "steps": 12,
+      "leadingAufSteps": 1,
+      "pureAlg": "r U' r' U r' D' r U' r' D r",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UBR",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "cornerPermCycles": "(URF ULB UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 2,
+        "uBefore": 2
+      },
+      "patternClass": "U",
+      "expectedClass": "U",
+      "classOk": true,
+      "orbit": {
+        "class": "U",
+        "canonicalTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": false,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [
+        "严格『全 D 层』口径下 DF/DB 棱偏移（Roux CMLL 允许，属 LSE，不算错误）：DF<-UR"
+      ],
+      "corner_perm": [
+        "ULB",
+        "UBR",
+        "UFL",
+        "URF"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 2,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-U5",
+      "name": "U5",
+      "set": "U",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 0,
+      "pureAlg": "R2 D' R U2 R' D R U2 R",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "cornerPermCycles": "(URF UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "patternClass": "U",
+      "expectedClass": "U",
+      "classOk": true,
+      "orbit": {
+        "class": "U",
+        "canonicalTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "UFL",
+        "URF",
+        "ULB"
+      ],
+      "corner_twist": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-U6",
+      "name": "U6",
+      "set": "U",
+      "status": "PASS",
+      "steps": 7,
+      "leadingAufSteps": 1,
+      "pureAlg": "F R U R' U' F'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "URF",
+          "UBR",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "cornerPermCycles": "(URF UFL)(ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "patternClass": "U",
+      "expectedClass": "U",
+      "classOk": true,
+      "orbit": {
+        "class": "U",
+        "canonicalTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "URF",
+        "UBR",
+        "ULB"
+      ],
+      "corner_twist": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-L1",
+      "name": "L1",
+      "set": "L",
+      "status": "PASS",
+      "steps": 16,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U R' U R U' R' U R U' R' U R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UBR",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "cornerPermCycles": "(URF ULB)(UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 1
+      },
+      "patternClass": "L",
+      "expectedClass": "L",
+      "classOk": true,
+      "orbit": {
+        "class": "L",
+        "canonicalTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UBR",
+        "URF",
+        "UFL"
+      ],
+      "corner_twist": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-L2",
+      "name": "L2",
+      "set": "L",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 0,
+      "pureAlg": "R U2 R D R' U2 R D' R2",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cornerPermCycles": "(URF UBR UFL)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "patternClass": "L",
+      "expectedClass": "L",
+      "classOk": true,
+      "orbit": {
+        "class": "L",
+        "canonicalTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "URF",
+        "ULB",
+        "UFL"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-L3",
+      "name": "L3",
+      "set": "L",
+      "status": "PASS",
+      "steps": 8,
+      "leadingAufSteps": 0,
+      "pureAlg": "F R' F' r U R U' r'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "ULB",
+          "UBR",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cornerPermCycles": "(UFL ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "patternClass": "L",
+      "expectedClass": "L",
+      "classOk": true,
+      "orbit": {
+        "class": "L",
+        "canonicalTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "ULB",
+        "UBR",
+        "UFL"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-L4",
+      "name": "L4",
+      "set": "L",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "F' r U R' U' r' F R",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          1,
+          0
+        ],
+        "cornerPermCycles": "(URF UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "patternClass": "L",
+      "expectedClass": "L",
+      "classOk": true,
+      "orbit": {
+        "class": "L",
+        "canonicalTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "UFL",
+        "URF",
+        "ULB"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-L5",
+      "name": "L5",
+      "set": "L",
+      "status": "PASS",
+      "steps": 10,
+      "leadingAufSteps": 1,
+      "pureAlg": "R' U2 R' D' R U2 R' D R2",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UFL",
+          "UBR",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "cornerPermCycles": "(URF ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 1
+      },
+      "patternClass": "L",
+      "expectedClass": "L",
+      "classOk": true,
+      "orbit": {
+        "class": "L",
+        "canonicalTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UFL",
+        "UBR",
+        "URF"
+      ],
+      "corner_twist": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-L6",
+      "name": "L6",
+      "set": "L",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 0,
+      "pureAlg": "r U2 R2 F R F' R U2 r'",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cornerPermCycles": "(URF UBR)(UFL ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "patternClass": "L",
+      "expectedClass": "L",
+      "classOk": true,
+      "orbit": {
+        "class": "L",
+        "canonicalTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "ULB",
+        "UFL",
+        "URF"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-S1",
+      "name": "S1",
+      "set": "S",
+      "status": "PASS",
+      "steps": 8,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U R' U R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UBR",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "cornerPermCycles": "(URF ULB)(UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 0
+      },
+      "patternClass": "S",
+      "expectedClass": "S",
+      "classOk": true,
+      "orbit": {
+        "class": "S",
+        "canonicalTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UBR",
+        "URF",
+        "UFL"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-S2",
+      "name": "S2",
+      "set": "S",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "r' F2 r U2 r U' r' F",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "cornerPermCycles": "(URF UBR UFL)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 1
+      },
+      "patternClass": "S",
+      "expectedClass": "S",
+      "classOk": true,
+      "orbit": {
+        "class": "S",
+        "canonicalTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "URF",
+        "ULB",
+        "UFL"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-S3",
+      "name": "S3",
+      "set": "S",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "F R' F' R U2 R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "URF",
+          "UFL",
+          "UBR"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "cornerPermCycles": "(URF ULB UFL)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 1
+      },
+      "patternClass": "S",
+      "expectedClass": "S",
+      "classOk": true,
+      "orbit": {
+        "class": "S",
+        "canonicalTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "URF",
+        "UFL",
+        "UBR"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-S4",
+      "name": "S4",
+      "set": "S",
+      "status": "PASS",
+      "steps": 16,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U R' U' R' F R F' R U R' U R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UFL",
+          "UBR",
+          "URF"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "cornerPermCycles": "(URF ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "patternClass": "S",
+      "expectedClass": "S",
+      "classOk": true,
+      "orbit": {
+        "class": "S",
+        "canonicalTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UFL",
+        "UBR",
+        "URF"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-S5",
+      "name": "S5",
+      "set": "S",
+      "status": "PASS",
+      "steps": 8,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U' L' U R' U' L",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "URF",
+          "UBR",
+          "UFL"
+        ],
+        "cornerTwist": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "cornerPermCycles": "(URF ULB UBR UFL)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 1
+      },
+      "patternClass": "S",
+      "expectedClass": "S",
+      "classOk": true,
+      "orbit": {
+        "class": "S",
+        "canonicalTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "URF",
+        "UBR",
+        "UFL"
+      ],
+      "corner_twist": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-S6",
+      "name": "S6",
+      "set": "S",
+      "status": "PASS",
+      "steps": 12,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U R' U R' F R F' R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "URF",
+          "UBR",
+          "ULB"
+        ],
+        "cornerTwist": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "cornerPermCycles": "(URF UFL)(ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "patternClass": "S",
+      "expectedClass": "S",
+      "classOk": true,
+      "orbit": {
+        "class": "S",
+        "canonicalTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "URF",
+        "UBR",
+        "ULB"
+      ],
+      "corner_twist": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-aS1",
+      "name": "aS1",
+      "set": "aS",
+      "status": "PASS",
+      "steps": 8,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U2 R' U' R U' R'",
+      "caseState": {
+        "cornerPerm": [
+          "ULB",
+          "UBR",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "cornerPermCycles": "(URF ULB)(UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 1,
+        "uBefore": 2
+      },
+      "patternClass": "aS",
+      "expectedClass": "aS",
+      "classOk": true,
+      "orbit": {
+        "class": "aS",
+        "canonicalTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "ULB",
+        "UBR",
+        "URF",
+        "UFL"
+      ],
+      "corner_twist": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 1,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-aS2",
+      "name": "aS2",
+      "set": "aS",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U2 R' U2 R' F R F'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "ULB",
+          "URF",
+          "UBR"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "cornerPermCycles": "(URF UFL ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 2
+      },
+      "patternClass": "aS",
+      "expectedClass": "aS",
+      "classOk": true,
+      "orbit": {
+        "class": "aS",
+        "canonicalTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "ULB",
+        "URF",
+        "UBR"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-aS3",
+      "name": "aS3",
+      "set": "aS",
+      "status": "PASS",
+      "steps": 8,
+      "leadingAufSteps": 1,
+      "pureAlg": "L' U R U' L U R'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "UBR",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "cornerPermCycles": "(URF UFL UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 2
+      },
+      "patternClass": "aS",
+      "expectedClass": "aS",
+      "classOk": true,
+      "orbit": {
+        "class": "aS",
+        "canonicalTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "UBR",
+        "URF",
+        "ULB"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-aS4",
+      "name": "aS4",
+      "set": "aS",
+      "status": "PASS",
+      "steps": 14,
+      "leadingAufSteps": 1,
+      "pureAlg": "R2 D R' U R D' R' U R' U' R U' R'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UBR",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "cornerPermCycles": "(UFL UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "patternClass": "aS",
+      "expectedClass": "aS",
+      "classOk": true,
+      "orbit": {
+        "class": "aS",
+        "canonicalTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UBR",
+        "UFL",
+        "ULB"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-aS5",
+      "name": "aS5",
+      "set": "aS",
+      "status": "PASS",
+      "steps": 9,
+      "leadingAufSteps": 1,
+      "pureAlg": "F' L F L' U2 L' U2 L",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "UBR",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "cornerPermCycles": "(URF UFL UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 2
+      },
+      "patternClass": "aS",
+      "expectedClass": "aS",
+      "classOk": true,
+      "orbit": {
+        "class": "aS",
+        "canonicalTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "UBR",
+        "ULB",
+        "URF"
+      ],
+      "corner_twist": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 0,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-aS6",
+      "name": "aS6",
+      "set": "aS",
+      "status": "PASS",
+      "steps": 16,
+      "leadingAufSteps": 1,
+      "pureAlg": "R U R' F' R U2 R' U' R U' R' F R U' R'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "URF",
+          "UBR",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "cornerPermCycles": "(URF UFL)(ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 2,
+        "uBefore": 0
+      },
+      "patternClass": "aS",
+      "expectedClass": "aS",
+      "classOk": true,
+      "orbit": {
+        "class": "aS",
+        "canonicalTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "URF",
+        "UBR",
+        "ULB"
+      ],
+      "corner_twist": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "uAfter": 2,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-H1",
+      "name": "H1",
+      "set": "H",
+      "status": "PASS",
+      "steps": 11,
+      "leadingAufSteps": 0,
+      "pureAlg": "R U2 R' U' R U R' U' R U' R'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UFL",
+          "ULB",
+          "UBR"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "cornerPermCycles": "identity"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 0
+      },
+      "patternClass": "H",
+      "expectedClass": "H",
+      "classOk": true,
+      "orbit": {
+        "class": "H",
+        "canonicalTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UFL",
+        "ULB",
+        "UBR"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-H2",
+      "name": "H2",
+      "set": "H",
+      "status": "PASS",
+      "steps": 10,
+      "leadingAufSteps": 0,
+      "pureAlg": "r U' r' F U2 r2 F r U' r",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UBR",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "cornerPermCycles": "(UFL UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 0
+      },
+      "patternClass": "H",
+      "expectedClass": "H",
+      "classOk": true,
+      "orbit": {
+        "class": "H",
+        "canonicalTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UBR",
+        "UFL",
+        "ULB"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 0
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-H3",
+      "name": "H3",
+      "set": "H",
+      "status": "PASS",
+      "steps": 15,
+      "leadingAufSteps": 1,
+      "pureAlg": "F R U R' U' F' R U R' U' R' F R F'",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "cornerPermCycles": "(URF UBR UFL)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "patternClass": "H",
+      "expectedClass": "H",
+      "classOk": true,
+      "orbit": {
+        "class": "H",
+        "canonicalTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "URF",
+        "ULB",
+        "UFL"
+      ],
+      "corner_twist": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-H6",
+      "name": "H6",
+      "set": "H",
+      "status": "PASS",
+      "steps": 14,
+      "leadingAufSteps": 0,
+      "pureAlg": "F R U R' U' R U R' U' R U R' U' F'",
+      "caseState": {
+        "cornerPerm": [
+          "UFL",
+          "URF",
+          "UBR",
+          "ULB"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "cornerPermCycles": "(URF UFL)(ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "patternClass": "H",
+      "expectedClass": "H",
+      "classOk": true,
+      "orbit": {
+        "class": "H",
+        "canonicalTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UFL",
+        "URF",
+        "UBR",
+        "ULB"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-Pi1",
+      "name": "Pi1",
+      "set": "Pi",
+      "status": "PASS",
+      "steps": 10,
+      "leadingAufSteps": 0,
+      "pureAlg": "F R U R' U' R U R' U' F'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UFL",
+          "ULB",
+          "UBR"
+        ],
+        "cornerTwist": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "cornerPermCycles": "identity"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "patternClass": "Pi",
+      "expectedClass": "Pi",
+      "classOk": true,
+      "orbit": {
+        "class": "Pi",
+        "canonicalTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UFL",
+        "ULB",
+        "UBR"
+      ],
+      "corner_twist": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-Pi2",
+      "name": "Pi2",
+      "set": "Pi",
+      "status": "PASS",
+      "steps": 13,
+      "leadingAufSteps": 1,
+      "pureAlg": "F R' F' R U2 R U' R' U R U2 R'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "ULB",
+          "UBR",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "cornerPermCycles": "(UFL ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 2
+      },
+      "patternClass": "Pi",
+      "expectedClass": "Pi",
+      "classOk": true,
+      "orbit": {
+        "class": "Pi",
+        "canonicalTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "ULB",
+        "UBR",
+        "UFL"
+      ],
+      "corner_twist": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "URF",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 1,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-Pi3",
+      "name": "Pi3",
+      "set": "Pi",
+      "status": "PASS",
+      "steps": 12,
+      "leadingAufSteps": 1,
+      "pureAlg": "R' F R U F U' R U R' U' F'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UFL",
+          "UBR",
+          "ULB"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          1,
+          2
+        ],
+        "cornerPermCycles": "(ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "patternClass": "Pi",
+      "expectedClass": "Pi",
+      "classOk": true,
+      "orbit": {
+        "class": "Pi",
+        "canonicalTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": false,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [
+        "严格『全 D 层』口径下 DF/DB 棱偏移（Roux CMLL 允许，属 LSE，不算错误）：DF<-UB"
+      ],
+      "corner_perm": [
+        "URF",
+        "UFL",
+        "UBR",
+        "ULB"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "URF",
+          "ULB"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-Pi4",
+      "name": "Pi4",
+      "set": "Pi",
+      "status": "PASS",
+      "steps": 12,
+      "leadingAufSteps": 0,
+      "pureAlg": "R U2 R' U' R U R' U2 R' F R F'",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "UBR",
+          "UFL",
+          "ULB"
+        ],
+        "cornerTwist": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "cornerPermCycles": "(UFL UBR ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 2
+      },
+      "patternClass": "Pi",
+      "expectedClass": "Pi",
+      "classOk": true,
+      "orbit": {
+        "class": "Pi",
+        "canonicalTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "UBR",
+        "UFL",
+        "ULB"
+      ],
+      "corner_twist": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "URF",
+          "ULB",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 2,
+        "uBefore": 2
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-Pi5",
+      "name": "Pi5",
+      "set": "Pi",
+      "status": "PASS",
+      "steps": 13,
+      "leadingAufSteps": 1,
+      "pureAlg": "R' U R U' R2 F R2 U R' U' F' R",
+      "caseState": {
+        "cornerPerm": [
+          "URF",
+          "ULB",
+          "UBR",
+          "UFL"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "cornerPermCycles": "(UFL ULB UBR)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "patternClass": "Pi",
+      "expectedClass": "Pi",
+      "classOk": true,
+      "orbit": {
+        "class": "Pi",
+        "canonicalTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "URF",
+        "ULB",
+        "UBR",
+        "UFL"
+      ],
+      "corner_twist": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "UFL",
+          "ULB",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 0,
+        "uBefore": 1
+      },
+      "group_consensus_ok": true
+    },
+    {
+      "id": "CMLL-Pi6",
+      "name": "Pi6",
+      "set": "Pi",
+      "status": "PASS",
+      "steps": 12,
+      "leadingAufSteps": 1,
+      "pureAlg": "R' U' R' F R F' R U' R' U2 R",
+      "caseState": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          2,
+          1,
+          1,
+          2
+        ],
+        "cornerPermCycles": "(URF UBR)(UFL ULB)"
+      },
+      "canonical": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 3
+      },
+      "patternClass": "Pi",
+      "expectedClass": "Pi",
+      "classOk": true,
+      "orbit": {
+        "class": "Pi",
+        "canonicalTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "canonicalPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ]
+      },
+      "groupConsensus": {
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "ok": true
+      },
+      "groupConsensusOk": true,
+      "rouxBlocksOk": true,
+      "strictDlayerOk": true,
+      "centersOk": true,
+      "nontrivial": true,
+      "duplicateOf": [],
+      "fullEffectDuplicateOf": [],
+      "issues": [],
+      "notes": [],
+      "corner_perm": [
+        "UBR",
+        "ULB",
+        "UFL",
+        "URF"
+      ],
+      "corner_twist": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "auf_normalized": {
+        "cornerPerm": [
+          "UBR",
+          "ULB",
+          "UFL",
+          "URF"
+        ],
+        "cornerTwist": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "uAfter": 3,
+        "uBefore": 3
+      },
+      "group_consensus_ok": true
+    }
+  ]
+}

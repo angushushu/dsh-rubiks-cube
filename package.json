@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-cmll-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Adaptive speedcubing algorithm trainer for the DeepSeek Harness — Roux CMLL today, user-imported alg sets planned.",
+  "homepage": "https://github.com/angushushu/dsh-cube-algs#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/angushushu/dsh-cube-algs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/angushushu/dsh-cube-algs/issues"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/gen-cases.mjs --check && node tools/build.mjs --check",
+    "test": "node tools/test-cases.mjs && node tools/test-core.mjs && node tools/test-client.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "VERIFICATION.md",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

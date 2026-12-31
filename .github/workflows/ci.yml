@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify generated case data is fresh
+        run: node tools/gen-cases.mjs --check
+      - name: Test case data against vendored sources
+        run: node tools/test-cases.mjs
+      - name: Test pure core logic
+        run: node tools/test-core.mjs
+      - name: Verify browser bundle is fresh
+        run: node tools/build.mjs --check
+      - name: Test browser bundle wiring
+        run: node tools/test-client.mjs
