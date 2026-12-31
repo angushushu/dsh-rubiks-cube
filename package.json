@@ -4,13 +4,13 @@
   "private": true,
   "type": "module",
   "description": "Adaptive speedcubing algorithm trainer for the DeepSeek Harness — Roux CMLL today, user-imported alg sets planned.",
-  "homepage": "https://github.com/angushushu/dsh-rubikscube#readme",
+  "homepage": "https://github.com/angushushu/dsh-rubiks-cube#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/angushushu/dsh-rubikscube.git"
+    "url": "git+https://github.com/angushushu/dsh-rubiks-cube.git"
   },
   "bugs": {
-    "url": "https://github.com/angushushu/dsh-rubikscube/issues"
+    "url": "https://github.com/angushushu/dsh-rubiks-cube/issues"
   },
   "scripts": {
     "build": "node tools/build.mjs",

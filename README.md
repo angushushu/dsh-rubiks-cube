@@ -1,4 +1,4 @@
-# dsh-rubikscube
+# dsh-rubiks-cube
 
 在 DeepSeek Harness（DSH）Web GUI 侧边栏里直接练魔方公式的自适应训练器。纯前端插件：所有训练数据只保存在浏览器 `localStorage`，不写任何服务器；host half 只有一个空 `apply()`。
 
@@ -8,7 +8,7 @@
 
 ## 项目状态
 
-- 仓库名：**dsh-rubikscube**。
+- 仓库名：**dsh-rubiks-cube**。
 - 当前运行时包名 / Loader id 仍保留为 `@local/dsh-cmll-trainer` / `cmll-trainer`，以兼容已有安装与 `localStorage` 训练数据；等自定义公式集里程碑落地时再统一迁移。
 
 ## 功能
@@ -34,7 +34,7 @@
 - [x] 内置 Roux CMLL 42 例，覆盖 8 组 42 个等价类，并带构建期公式自检。
 - [x] 自适应调度、观察复原、随机 AUF、随机棱块场景、错题池、统计与 JSON 导出/导入。
 - [ ] **自定义公式列表导入（下一里程碑）**：允许用户上传/粘贴自己的公式列表，不限于 CMLL——例如 CFOP OLL/PLL、COLL、LSE、2-look、ZBLL 等。计划支持本地文件导入（JSON，以及便于手工维护的文本格式）、按集合/分组管理、逐条公式校验、错误提示、与内置 CMLL 共存；所有数据仍只保存在本机浏览器。
-- [ ] 统一包名与插件 id 为 `dsh-rubikscube`，并迁移已有训练数据。
+- [ ] 统一包名与插件 id 为 `dsh-rubiks-cube`，并迁移已有训练数据。
 - [ ] 可选：公式集分享/导出、更多训练模式。
 
 ## 安装与开发
@@ -79,7 +79,7 @@ node tools/test-client.mjs         # bundle 装配测试
 ## 结构
 
 ```
-dsh-rubikscube/
+dsh-rubiks-cube/
 ├─ package.json          # dsh.bundle.patch + dsh.client(platform: web)
 ├─ cordis.patch.yml      # 插入 Loader row（id: cmll-trainer）
 ├─ index.js              # host half：空 apply（纯前端插件）
