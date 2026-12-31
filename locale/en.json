@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "CMLL Trainer",
-    "description": "Adaptive Roux CMLL trainer: usage-driven scheduling of new cases and spaced reviews, random-AUF observe & solve, wrong-case repair, and memory stability tracking."
+    "title": "Rubik's Cube Trainer",
+    "description": "Roux-first 3D speedcubing algorithm trainer: 42 built-in CMLL cases, custom OLL / PLL / COLL / LSE / ZBLL alg-list import, adaptive spaced repetition, random AUF, wrong-case repair and full 3D cases."
   },
-  "appTitle": "CMLL Trainer",
-  "tagline": "Adaptive Roux CMLL · observe & solve",
-  "panel": "CMLL trainer",
+  "appTitle": "Rubik's Cube Trainer",
+  "tagline": "Roux-first 3D cubing drills · observe & solve",
+  "panel": "Rubik's Cube",
   "tab.today": "Today",
   "tab.train": "Free drill",
   "tab.plan": "14-day plan",

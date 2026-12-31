@@ -9,7 +9,7 @@
 | case 数据生成 + 26 项自检 | `node tools/gen-cases.mjs --check` | PASS：26 checks；42 cases；`ALG_SET_VERSION=2a5b5a8b5d14-2026-11-10` |
 | case 数据独立测试 | `node tools/test-cases.mjs` | PASS：15/15 checks，1967 assertions |
 | 纯逻辑（计划/会话/调度/统计/持久化/渲染数据 + 自定义公式集 + 存储键迁移） | `node tools/test-core.mjs` | PASS：31/31 checks，10127 assertions |
-| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：384511 bytes，42 cases，zh/en 各 592 条字符串 |
+| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：384548 bytes，42 cases，zh/en 各 592 条字符串 |
 | bundle 装配（ModuleLoader 契约 / slots / locale / 内嵌数据） | `node tools/test-client.mjs` | PASS：4/4 checks |
 | bundle 静态 no-undef（可选） | `node tools/lint-bundle.mjs` | PASS：8713 references / 1002 declarations；需要 `acorn`（设 `DSH_PROFILE_DIR` 或本地安装） |
 
@@ -18,6 +18,8 @@
 自定义公式集测试覆盖：完整 54 贴纸面模拟器（标准面转、宽层、`M/E/S` 切片、整体转动、逆操作回环与群阶）、严格转动解析、文本 / JSON 两种导入格式与别名、逐行错误与重复名称 / 公式警告、导入 / 覆盖（保留统计） / 删除、导出 / 备份往返、旧备份迁移、启用开关与调度优先级、自定义 case 禁用随机 AUF 与随机棱块场景、完整 3D 与六面展开图布局。UI 另在本地无头 React harness 中验证了设置列表、导入预览（正常与报错）、自定义 case 的 3D 训练 / 揭示页以及统计页自定义集合卡片。
 
 包名 / id 迁移测试覆盖：旧 `dsh.cmll-trainer.v1` 中的统计、设置、自定义公式集与旧活动会话 `dsh.cmll-trainer.active.v1` 自动迁移到 `dsh.rubiks-cube.v1` / `dsh.rubiks-cube.active.v1`，新键写入成功后删除旧键，新键损坏时回退旧键并修复，旧 `app: dsh-cmll-trainer` 备份仍可导入；bundle / slot 测试确认包名、模块 id、Loader id、面板 id 与 locale 命名空间全部切换为 `dsh-rubiks-cube` / `rubiksCube`。
+
+v1.1.1 在 v1.1.0 基础上把界面显示名也统一：中文标题为「Rubik's Cube 训练场」、侧边栏为「Rubik's Cube」；英文为「Rubik's Cube Trainer」/「Rubik's Cube」。README 截图已按新文案重新生成，测试与构建全部复跑通过。
 
 ## 2. 仓库独立化说明
 
