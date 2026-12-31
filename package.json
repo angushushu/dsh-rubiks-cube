@@ -1,9 +1,24 @@
 {
   "name": "dsh-rubiks-cube",
   "version": "1.1.0",
-  "private": true,
   "type": "module",
-  "description": "Adaptive speedcubing algorithm trainer for the DeepSeek Harness — Roux CMLL today, user-imported alg sets planned.",
+  "description": "Adaptive 3D speedcubing algorithm trainer for DeepSeek Harness — Roux CMLL built in, custom OLL/PLL/COLL/LSE/ZBLL alg-list import, spaced repetition, local-first.",
+  "license": "MIT",
+  "author": "angushushu",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "rubiks-cube",
+    "speedcubing",
+    "roux",
+    "cmll",
+    "algorithm-trainer",
+    "spaced-repetition"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
   "homepage": "https://github.com/angushushu/dsh-rubiks-cube#readme",
   "repository": {
     "type": "git",
@@ -29,6 +44,8 @@
     "cordis.patch.yml",
     "README.md",
     "VERIFICATION.md",
+    "LICENSE",
+    "screenshots.json",
     "locale/*.json",
     "assets",
     "icon.svg"
