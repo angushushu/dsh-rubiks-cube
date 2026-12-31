@@ -1,6 +1,6 @@
-# Bundle patch for the CMLL trainer. Adds one Loader row; the browser half is
+# Bundle patch for dsh-rubiks-cube. Adds one Loader row; the browser half is
 # discovered through package.json's `exports["./client"]`.
 - insert:
-    - id: cmll-trainer
-      name: '@local/dsh-cmll-trainer'
+    - id: dsh-rubiks-cube
+      name: 'dsh-rubiks-cube'
       config: {}

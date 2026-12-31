@@ -917,6 +917,52 @@ check('custom sets: import, priority, exact scramble, persistence, replace and r
   eq(withProgress.customSets.length, 1, 'removeCustomSet does not mutate input');
 });
 
+check('storage key rename: legacy store + active session migrate once and old backups import', () => {
+  memory.clear();
+  const legacy = Core.emptyStore();
+  legacy.xp = 123;
+  legacy.createdAt = 111;
+  legacy.stats['CMLL-S1'] = Object.assign(Core.emptyCaseStats(), { attempts: 2, correct: 1, bucket: 'learning', streak: 0 });
+  const parsedCustom = Core.parseCustomAlgList('# name: Legacy Set\nX | R U', {});
+  const source = Core.importCustomSet(legacy, parsedCustom).store;
+  memory.set(Core.LEGACY_STORE_KEY, JSON.stringify(source));
+  ok(!memory.has(Core.STORE_KEY), 'new store key starts empty');
+  const loaded = Core.loadStore();
+  eq(loaded.xp, 123, 'legacy XP preserved');
+  eq(loaded.createdAt, 111, 'legacy createdAt preserved');
+  eq(loaded.stats['CMLL-S1'].attempts, 2, 'legacy stats preserved');
+  eq(loaded.customSets.length, 1, 'legacy custom sets preserved');
+  ok(memory.has(Core.STORE_KEY), 'new store key written');
+  ok(!memory.has(Core.LEGACY_STORE_KEY), 'legacy store key removed after copy');
+  eq(JSON.parse(memory.get(Core.STORE_KEY)).xp, 123, 'new key carries the data');
+
+  loaded.xp = 456;
+  ok(Core.saveStore(loaded), 'saveStore writes the new key');
+  eq(Core.loadStore().xp, 456, 'new key takes precedence after save');
+  eq(JSON.parse(Core.exportStoreData(loaded)).app, 'dsh-rubiks-cube', 'export uses the new app id');
+  const oldBackup = JSON.parse(Core.exportStoreData(loaded));
+  oldBackup.app = 'dsh-cmll-trainer';
+  ok(Core.importStoreData(JSON.stringify(oldBackup)).ok, 'legacy backup app name still imports');
+
+  memory.set(Core.LEGACY_ACTIVE_KEY, JSON.stringify({ v: 1, blocks: [{ kind: 'wrap' }], phase: 'running', elapsedMs: 42 }));
+  const active = Core.loadActive();
+  eq(active.phase, 'paused', 'legacy active session migrates and pauses');
+  eq(JSON.parse(memory.get(Core.ACTIVE_KEY)).elapsedMs, 42, 'new active key written');
+  ok(!memory.has(Core.LEGACY_ACTIVE_KEY), 'legacy active key removed');
+  Core.clearActive();
+  eq(Core.loadActive(), null, 'active session cleared under new key');
+
+  memory.clear();
+  memory.set(Core.LEGACY_STORE_KEY, JSON.stringify(source));
+  memory.set(Core.STORE_KEY, '{broken');
+  eq(Core.loadStore().xp, 123, 'corrupt new key falls back to the legacy key');
+  ok(JSON.parse(memory.get(Core.STORE_KEY)).xp === 123, 'fallback repairs the current key');
+  memory.set(Core.STORE_KEY, '{broken');
+  memory.set(Core.LEGACY_STORE_KEY, '{broken');
+  eq(Core.loadStore().xp, 0, 'corrupt new + legacy keys -> empty store');
+  memory.clear();
+});
+
 // ---------------------------------------------------------------------------
 console.log('');
 if (failures.length) {

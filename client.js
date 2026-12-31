@@ -1,15 +1,15 @@
-/* dsh-cmll-trainer — generated browser bundle. Do not edit by hand.
+/* dsh-rubiks-cube — generated browser bundle. Do not edit by hand.
  * Build: node tools/build.mjs   (sources: src/*.js, src/cases.generated.js, locale/*.json)
  * algset: 2a5b5a8b5d14-2026-11-10 · cases: 42
  */
 window.__ModuleLoader__.load({
-  id: "@local/dsh-cmll-trainer",
+  id: "dsh-rubiks-cube",
   factory(require) {
     'use strict';
     const React = require('react');
     const h = React.createElement;
-    const NS = 'cmllTrainer';
-    const PANEL_ID = 'cmll-trainer';
+    const NS = 'rubiksCube';
+    const PANEL_ID = 'dsh-rubiks-cube';
     const ALG_SET_VERSION = "2a5b5a8b5d14-2026-11-10";
     const CASES = [{"id":"CMLL-O3","name":"O3","group":"O","alg":"R U R' F' R U R' U' R' F R2 U' R'","auf":null,"fullAlg":"R U R' F' R U R' U' R' F R2 U' R'","steps":13,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[0,0,0,0],"signature":"twist=<0,0,0,0>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-O6","name":"O6","group":"O","alg":"F R U' R' U' R U R' F' R U R' U' R' F R F'","auf":null,"fullAlg":"F R U' R' U' R U R' F' R U R' U' R' F R F'","steps":17,"cornerPerm":["ULB","UFL","URF","UBR"],"cornerTwist":[0,0,0,0],"signature":"twist=<0,0,0,0>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-T1","name":"T1","group":"T","alg":"R U2 R' U' R U' R2 U2 R U R' U R","auf":null,"fullAlg":"R U2 R' U' R U' R2 U2 R U R' U R","steps":13,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[0,0,1,2],"signature":"twist=<0,0,1,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-T2","name":"T2","group":"T","alg":"r' U r U2' R2' F R F' R","auf":null,"fullAlg":"r' U r U2' R2' F R F' R","steps":9,"cornerPerm":["ULB","UBR","UFL","URF"],"cornerTwist":[0,0,1,2],"signature":"twist=<0,0,1,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-T3","name":"T3","group":"T","alg":"L' U' L U L F' L' F","auf":"U","fullAlg":"(U) L' U' L U L F' L' F","steps":9,"cornerPerm":["ULB","UFL","UBR","URF"],"cornerTwist":[2,0,0,1],"signature":"twist=<0,0,1,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-T4","name":"T4","group":"T","alg":"r' D' r U r' D r U' r U r'","auf":null,"fullAlg":"r' D' r U r' D r U' r U r'","steps":11,"cornerPerm":["UBR","ULB","URF","UFL"],"cornerTwist":[0,0,1,2],"signature":"twist=<0,0,1,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-T5","name":"T5","group":"T","alg":"R U R' U' R' F R F'","auf":"U'","fullAlg":"(U') R U R' U' R' F R F'","steps":9,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[0,1,2,0],"signature":"twist=<0,0,1,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-T6","name":"T6","group":"T","alg":"r2 D' r U r' D r2 U' r' U' r","auf":"U2","fullAlg":"(U2) r2 D' r U r' D r2 U' r' U' r","steps":12,"cornerPerm":["URF","UBR","ULB","UFL"],"cornerTwist":[1,2,0,0],"signature":"twist=<0,0,1,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-U1","name":"U1","group":"U","alg":"R' U' R U' R' U2 R2 U R' U R U2 R'","auf":null,"fullAlg":"R' U' R U' R' U2 R2 U R' U R U2 R'","steps":13,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[0,0,2,1],"signature":"twist=<0,0,2,1>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-U2","name":"U2","group":"U","alg":"F R2 D R' U R D' R2' U' F'","auf":"U'","fullAlg":"(U') F R2 D R' U R D' R2' U' F'","steps":11,"cornerPerm":["UFL","UBR","ULB","URF"],"cornerTwist":[0,2,1,0],"signature":"twist=<0,0,2,1>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-U3","name":"U3","group":"U","alg":"R2 D R' U2 R D' R' U2 R'","auf":"U2","fullAlg":"(U2) R2 D R' U2 R D' R' U2 R'","steps":10,"cornerPerm":["UFL","UBR","ULB","URF"],"cornerTwist":[2,1,0,0],"signature":"twist=<0,0,2,1>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-U4","name":"U4","group":"U","alg":"r U' r' U r' D' r U' r' D r","auf":"U2","fullAlg":"(U2) r U' r' U r' D' r U' r' D r","steps":12,"cornerPerm":["ULB","UBR","UFL","URF"],"cornerTwist":[2,1,0,0],"signature":"twist=<0,0,2,1>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-U5","name":"U5","group":"U","alg":"R2' D' R U2 R' D R U2 R","auf":null,"fullAlg":"R2' D' R U2 R' D R U2 R","steps":9,"cornerPerm":["UBR","UFL","URF","ULB"],"cornerTwist":[0,0,2,1],"signature":"twist=<0,0,2,1>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-U6","name":"U6","group":"U","alg":"F R U R' U' F'","auf":"U'","fullAlg":"(U') F R U R' U' F'","steps":7,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[0,2,1,0],"signature":"twist=<0,0,2,1>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-L1","name":"L1","group":"L","alg":"R U R' U R U' R' U R U' R' U R U2 R'","auf":"U2","fullAlg":"(U2) R U R' U R U' R' U R U' R' U R U2 R'","steps":16,"cornerPerm":["ULB","UBR","URF","UFL"],"cornerTwist":[0,2,0,1],"signature":"twist=<0,1,0,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-L2","name":"L2","group":"L","alg":"R U2 R D R' U2 R D' R2","auf":null,"fullAlg":"R U2 R D R' U2 R D' R2","steps":9,"cornerPerm":["UBR","URF","ULB","UFL"],"cornerTwist":[0,1,0,2],"signature":"twist=<0,1,0,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-L3","name":"L3","group":"L","alg":"F R' F' r U R U' r'","auf":null,"fullAlg":"F R' F' r U R U' r'","steps":8,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[0,1,0,2],"signature":"twist=<0,1,0,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-L4","name":"L4","group":"L","alg":"F' r U R' U' r' F R","auf":"U","fullAlg":"(U) F' r U R' U' r' F R","steps":9,"cornerPerm":["UBR","UFL","URF","ULB"],"cornerTwist":[2,0,1,0],"signature":"twist=<0,1,0,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-L5","name":"L5","group":"L","alg":"R' U2 R' D' R U2 R' D R2","auf":"U'","fullAlg":"(U') R' U2 R' D' R U2 R' D R2","steps":10,"cornerPerm":["ULB","UFL","UBR","URF"],"cornerTwist":[1,0,2,0],"signature":"twist=<0,1,0,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-L6","name":"L6","group":"L","alg":"r U2 R2 F R F' R U2 r'","auf":null,"fullAlg":"r U2 R2 F R F' R U2 r'","steps":9,"cornerPerm":["UBR","ULB","UFL","URF"],"cornerTwist":[0,1,0,2],"signature":"twist=<0,1,0,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-S1","name":"S1","group":"S","alg":"R U R' U R U2 R'","auf":"U","fullAlg":"(U) R U R' U R U2 R'","steps":8,"cornerPerm":["ULB","UBR","URF","UFL"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-S2","name":"S2","group":"S","alg":"r' F2 r U2 r U' r' F","auf":"U","fullAlg":"(U) r' F2 r U2 r U' r' F","steps":9,"cornerPerm":["UBR","URF","ULB","UFL"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-S3","name":"S3","group":"S","alg":"F R' F' R U2 R U2 R'","auf":"U","fullAlg":"(U) F R' F' R U2 R U2 R'","steps":9,"cornerPerm":["ULB","URF","UFL","UBR"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-S4","name":"S4","group":"S","alg":"R U R' U' R' F R F' R U R' U R U2 R'","auf":"U","fullAlg":"(U) R U R' U' R' F R F' R U R' U R U2 R'","steps":16,"cornerPerm":["ULB","UFL","UBR","URF"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-S5","name":"S5","group":"S","alg":"R U' L' U R' U' L","auf":"U","fullAlg":"(U) R U' L' U R' U' L","steps":8,"cornerPerm":["ULB","URF","UBR","UFL"],"cornerTwist":[2,0,2,2],"signature":"twist=<0,2,2,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-S6","name":"S6","group":"S","alg":"R U R' U R' F R F' R U2 R'","auf":"U'","fullAlg":"(U') R U R' U R' F R F' R U2 R'","steps":12,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[2,2,2,0],"signature":"twist=<0,2,2,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-aS1","name":"aS1","group":"aS","alg":"R U2 R' U' R U' R'","auf":"U2","fullAlg":"(U2) R U2 R' U' R U' R'","steps":8,"cornerPerm":["ULB","UBR","URF","UFL"],"cornerTwist":[1,1,1,0],"signature":"twist=<0,1,1,1>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-aS2","name":"aS2","group":"aS","alg":"R U2 R' U2 R' F R F'","auf":"U'","fullAlg":"(U') R U2 R' U2 R' F R F'","steps":9,"cornerPerm":["UFL","ULB","URF","UBR"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-aS3","name":"aS3","group":"aS","alg":"L' U R U' L U R'","auf":"U'","fullAlg":"(U') L' U R U' L U R'","steps":8,"cornerPerm":["UFL","UBR","URF","ULB"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-aS4","name":"aS4","group":"aS","alg":"R2 D R' U R D' R' U R' U' R U' R'","auf":"U'","fullAlg":"(U') R2 D R' U R D' R' U R' U' R U' R'","steps":14,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-aS5","name":"aS5","group":"aS","alg":"F' L F L' U2 L' U2 L","auf":"U'","fullAlg":"(U') F' L F L' U2 L' U2 L","steps":9,"cornerPerm":["UFL","UBR","ULB","URF"],"cornerTwist":[0,1,1,1],"signature":"twist=<0,1,1,1>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-aS6","name":"aS6","group":"aS","alg":"R U R' F' R U2 R' U' R U' R' F R U' R'","auf":"U","fullAlg":"(U) R U R' F' R U2 R' U' R U' R' F R U' R'","steps":16,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[1,1,0,1],"signature":"twist=<0,1,1,1>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-H1","name":"H1","group":"H","alg":"R U2 R' U' R U R' U' R U' R'","auf":null,"fullAlg":"R U2 R' U' R U R' U' R U' R'","steps":11,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[2,1,2,1],"signature":"twist=<1,2,1,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-H2","name":"H2","group":"H","alg":"r U' r' F U2' r2' F r U' r","auf":null,"fullAlg":"r U' r' F U2' r2' F r U' r","steps":10,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[2,1,2,1],"signature":"twist=<1,2,1,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-H3","name":"H3","group":"H","alg":"F R U R' U' F' R U R' U' R' F R F'","auf":"U","fullAlg":"(U) F R U R' U' F' R U R' U' R' F R F'","steps":15,"cornerPerm":["UBR","URF","ULB","UFL"],"cornerTwist":[1,2,1,2],"signature":"twist=<1,2,1,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-H6","name":"H6","group":"H","alg":"F R U R' U' R U R' U' R U R' U' F'","auf":null,"fullAlg":"F R U R' U' R U R' U' R U R' U' F'","steps":14,"cornerPerm":["UFL","URF","UBR","ULB"],"cornerTwist":[2,1,2,1],"signature":"twist=<1,2,1,2>|perm=<UBR,ULB,UFL,URF>"},{"id":"CMLL-Pi1","name":"Pi1","group":"Pi","alg":"F R U R' U' R U R' U' F'","auf":null,"fullAlg":"F R U R' U' R U R' U' F'","steps":10,"cornerPerm":["URF","UFL","ULB","UBR"],"cornerTwist":[2,2,1,1],"signature":"twist=<1,1,2,2>|perm=<UBR,URF,UFL,ULB>"},{"id":"CMLL-Pi2","name":"Pi2","group":"Pi","alg":"F R' F' R U2 R U' R' U R U2' R'","auf":"U","fullAlg":"(U) F R' F' R U2 R U' R' U R U2' R'","steps":13,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[1,2,2,1],"signature":"twist=<1,1,2,2>|perm=<UBR,ULB,URF,UFL>"},{"id":"CMLL-Pi3","name":"Pi3","group":"Pi","alg":"R' F R U F U' R U R' U' F'","auf":"U'","fullAlg":"(U') R' F R U F U' R U R' U' F'","steps":12,"cornerPerm":["URF","UFL","UBR","ULB"],"cornerTwist":[2,1,1,2],"signature":"twist=<1,1,2,2>|perm=<UBR,UFL,URF,ULB>"},{"id":"CMLL-Pi4","name":"Pi4","group":"Pi","alg":"R U2 R' U' R U R' U2' R' F R F'","auf":null,"fullAlg":"R U2 R' U' R U R' U2' R' F R F'","steps":12,"cornerPerm":["URF","UBR","UFL","ULB"],"cornerTwist":[2,2,1,1],"signature":"twist=<1,1,2,2>|perm=<UBR,URF,ULB,UFL>"},{"id":"CMLL-Pi5","name":"Pi5","group":"Pi","alg":"R' U R U' R2' F R2 U R' U' F' R","auf":"U2","fullAlg":"(U2) R' U R U' R2' F R2 U R' U' F' R","steps":13,"cornerPerm":["URF","ULB","UBR","UFL"],"cornerTwist":[1,1,2,2],"signature":"twist=<1,1,2,2>|perm=<UBR,UFL,ULB,URF>"},{"id":"CMLL-Pi6","name":"Pi6","group":"Pi","alg":"R' U' R' F R F' R U' R' U2 R","auf":"U'","fullAlg":"(U') R' U' R' F R F' R U' R' U2 R","steps":12,"cornerPerm":["UBR","ULB","UFL","URF"],"cornerTwist":[2,1,1,2],"signature":"twist=<1,1,2,2>|perm=<UBR,ULB,UFL,URF>"}];
     const CASE_BY_ID = Object.fromEntries(CASES.map((c) => [c.id, c]));
@@ -40,8 +40,10 @@ window.__ModuleLoader__.load({
       // ==========================================================================
 
       const SCHEMA = 1;
-      const STORE_KEY = 'dsh.cmll-trainer.v1';
-      const ACTIVE_KEY = 'dsh.cmll-trainer.active.v1';
+      const STORE_KEY = 'dsh.rubiks-cube.v1';
+      const ACTIVE_KEY = 'dsh.rubiks-cube.active.v1';
+      const LEGACY_STORE_KEY = 'dsh.cmll-trainer.v1';
+      const LEGACY_ACTIVE_KEY = 'dsh.cmll-trainer.active.v1';
       const CASE_ORDER_HINT = 0;
 
       const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
@@ -1863,14 +1865,31 @@ window.__ModuleLoader__.load({
         }
       }
 
-      function loadStore() {
-        const raw = storageGet(STORE_KEY);
-        if (!raw) return emptyStore();
+      function storageRemove(key) {
         try {
-          return sanitizeStore(JSON.parse(raw));
+          if (typeof localStorage === 'undefined') return false;
+          localStorage.removeItem(key);
+          return true;
         } catch (e) {
-          return emptyStore();
+          return false;
         }
+      }
+
+      /** Load training data, migrating the legacy `dsh.cmll-trainer.v1` key once. */
+      function loadStore() {
+        const keys = [[STORE_KEY, false], [LEGACY_STORE_KEY, true]];
+        for (let i = 0; i < keys.length; i += 1) {
+          const raw = storageGet(keys[i][0]);
+          if (!raw) continue;
+          try {
+            const store = sanitizeStore(JSON.parse(raw));
+            if (keys[i][1] && storageSet(STORE_KEY, JSON.stringify(store))) storageRemove(LEGACY_STORE_KEY);
+            return store;
+          } catch (e) {
+            // Corrupt current key: fall back to the legacy key if it is still around.
+          }
+        }
+        return emptyStore();
       }
 
       function saveStore(store) {
@@ -1878,12 +1897,15 @@ window.__ModuleLoader__.load({
       }
 
       function loadActive() {
-        const raw = storageGet(ACTIVE_KEY);
+        const currentRaw = storageGet(ACTIVE_KEY);
+        const legacyRaw = currentRaw == null ? storageGet(LEGACY_ACTIVE_KEY) : null;
+        const raw = currentRaw != null ? currentRaw : legacyRaw;
         if (!raw) return null;
         try {
           const value = JSON.parse(raw);
           if (!value || value.v !== SCHEMA || !Array.isArray(value.blocks)) return null;
           if (value.phase === 'running') value.phase = 'paused';
+          if (legacyRaw != null && storageSet(ACTIVE_KEY, JSON.stringify(value))) storageRemove(LEGACY_ACTIVE_KEY);
           return value;
         } catch (e) {
           return null;
@@ -1902,7 +1924,7 @@ window.__ModuleLoader__.load({
       function exportStoreData(store) {
         return JSON.stringify(
           {
-            app: 'dsh-cmll-trainer',
+            app: 'dsh-rubiks-cube',
             schema: SCHEMA,
             exportedAt: new Date().toISOString(),
             data: store,
@@ -3030,6 +3052,8 @@ window.__ModuleLoader__.load({
         SCHEMA,
         STORE_KEY,
         ACTIVE_KEY,
+        LEGACY_STORE_KEY,
+        LEGACY_ACTIVE_KEY,
         CASE_ORDER_HINT,
         clamp,
         pad2,
@@ -6184,7 +6208,7 @@ window.__ModuleLoader__.load({
           const a = document.createElement('a');
           const d = new Date();
           a.href = url;
-          a.download = `cmll-trainer-${d.getFullYear()}${CMLLCore.pad2(d.getMonth() + 1)}${CMLLCore.pad2(d.getDate())}.json`;
+          a.download = `rubiks-cube-${d.getFullYear()}${CMLLCore.pad2(d.getMonth() + 1)}${CMLLCore.pad2(d.getDate())}.json`;
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
@@ -6310,7 +6334,7 @@ window.__ModuleLoader__.load({
       return {
         inject: ['slots', 'locale'],
         apply(ctx) {
-          ctx.effect(() => ctx.locale.register(NS, { zh: DICT_ZH, en: DICT_EN }), 'cmll-trainer: dictionaries');
+          ctx.effect(() => ctx.locale.register(NS, { zh: DICT_ZH, en: DICT_EN }), 'dsh-rubiks-cube: dictionaries');
           const t = ctx.locale.bind(NS);
           ctx.slots.inject('main', () => ctx.slots.register({
             name: 'main',

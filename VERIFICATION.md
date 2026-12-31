@@ -8,14 +8,16 @@
 |---|---|---|
 | case 数据生成 + 26 项自检 | `node tools/gen-cases.mjs --check` | PASS：26 checks；42 cases；`ALG_SET_VERSION=2a5b5a8b5d14-2026-11-10` |
 | case 数据独立测试 | `node tools/test-cases.mjs` | PASS：15/15 checks，1967 assertions |
-| 纯逻辑（计划/会话/调度/统计/持久化/渲染数据 + 自定义公式集） | `node tools/test-core.mjs` | PASS：30/30 checks，10108 assertions |
-| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：383389 bytes，42 cases，zh/en 各 592 条字符串 |
+| 纯逻辑（计划/会话/调度/统计/持久化/渲染数据 + 自定义公式集 + 存储键迁移） | `node tools/test-core.mjs` | PASS：31/31 checks，10127 assertions |
+| bundle 打包 / 新鲜度 | `node tools/build.mjs --check` | PASS：384511 bytes，42 cases，zh/en 各 592 条字符串 |
 | bundle 装配（ModuleLoader 契约 / slots / locale / 内嵌数据） | `node tools/test-client.mjs` | PASS：4/4 checks |
-| bundle 静态 no-undef（可选） | `node tools/lint-bundle.mjs` | PASS：8679 references / 997 declarations；需要 `acorn`（设 `DSH_PROFILE_DIR` 或本地安装） |
+| bundle 静态 no-undef（可选） | `node tools/lint-bundle.mjs` | PASS：8713 references / 1002 declarations；需要 `acorn`（设 `DSH_PROFILE_DIR` 或本地安装） |
 
 数据自检覆盖：case 与 `sources/algset/roux-algset.json` 的逐条一致性、与 `sources/validation/signatures.json` 的 `caseState` 一致性、正向施加公式后角块复原、Roux 固定块 + 中心保持、42 个等价类全覆盖且不重复、确定性生成与新鲜度。完整断言由 `node tools/test-cases.mjs` 复跑。
 
 自定义公式集测试覆盖：完整 54 贴纸面模拟器（标准面转、宽层、`M/E/S` 切片、整体转动、逆操作回环与群阶）、严格转动解析、文本 / JSON 两种导入格式与别名、逐行错误与重复名称 / 公式警告、导入 / 覆盖（保留统计） / 删除、导出 / 备份往返、旧备份迁移、启用开关与调度优先级、自定义 case 禁用随机 AUF 与随机棱块场景、完整 3D 与六面展开图布局。UI 另在本地无头 React harness 中验证了设置列表、导入预览（正常与报错）、自定义 case 的 3D 训练 / 揭示页以及统计页自定义集合卡片。
+
+包名 / id 迁移测试覆盖：旧 `dsh.cmll-trainer.v1` 中的统计、设置、自定义公式集与旧活动会话 `dsh.cmll-trainer.active.v1` 自动迁移到 `dsh.rubiks-cube.v1` / `dsh.rubiks-cube.active.v1`，新键写入成功后删除旧键，新键损坏时回退旧键并修复，旧 `app: dsh-cmll-trainer` 备份仍可导入；bundle / slot 测试确认包名、模块 id、Loader id、面板 id 与 locale 命名空间全部切换为 `dsh-rubiks-cube` / `rubiksCube`。
 
 ## 2. 仓库独立化说明
 
@@ -25,7 +27,7 @@
 
 ## 3. 在线验证（历史记录）
 
-v1.0.0 已在本机 DSH Desktop 的 desktop profile 中作为本地 bundle（`@local/dsh-cmll-trainer@1.0.0`，Loader row id `cmll-trainer`）安装；插件管理器显示 `enabled: true, installed: true`，`sidebar.panellist` 与 `main` 槽均出现对应注册。此次仓库独立化未改运行时逻辑，仅更新注释、数据路径与文档。
+v1.0.0 曾在 desktop profile 中以旧包名 `@local/dsh-cmll-trainer`（Loader row id `cmll-trainer`）安装；v1.1.0 已改为 `dsh-rubiks-cube`（Loader row id / 面板 id `dsh-rubiks-cube`）。插件管理器显示 `enabled: true, installed: true`，`sidebar.panellist` 与 `main` 槽均注册对应面板。
 
 ## 4. 建议的人工验收路径
 
@@ -34,4 +36,4 @@ v1.0.0 已在本机 DSH Desktop 的 desktop profile 中作为本地 bundle（`@l
 3. 自由训练 → 观察复原 / 执行模式 → 揭示答案，按 `1 / 2 / 3` 自评进入下一题。
 4. 计划 tab → 14 天节奏表与 case 掌握度点；统计 tab → 42 格热力图，点开单 case 详情。
 5. 设置 → 切换配色（黄顶/白顶）与减少动画；导出 JSON → 重置 → 再导入，统计应恢复。
-6. 刷新页面后训练数据仍在（localStorage `dsh.cmll-trainer.v1`）。
+6. 刷新页面后训练数据仍在（localStorage `dsh.rubiks-cube.v1`）；从旧版升级时旧键 `dsh.cmll-trainer.v1` 会自动迁移一次。

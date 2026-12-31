@@ -21,8 +21,10 @@ const CMLLCore = (() => {
   // ==========================================================================
 
   const SCHEMA = 1;
-  const STORE_KEY = 'dsh.cmll-trainer.v1';
-  const ACTIVE_KEY = 'dsh.cmll-trainer.active.v1';
+  const STORE_KEY = 'dsh.rubiks-cube.v1';
+  const ACTIVE_KEY = 'dsh.rubiks-cube.active.v1';
+  const LEGACY_STORE_KEY = 'dsh.cmll-trainer.v1';
+  const LEGACY_ACTIVE_KEY = 'dsh.cmll-trainer.active.v1';
   const CASE_ORDER_HINT = 0;
 
   const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
@@ -1844,14 +1846,31 @@ const CMLLCore = (() => {
     }
   }
 
-  function loadStore() {
-    const raw = storageGet(STORE_KEY);
-    if (!raw) return emptyStore();
+  function storageRemove(key) {
     try {
-      return sanitizeStore(JSON.parse(raw));
+      if (typeof localStorage === 'undefined') return false;
+      localStorage.removeItem(key);
+      return true;
     } catch (e) {
-      return emptyStore();
+      return false;
     }
+  }
+
+  /** Load training data, migrating the legacy `dsh.cmll-trainer.v1` key once. */
+  function loadStore() {
+    const keys = [[STORE_KEY, false], [LEGACY_STORE_KEY, true]];
+    for (let i = 0; i < keys.length; i += 1) {
+      const raw = storageGet(keys[i][0]);
+      if (!raw) continue;
+      try {
+        const store = sanitizeStore(JSON.parse(raw));
+        if (keys[i][1] && storageSet(STORE_KEY, JSON.stringify(store))) storageRemove(LEGACY_STORE_KEY);
+        return store;
+      } catch (e) {
+        // Corrupt current key: fall back to the legacy key if it is still around.
+      }
+    }
+    return emptyStore();
   }
 
   function saveStore(store) {
@@ -1859,12 +1878,15 @@ const CMLLCore = (() => {
   }
 
   function loadActive() {
-    const raw = storageGet(ACTIVE_KEY);
+    const currentRaw = storageGet(ACTIVE_KEY);
+    const legacyRaw = currentRaw == null ? storageGet(LEGACY_ACTIVE_KEY) : null;
+    const raw = currentRaw != null ? currentRaw : legacyRaw;
     if (!raw) return null;
     try {
       const value = JSON.parse(raw);
       if (!value || value.v !== SCHEMA || !Array.isArray(value.blocks)) return null;
       if (value.phase === 'running') value.phase = 'paused';
+      if (legacyRaw != null && storageSet(ACTIVE_KEY, JSON.stringify(value))) storageRemove(LEGACY_ACTIVE_KEY);
       return value;
     } catch (e) {
       return null;
@@ -1883,7 +1905,7 @@ const CMLLCore = (() => {
   function exportStoreData(store) {
     return JSON.stringify(
       {
-        app: 'dsh-cmll-trainer',
+        app: 'dsh-rubiks-cube',
         schema: SCHEMA,
         exportedAt: new Date().toISOString(),
         data: store,
@@ -3011,6 +3033,8 @@ const CMLLCore = (() => {
     SCHEMA,
     STORE_KEY,
     ACTIVE_KEY,
+    LEGACY_STORE_KEY,
+    LEGACY_ACTIVE_KEY,
     CASE_ORDER_HINT,
     clamp,
     pad2,

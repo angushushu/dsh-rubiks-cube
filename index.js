@@ -1,5 +1,5 @@
 /**
- * Host half of the CMLL trainer bundle.
+ * Host half of the dsh-rubiks-cube bundle.
  *
  * The trainer is a pure Web-UI plugin: all state lives in the browser
  * (localStorage) and the rendering is owned by `exports["./client"]`.

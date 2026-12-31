@@ -43,7 +43,7 @@
 - [x] 内置 Roux CMLL 42 例，覆盖 8 组 42 个等价类，并带构建期公式自检。
 - [x] 自适应调度、观察复原、随机 AUF、随机棱块场景、错题池、统计与 JSON 导出 / 导入。
 - [x] **自定义公式列表导入** — 支持本地文件（JSON / TXT / CSV / TSV）或直接粘贴，按集合 / 分组管理，逐条校验公式并生成完整 3D / 六面展开图；与内置 CMLL 共存，所有数据仍只保存在本机浏览器。
-- [ ] 统一包名与插件 id 为 `dsh-rubiks-cube`，并迁移已有训练数据。
+- [x] 统一包名与插件 id 为 `dsh-rubiks-cube`，并自动迁移已有训练数据（旧 `localStorage` 键 → 新键）。
 - [ ] 可选：公式集分享 / 导出、更多训练模式。
 
 ## 🧩 自定义公式列表
@@ -86,7 +86,8 @@ Ab | F R U' R' U' R U R' F' R U R' U' R' F R F' | PLL
 ### 作为 DSH 插件安装
 
 - 在 DSH 的插件管理器中用本地目录安装本仓库（`plugin_manager.install_bundle`，或先 `pnpm pack` 得到 tgz 再安装）；安装后左侧边栏出现「CMLL 训练」。
-- 开发时也可以在 profile 的 `cordis.patch.yml` 里插入指向本目录 `index.js` 的绝对路径（见 `cordis.patch.yml` 中的 row 示例，id 为 `cmll-trainer`）。改 `client.js` 后，DSH 的 Client HMR 会轮询其 mtime 并热替换，无需刷新页面。
+- 开发时也可以在 profile 的 `cordis.patch.yml` 里插入指向本目录 `index.js` 的绝对路径（见 `cordis.patch.yml` 中的 row 示例，id 为 `dsh-rubiks-cube`）。改 `client.js` 后，DSH 的 Client HMR 会轮询其 mtime 并热替换，无需刷新页面。
+- 从旧版 `@local/dsh-cmll-trainer` 升级：把本目录重新安装为 bundle（新包名 `dsh-rubiks-cube`）即可，首次打开会自动迁移旧 `localStorage` 数据。
 
 ### 本地构建与测试
 
@@ -129,7 +130,7 @@ npm test                           # case 数据 / 纯逻辑 / bundle 装配测�
 ```text
 dsh-rubiks-cube/
 ├─ package.json          # dsh.bundle.patch + dsh.client(platform: web)
-├─ cordis.patch.yml      # 插入 Loader row（id: cmll-trainer）
+├─ cordis.patch.yml      # 插入 Loader row（id: dsh-rubiks-cube）
 ├─ index.js              # host half：空 apply（纯前端插件）
 ├─ icon.svg              # 3D 红蓝白双桥图标（暗色底）
 ├─ assets/               # README 横幅与 logo 资源
@@ -165,4 +166,4 @@ dsh-rubiks-cube/
 
 ## 📌 项目状态
 
-仓库名：**`dsh-rubiks-cube`**。当前运行时包名 / Loader id 仍保留为 `@local/dsh-cmll-trainer` / `cmll-trainer`，以兼容已有安装与 `localStorage` 训练数据；后续统一包名时再迁移。
+包名与插件 id 已统一为 **`dsh-rubiks-cube`**（Loader id / 面板 id 同名）。训练数据保存在 `localStorage` 的 `dsh.rubiks-cube.v1`；首次加载会自动把旧版 `dsh.cmll-trainer.v1` 及 `dsh.cmll-trainer.active.v1` 迁移到新键并保留全部统计、设置、自定义公式集与活动会话，旧备份文件也仍可导入。

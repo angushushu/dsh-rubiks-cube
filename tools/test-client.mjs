@@ -34,9 +34,9 @@ function check(name, fn) {
 
 // --- static constraints ----------------------------------------------------
 check('bundle is a lazy-CJS ModuleLoader registration with the package id', () => {
-  assert.ok(source.startsWith('/* dsh-cmll-trainer'), 'generated banner');
+  assert.ok(source.startsWith('/* dsh-rubiks-cube'), 'generated banner');
   assert.ok(source.includes('window.__ModuleLoader__.load({'), 'module loader call');
-  assert.ok(source.includes("id: \"@local/dsh-cmll-trainer\""), 'bundle id matches package name');
+  assert.ok(source.includes("id: \"dsh-rubiks-cube\""), 'bundle id matches package name');
   assert.ok(source.includes('factory(require) {'), 'factory signature');
   assert.ok(!/^\s*import\s/m.test(source), 'no ESM import statements');
   assert.ok(!/require\(\s*['"]@deepseek-ai\//.test(source), 'no Harness Client package imports');
@@ -72,7 +72,7 @@ await import(pathToFileURL(path.join(root, 'client.js')).href);
 
 check('factory executes and returns a Cordis plugin with slot registration', () => {
   assert.ok(registration, 'ModuleLoader.load called');
-  assert.equal(registration.id, '@local/dsh-cmll-trainer');
+  assert.equal(registration.id, 'dsh-rubiks-cube');
   const plugin = registration.factory((name) => {
     if (name === 'react') return ReactStub;
     throw new Error(`unexpected require(${name})`);
@@ -103,7 +103,7 @@ check('factory executes and returns a Cordis plugin with slot registration', () 
   };
   plugin.apply(ctx);
   assert.ok(calls.effects.some((label) => String(label).includes('dictionaries')), 'locale effect registered');
-  assert.ok(calls.locale && calls.locale.ns === 'cmllTrainer', 'locale namespace');
+  assert.ok(calls.locale && calls.locale.ns === 'rubiksCube', 'locale namespace');
   assert.ok(calls.locale.dicts.zh && calls.locale.dicts.en, 'zh + en dictionaries');
   assert.ok(Object.keys(calls.locale.dicts.zh).length > 300, 'zh dictionary size');
   assert.equal(Object.keys(calls.locale.dicts.zh).length, Object.keys(calls.locale.dicts.en).length, 'dictionary key parity');
@@ -116,10 +116,10 @@ check('factory executes and returns a Cordis plugin with slot registration', () 
     assert.ok(typeof calls.locale.dicts.en[cueKey] === 'string' && calls.locale.dicts.en[cueKey].length > 0, `en ${cueKey}`);
   });
   assert.ok(calls.main, 'main panel registered');
-  assert.equal(calls.main.options.key, 'cmll-trainer', 'panel id');
+  assert.equal(calls.main.options.key, 'dsh-rubiks-cube', 'panel id');
   assert.equal(typeof calls.main.component, 'function', 'page component');
   assert.ok(calls.sidebar, 'sidebar icon registered');
-  assert.equal(calls.sidebar.options.id, 'cmll-trainer', 'icon id matches panel');
+  assert.equal(calls.sidebar.options.id, 'dsh-rubiks-cube', 'icon id matches panel');
   assert.equal(calls.sidebar.options.order, 20, 'sidebar order');
   assert.equal(calls.sidebar.options.label(), 'panel', 'localized label');
   assert.equal(typeof calls.sidebar.component, 'function', 'icon component');

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Build the browser bundle for @local/dsh-cmll-trainer.
+ * Build the browser bundle for dsh-rubiks-cube.
  *
  * Concatenates the plain-script fragments in src/ into the lazy-CJS
  * `window.__ModuleLoader__.load({ id, factory(require) })` artifact that the
@@ -74,7 +74,7 @@ for (const key of ['meta.title', 'meta.description']) {
   if (!enJson.meta || !enJson.meta[key.split('.')[1]]) throw new Error(`locale/en.json ${key} is required`);
 }
 
-const banner = `/* dsh-cmll-trainer — generated browser bundle. Do not edit by hand.
+const banner = `/* dsh-rubiks-cube — generated browser bundle. Do not edit by hand.
  * Build: node tools/build.mjs   (sources: src/*.js, src/cases.generated.js, locale/*.json)
  * algset: ${ALG_SET_VERSION} · cases: ${CASES.length}
  */`;
@@ -87,8 +87,8 @@ const body = [
   "    'use strict';",
   "    const React = require('react');",
   '    const h = React.createElement;',
-  "    const NS = 'cmllTrainer';",
-  "    const PANEL_ID = 'cmll-trainer';",
+  "    const NS = 'rubiksCube';",
+  "    const PANEL_ID = 'dsh-rubiks-cube';",
   `    const ALG_SET_VERSION = ${JSON.stringify(ALG_SET_VERSION)};`,
   `    const CASES = ${JSON.stringify(CASES)};`,
   '    const CASE_BY_ID = Object.fromEntries(CASES.map((c) => [c.id, c]));',
@@ -112,7 +112,7 @@ try {
 } catch (error) {
   throw new Error(`generated bundle failed to parse: ${error.message}`);
 }
-const requiredMarkers = ['window.__ModuleLoader__.load', 'createPlugin(React)', 'CMLLCore', 'cmll-trainer'];
+const requiredMarkers = ['window.__ModuleLoader__.load', 'createPlugin(React)', 'CMLLCore', 'dsh-rubiks-cube'];
 for (const marker of requiredMarkers) {
   if (!body.includes(marker)) throw new Error(`generated bundle is missing marker: ${marker}`);
 }

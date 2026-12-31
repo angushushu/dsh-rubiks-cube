@@ -128,7 +128,7 @@ function Page(props) {
       const a = document.createElement('a');
       const d = new Date();
       a.href = url;
-      a.download = `cmll-trainer-${d.getFullYear()}${CMLLCore.pad2(d.getMonth() + 1)}${CMLLCore.pad2(d.getDate())}.json`;
+      a.download = `rubiks-cube-${d.getFullYear()}${CMLLCore.pad2(d.getMonth() + 1)}${CMLLCore.pad2(d.getDate())}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -254,7 +254,7 @@ function createPlugin(ReactLib) {
   return {
     inject: ['slots', 'locale'],
     apply(ctx) {
-      ctx.effect(() => ctx.locale.register(NS, { zh: DICT_ZH, en: DICT_EN }), 'cmll-trainer: dictionaries');
+      ctx.effect(() => ctx.locale.register(NS, { zh: DICT_ZH, en: DICT_EN }), 'dsh-rubiks-cube: dictionaries');
       const t = ctx.locale.bind(NS);
       ctx.slots.inject('main', () => ctx.slots.register({
         name: 'main',
